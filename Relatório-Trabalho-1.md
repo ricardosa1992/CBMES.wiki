@@ -1,6 +1,10 @@
 # Sistema de Controle de Disponibilidade do CBMES
 
-Roses are <span style="color:red; font-family:Georgia; font-size:2em;">red.</span>
+<p style='color:red'>This is some red text.</p>
+
+<font color="red">This is some text!</font>
+
+These are <b style='color:red'>red words</b>
 
 ## 1 - GESTÃO DE REQUISITOS
 
