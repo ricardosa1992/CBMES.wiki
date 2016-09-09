@@ -36,6 +36,14 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 | RF13          	| O sistema deve controlar os cursos de uma Pessoa            	| RF1, RF8      	|
 | RF14          	| O sistema deve controlar o empenho de Recursos Operacionais 	| RF5           	|
 
+### 1.4.2 Requisitos Não Funcionais
+
+| Identificador 	| Descrição                                          	| Depende 	|
+|---------------	|----------------------------------------------------	|---------	|
+| RNF1          	| Serviços Web hospedados em servidor                	|         	|
+| RNF2          	| Banco de dados persistente para armazenar os dados 	| RNF1    	|
+| RNF3          	| Integridade e segurança nos dados armazenados      	| RNF2    	|
+
 * [AngularJS] - HTML enhanced for web apps!
 * [Ace Editor] - awesome web-based text editor
 * [markdown-it] - Markdown parser done right. Fast and easy to extend.
