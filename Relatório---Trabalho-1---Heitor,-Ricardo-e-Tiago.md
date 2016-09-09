@@ -44,6 +44,33 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 | RNF2          	| Banco de dados persistente para armazenar os dados 	| RNF1    	|
 | RNF3          	| Integridade e segurança nos dados armazenados      	| RNF2    	|
 
+
+### 1.4.3 Regras de Negócio
+
+| Identificador 	| Descrição                                                                                                                                                                                               	| Depende          	|
+|---------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------	|
+| RNF1          	| As Pessoas possuem dados pessoais, como Matricula e telefones                                                                                                                                           	|                  	|
+| RNF2          	| Um Militar possui Posto\Graduação e seus cursos                                                                                                                                                         	| RNF1             	|
+| RNF3          	| As associações possuem dados como código da associação, data de fundação, sigla, nome completo, nome do presidente, e-mail e telefone.                                                                  	|                  	|
+| RNF4          	| Um Civil possui origem e função                                                                                                                                                                         	| RN1              	|
+| RNF5          	| Um Recurso Operacional possui equipes, equipamentos, viaturas, data e hora de inicio, data e hora de fim e seus empenhos.                                                                               	|                  	|
+| RNF6          	| Uma unidade possui seu nome, comandante, subcomante, recursos operacionais, equipamentos, pessoas e viaturas.                                                                                           	| RN1              	|
+| RNF7          	| Para progredir de Kyu ou Dan o atleta deve estar na graduação imediatamente anterior e ser aprovado em exame de faixa.                                                                                  	| RDN3             	|
+| RNF8          	| Uma competição é composta por um ou mais eventos                                                                                                                                                        	|                  	|
+| RNF9          	| Uma copa ou torneio não é composta de etapas                                                                                                                                                            	|                  	|
+| RNF10         	| Em caso de troca de associação o atleta solicita a FEK que realiza e mantém o histórico deste atleta                                                                                                    	| RDN1, RDN2, RDN4 	|
+| RNF11         	| Um Campeonato, Copa ou Torneio possui três tipos de modalidades Kata (Demonstração individual), Kata Equipe (Demonstração coletiva) e Kumitê (confronto entre dois atletas).                            	|                  	|
+| RNF12         	| Os atletas são divididos em categorias de acordo com o Tipo de modalidade, Idade, Graduação e Peso.                                                                                                     	| RDN9             	|
+| RNF13         	| As categorias são definidas no início de cada ano e perduram por todo o Competição.                                                                                                                     	|                  	|
+| RNF14         	| As Copas ou torneios podem possuir divisão de categorias específica.                                                                                                                                    	| RDN9             	|
+| RNF15         	| Um atleta pode realizar a inscrição em Evento de Competição em uma categoria individual de Kata, uma categoria de Kata Equipe e uma categoria de Kumitê respeitando sempre sua idade, graduação e peso. 	|                  	|
+
+
+
+
+
+
+
 * [AngularJS] - HTML enhanced for web apps!
 * [Ace Editor] - awesome web-based text editor
 * [markdown-it] - Markdown parser done right. Fast and easy to extend.
