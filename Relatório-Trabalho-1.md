@@ -163,15 +163,26 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 * CORRIGIDO bug durante o login que dava erro de SQL quando mais de um IP era fornecido pelo cliente
 
 ##### Evite descrições como:
-* corrigido bug
-* função do programa feita
+* Corrigido bug
+* Função do programa feita
 
 ### 3.2 - Arquitetura
 
-DESCREVER
-* GITHUB
-* TRAVIS
-* SLACK
+##### Ferramentas utilizadas
+* GitHub
+* Travis
+* Slack
+
+##### Travis CI
+
+O Travis CI é um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub. Ele é gratuito para repositórios públicos e pago para repositórios privados.
+
+Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá executar os seguintes passos:
+* Criar uma máquina virtual em branco (padrão: Ubuntu 12.04 LTS Server Edition 64 bit + 3GB de RAM)
+* Pegar o código-fonte no GitHub
+* Fazer o deploy da aplicação
+* Rodar os testes
+* Notificar o usuário (via e-mail, por exemplo)
 
 DIZER O PQ UTILIZAMOS OS 3 EM CONJUNTO E COMO É FEITA ESA INTEGRAÇÃO
 
