@@ -177,8 +177,10 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 
 O Travis CI é um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub. Ele é gratuito para repositórios públicos e pago para repositórios privados.
 
+A característica mais importante do CI está seu reporting. O fato de que é possível ver se um commit foi feito, teste estão falharam, quem fez o quê, quando e como, essas coisas fazem do Travis uma ferramenta valiosa no conjunto de ferramentas de um projeto.
+
 Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá executar os seguintes passos:
-* Criar uma máquina virtual em branco (padrão: Ubuntu 12.04 LTS Server Edition 64 bit + 3GB de RAM)
+* Criar uma máquina virtual em branco
 * Pegar o código-fonte no GitHub
 * Fazer o deploy da aplicação
 * Rodar os testes
