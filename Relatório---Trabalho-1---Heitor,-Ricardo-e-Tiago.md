@@ -79,7 +79,11 @@ Heitor irá fazer.
 
 ### 2.2	- Definição da Arquitetura de Software
 
+Pq escolhemos camadas?
+
 ### 2.3	- Descrição da Tecnologia Utilizada
+
+Pq JAVA? Pq VRaptor? e etc.
 
 ### 2.4	- Telas do Sistema
 Se não me engano ricardo já havia começado a fazer no balsamik moockup.
