@@ -168,12 +168,14 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 
 ### 3.2 - Arquitetura
 
-##### Ferramentas utilizadas
+#### Ferramentas utilizadas
 * GitHub
 * Travis
 * Slack
 
-##### Travis CI
+Será utilizado o GitHub como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
+
+#### Travis CI
 
 O Travis CI é um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub. Ele é gratuito para repositórios públicos e pago para repositórios privados.
 
@@ -184,8 +186,4 @@ Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá execu
 * Pegar o código-fonte no GitHub
 * Fazer o deploy da aplicação
 * Rodar os testes
-* Notificar o usuário (via e-mail, por exemplo)
-
-DIZER O PQ UTILIZAMOS OS 3 EM CONJUNTO E COMO É FEITA ESA INTEGRAÇÃO
-
-Será utilizado o GitHub como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
+* Notificar o usuário (via e-mail, por exemplo, mas no nosso caso será via Slack)
