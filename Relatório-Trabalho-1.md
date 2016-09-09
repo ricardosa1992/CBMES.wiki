@@ -79,11 +79,49 @@ Heitor irá fazer.
 
 ### 2.2	- Definição da Arquitetura de Software
 
-Pq escolhemos camadas?
+A arquitetura adotada foi a de camadas, mais abaixo listamos e definimos as camadas.
+
+Elementos pertencentes à arquitetura:
+* Banco de dados
+* Controlador
+* Exceção
+* Fachada
+
+#### 2.2.1 - Banco de Dados
+
+Na camada de Banco de Dados estão classes abstratas que implementam as principais funcionalidades de conexão e outros controles que são iguais a todos os tipos de acessos a bancos de dados, exigindo que essas classes sejam herdadas por classes mais específicas para cada banco de dados.
+
+Com esse tipo de solução conseguimos realmente separar das regras de negócio da implementação de funcionalidades básicas de acesso à base de dados.
+
+#### 2.2.2 - Controlador
+
+Com a análise orientada a objetos a preocupação com a separação real da regra de negócio das demais funcionalidades do sistema é constante e essencial para termos um sistema de baixo acoplamento e de fácil manutenção e extensão.
+
+Por esse motivo foi criado o elemento chamado Controlador dentro da arquitetura. Um controlador é responsável pela execução de um ou mais fluxos de execução que são modeladas em um caso de uso, ou seja, podemos dizer que o controlador é em si a implementação da regra de negócio, são as funcionalidades do programa em si.
+
+#### 2.2.3 - Exceções
+
+JAVA nos provê vários tipos de exceções já existentes, sendo essas exceções verificadas, exceções de tempo de execução e exceções fatais do sistema. Além das exceções, existe todo um mecanismo para que possamos tratá-las e dar continuidade no fluxo de execução conforme desejamos.
+
+Com isso achamos interessante criarmos algumas exceções com mais recursos dentro da nossa arquitetura, separando todas em uma camada. Assim facilitando a manutenção da mesma sem afetar a Controle.
+
+#### 2.2.4 - Fachada
+
+A fachada é a divisão entre o que o usuário vê e a implementação das regras de negócio e as regras propriamente ditas. Ela é a única entrada, para o acesso as regras de negócio. Com a fachada, esperamos então ter uma independência de interface gráfica, como também podemos proteger e controlar o acesso às regras de negócio.
 
 ### 2.3	- Descrição da Tecnologia Utilizada
 
-Pq JAVA? Pq VRaptor? e etc.
+##### Tecnologias
+
+* JAVA
+* VRaptor
+* MySQL
+
+#### 2.3.1 - JAVA
+
+Como o sistema não será nosso, mas sim da Corpo de Bombeiros Militar do Espírito Santo - CBMES, optamos por utilizar uma linguagem já utilizada dentro da corporação, para assim facilitar manutenção que será aplicada pelos mesmos. 
+
+? Pq VRaptor? e etc.
 
 ### 2.4	- Telas do Sistema
 Se não me engano ricardo já havia começado a fazer no balsamik moockup.
