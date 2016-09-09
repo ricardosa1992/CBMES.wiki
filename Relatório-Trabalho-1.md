@@ -18,6 +18,7 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 
 ### 1.3	- Diagramas para exemplificar o Domínio
 
+# NÃO SEI QUEM FEZ
 
 ### 1.4	- Rastreabilidade dos Requisitos
 
@@ -75,7 +76,8 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 ## 2 - PROJETO DETALHADO
 
 ### 2.1	- Diagramas para exemplificar a Solução
-Heitor irá fazer.
+
+# Heitor irá fazer.
 
 ### 2.2	- Definição da Arquitetura de Software
 
@@ -130,7 +132,8 @@ Como JAVA é mais complicado para se desenvolver, do que outras linguagens, opta
 Optamos pelo MySQL simplesmente pelo mesmo motivo que optamos pelo JAVA, facilitar a manutenção por parte da CBMES. Alem de se um dos bancos mais conhecidos do mercado e ser opensource.
 
 ### 2.4	- Telas do Sistema
-Se não me engano ricardo já havia começado a fazer no balsamik moockup.
+
+# Se não me engano ricardo já havia começado a fazer no balsamik moockup.
 
 ## 3 - GESTÃO DE CONFIGURAÇÃO
 
