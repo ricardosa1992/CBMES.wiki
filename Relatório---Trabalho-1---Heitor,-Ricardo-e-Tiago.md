@@ -2,11 +2,11 @@
 
 ## 1 - GESTÃO DE REQUISITOS
 
-### 1.1	Apresentação da Necessidade do Projeto
+### 1.1	- Apresentação da Necessidade do Projeto
 
 Este documento irá apresentar a documentação do sistema para a implementação de um controle de Disponibilidade de efetivo, material e viaturas visando o controle em tempo real de utilização destes. O sistema tem por propósito disponibilizar em tempo real a situação de efetivo materiais e viaturas para subsidiar a tomada de decisões em casos de eventos de grande vulto (grandes incêndios, desabamentos, fortes chuvas, enchentes etc) na formação do Sistema de Comando de Incidentes (SCO) - estrutura não convencional durante o atendimento rotineiro - baseado nas informações que são atualizadas diariamente pelas equipes ao assumirem o serviço, pelos almoxarifes das unidades e pela diretoria de operações.
 
-### 1.2	Especificação dos Requisitos
+### 1.2	- Especificação dos Requisitos
 
 O Corpo de Bombeiros Militar do Estado do Espírito Santo - CBMES, após reestruturação interna, necessita de um sistema interno eficaz para gerenciar pessoas, materiais e viaturas durante o acontecimento de uma grande ocorrência emergencial que fuja do modelo rotineiro de atendimento. É necessário realizar os controles de acordo com as alocações em Unidades Operacionais e para seu cadastro é necessário informar o Nome da Unidade, Localização, e as informações de Nome, Posto e Telefone tanto do Comandante quanto do Subcomandante. 
 
@@ -16,7 +16,12 @@ Um Recurso Operacional é cadastrado para uma unidade e pode ser composto por um
 
 O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilização.
 
-### 1.3	Diagramas para exemplificar o Domínio
+### 1.3	- Diagramas para exemplificar o Domínio
+
+
+### 1.4	- Rastreabilidade dos Requisitos
+
+#### 1.4.1 Requisitos Funcionais
 
 | Identificador 	| Descrição                                                   	| Depende       	|
 |---------------	|-------------------------------------------------------------	|---------------	|
@@ -36,7 +41,7 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 | RF13          	| O sistema deve controlar os cursos de uma Pessoa            	| RF1, RF8      	|
 | RF14          	| O sistema deve controlar o empenho de Recursos Operacionais 	| RF5           	|
 
-### 1.4.2 Requisitos Não Funcionais
+#### 1.4.2 Requisitos Não Funcionais
 
 | Identificador 	| Descrição                                          	| Depende 	|
 |---------------	|----------------------------------------------------	|---------	|
@@ -45,7 +50,7 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 | RNF3          	| Integridade e segurança nos dados armazenados      	| RNF2    	|
 
 
-### 1.4.3 Regras de Negócio
+#### 1.4.3 Regras de Negócio
 
 | Identificador 	| Descrição                                                                                                                                                                                               	| Depende          	|
 |---------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------	|
