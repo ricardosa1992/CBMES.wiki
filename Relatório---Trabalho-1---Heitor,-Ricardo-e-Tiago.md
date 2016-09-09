@@ -118,9 +118,9 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 ### 3.2 - Arquitetura
 
 DESCREVER
-*GITHUB
-*TRAVIS
-*SLACK
+* GITHUB
+* TRAVIS
+* SLACK
 
 DIZER O PQ UTILIZAMOS OS 3 EM CONJUNTO E COMO É FEITA ESA INTEGRAÇÃO
 
