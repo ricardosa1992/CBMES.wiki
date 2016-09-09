@@ -117,4 +117,11 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 
 ### 3.2 - Arquitetura
 
+DESCREVER
+*GITHUB
+*TRAVIS
+*SLACK
+
+DIZER O PQ UTILIZAMOS OS 3 EM CONJUNTO E COMO É FEITA ESA INTEGRAÇÃO
+
 Será utilizado o GitHub como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
