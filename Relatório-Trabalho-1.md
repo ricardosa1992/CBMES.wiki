@@ -1,5 +1,7 @@
 # Sistema de Controle de Disponibilidade do CBMES
 
+Roses are <span style="color:red"> red </span>, violets are <span style="color:blue"> blue </span>.
+
 ## 1 - GESTÃO DE REQUISITOS
 
 ### 1.1	- Apresentação da Necessidade do Projeto
