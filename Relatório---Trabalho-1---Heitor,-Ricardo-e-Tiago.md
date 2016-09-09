@@ -71,6 +71,7 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 | RNF15         	| Um atleta pode realizar a inscrição em Evento de Competição em uma categoria individual de Kata, uma categoria de Kata Equipe e uma categoria de Kumitê respeitando sempre sua idade, graduação e peso. 	|                  	|
 
 
+
 ## 2 - PROJETO DETALHADO
 
 ### 2.1	- Diagramas para exemplificar a Solução
@@ -81,7 +82,7 @@ Heitor irá fazer.
 ### 2.3	- Descrição da Tecnologia Utilizada
 
 ### 2.4	- Telas do Sistema
-	Se não me engano ricardo já havia começado a fazer no balsamik moockup.
+Se não me engano ricardo já havia começado a fazer no balsamik moockup.
 
 
 
