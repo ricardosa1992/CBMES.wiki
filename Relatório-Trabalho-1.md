@@ -121,7 +121,13 @@ A fachada é a divisão entre o que o usuário vê e a implementação das regra
 
 Como o sistema não será nosso, mas sim da Corpo de Bombeiros Militar do Espírito Santo - CBMES, optamos por utilizar uma linguagem já utilizada dentro da corporação, para assim facilitar manutenção que será aplicada pelos mesmos. 
 
-? Pq VRaptor? e etc.
+#### 2.3.2 - VRaptor
+
+Como JAVA é mais complicado para se desenvolver, do que outras linguagens, optamos por utilizar o VRaptor, iniciativa brasileira para Controller MVC, é utilizado para facilitar o desenvolvimento web, evitando o contato com as classes pouco amigáveis do javax.servlet, deixando o código legível e desacoplado, ideal para testes. Com isso esperamos agilizar e facilitar o desenvolvimento do sistema na linguagem JAVA.
+
+#### 2.3.3 - MySQL
+
+Optamos pelo MySQL simplesmente pelo mesmo motivo que optamos pelo JAVA, facilitar a manutenção por parte da CBMES. Alem de se um dos bancos mais conhecidos do mercado e ser opensource.
 
 ### 2.4	- Telas do Sistema
 Se não me engano ricardo já havia começado a fazer no balsamik moockup.
