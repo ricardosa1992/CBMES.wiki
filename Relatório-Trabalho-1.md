@@ -173,13 +173,18 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 * Travis
 * Slack
 
+#### GitHub
+
 Será utilizado o GitHub como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
+
+GitHub é um sistema de controle de versão de arquivos. Através deles podemos desenvolver projetos na qual diversas pessoas podem contribuir simultaneamente no mesmo, editando e criando novos arquivos e permitindo que os mesmos possam existir sem o risco de suas alterações serem sobrescritas.
+
 
 #### Travis CI
 
-O Travis CI é um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub. Ele é gratuito para repositórios públicos e pago para repositórios privados.
+O GitHub será atrelado ao Travis. O Travis CI é um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub. Ele é gratuito para repositórios públicos e pago para repositórios privados.
 
-A característica mais importante do CI está seu reporting. O fato de que é possível ver se um commit foi feito, teste estão falharam, quem fez o quê, quando e como, essas coisas fazem do Travis uma ferramenta valiosa no conjunto de ferramentas de um projeto.
+A característica mais importante do CI está seu reporting. O fato de que é possível ver se um commit foi feito, teste estão falharam, quem fez o quê, quando e como, tudo isso é notificado por e-mail, essas coisas fazem do Travis uma ferramenta valiosa no conjunto de ferramentas de um projeto.
 
 Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá executar os seguintes passos:
 * Criar uma máquina virtual em branco
@@ -187,3 +192,9 @@ Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá execu
 * Fazer o deploy da aplicação
 * Rodar os testes
 * Notificar o usuário (via e-mail, por exemplo, mas no nosso caso será via Slack)
+
+#### Slack
+
+Slack é um software de comunicação de equipes com suporte a canais, conversas privadas, integração com serviços externos.
+
+O Slack conta com milhares de integrações de outros serviços, como o popular Trello. Você é notificado, por exemplo, sobre cards que mencionam seu nome ou prazos finais de tarefas que estão se aproximando, tudo isso diretamente no ambiente de discussão da sua equipe. Dito isso usaremos isso mas integrado com o Travis, ou seja, aquela função do Travis de notificação por e-mail que foi citada acima agora essas notificações serão redirecionadas para o grupo do projeto no Slack, também deixando nossos e-mail mais limpos.
