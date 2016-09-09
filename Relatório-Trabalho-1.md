@@ -113,7 +113,7 @@ A fachada é a divisão entre o que o usuário vê e a implementação das regra
 
 ### 2.3	- Descrição da Tecnologia Utilizada
 
-##### Tecnologias
+#### Tecnologias
 
 * JAVA
 * VRaptor
@@ -158,11 +158,11 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 * ALTERADO
 * ATUALIZADO
 
-##### Tente ser descritivo:
+#### Tente ser descritivo:
 * CORRIGIDO bug de SQL da ação de suspender cliente de biblioteca
 * CORRIGIDO bug durante o login que dava erro de SQL quando mais de um IP era fornecido pelo cliente
 
-##### Evite descrições como:
+#### Evite descrições como:
 * Corrigido bug
 * Função do programa feita
 
