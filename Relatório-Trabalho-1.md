@@ -1,11 +1,5 @@
 # Sistema de Controle de Disponibilidade do CBMES
 
-<p style='color:red'>This is some red text.</p>
-
-<font color="red">This is some text!</font>
-
-These are <b style='color:red'>red words</b>
-
 ## 1 - GESTÃO DE REQUISITOS
 
 ### 1.1	- Apresentação da Necessidade do Projeto
