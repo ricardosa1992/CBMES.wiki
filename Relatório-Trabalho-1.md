@@ -133,9 +133,20 @@ Optamos pelo MySQL simplesmente pelo mesmo motivo que optamos pelo JAVA, facilit
 
 ### 2.4	- Telas do Sistema
 
-#### 2.4.1 - Telas de Login
+#### 2.4.1 - Tela de Login
 
-![](https://lh6.googleusercontent.com/RXp1FQW6kcCkBO3LZXWGLivFqJOh86PNWXhYOrB2-kFtg2U0Tg5oVd5-l5FnLcT6d0mZwKzTa84_3-Y=w1366-h662)
+![](https://lh3.googleusercontent.com/xDvAfX7f4XkMbfpVRdG4NtMY9FF7JZ-HYYBpQTH3ZGw_k2nyoJm6nPxOJRnYVvvpAvEEAPcYQMBOyBw=w1366-h662)
+
+
+#### 2.4.2 - Tela de Cadastro de uma Unidade
+
+![](https://lh4.googleusercontent.com/yTXo20JheUYbsR8HqjFo68PUvYu3Gjnqqxg-jiUTJJyv30PrqiAh8nfqBZ8BalQpa-nCS63SsKS6q3E=w1366-h662)
+
+#### 2.4.3 - Tela para adicionar os responsáveis pela Unidade
+
+![](https://lh6.googleusercontent.com/w4aIVih5e4EXPgbXN6GCgLDOyZsVd0a8UwvbXfVEOGU2ll3MuTK4E7bNaKk1QPIy_Fb0vDUC3bX5h-w=w1366-h662)
+
+#### 2.4.4 - Tela para adicionar os responsáveis pela Unidade
 
 ## 3 - GESTÃO DE CONFIGURAÇÃO
 
