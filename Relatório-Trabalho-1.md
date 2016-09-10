@@ -133,7 +133,7 @@ Optamos pelo MySQL simplesmente pelo mesmo motivo que optamos pelo JAVA, facilit
 
 ### 2.4	- Telas do Sistema
 
-# Se não me engano ricardo já havia começado a fazer no balsamik moockup.
+
 
 ## 3 - GESTÃO DE CONFIGURAÇÃO
 
