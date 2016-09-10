@@ -135,7 +135,7 @@ Optamos pelo MySQL simplesmente pelo mesmo motivo que optamos pelo JAVA, facilit
 
 #### 2.4.1 - Telas de Login
 
-https://lh6.googleusercontent.com/RXp1FQW6kcCkBO3LZXWGLivFqJOh86PNWXhYOrB2-kFtg2U0Tg5oVd5-l5FnLcT6d0mZwKzTa84_3-Y=w1366-h662
+![](https://lh6.googleusercontent.com/RXp1FQW6kcCkBO3LZXWGLivFqJOh86PNWXhYOrB2-kFtg2U0Tg5oVd5-l5FnLcT6d0mZwKzTa84_3-Y=w1366-h662)
 
 ## 3 - GESTÃO DE CONFIGURAÇÃO
 
