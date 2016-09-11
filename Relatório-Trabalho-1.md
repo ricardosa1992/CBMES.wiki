@@ -18,7 +18,13 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 
 ### 1.3	- Diagramas para exemplificar o Domínio
 
-# NÃO SEI QUEM FEZ
+Apresentamos na figura abaixo diagrama de classes orientado a objetos para especificação do domínio do problema. São apresentados como objetos principais o Sistema de Comando em Operações denominado pela sigla SCO e Unidade. Estes objetos considerados principais são compostos armazenam seu efetivos, viaturas e equipamentos que diariamente compõe os Recursos Operacionais através da constituição de Equipes possuem pessoas e podem possuir viaturas e equipamentos.
+
+Além deste gerenciamento básico é importante controlar o status em que estes recursos operacionais se encontram e com isto armazenar informações quando uma equipe é empenhada ou quando uma viatura ou equipamento encontra-se em manutenção. E com estas informações atualizadas em tempo real a Diretoria de Operações responsável por compor um SCO para um evento é capaz de realizar esta ação com tempo reduzido.
+
+![N|Solid](https://uploaddeimagens.com.br/imagens/1-png--3312)
+
+##### Figura 1: Diagrama com os Objetos do DomínioL
 
 ### 1.4	- Rastreabilidade dos Requisitos
 
@@ -77,7 +83,17 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 
 ### 2.1	- Diagramas para exemplificar a Solução
 
-# Heitor irá fazer.
+![N|Solid](https://uploaddeimagens.com.br/imagens/2-png--2245)
+
+##### Figura 2: Diagrama de Classes UML
+
+![N|Solid](https://uploaddeimagens.com.br/imagens/2-png--2245)
+
+##### Figura 3: Modelo do Entidade Relacionamento
+
+![N|Solid](https://uploaddeimagens.com.br/imagens/4-png--1124)
+
+##### Figura 4: Diagrama de Implantação
 
 ### 2.2	- Definição da Arquitetura de Software
 
@@ -86,6 +102,8 @@ A arquitetura de software do sistema baseia-se em uma combinação dos estilos d
 O projeto deve ser fortemente orientado a baixo acoplamento e alta coesão, primando pela melhor separação de responsabilidades. Todo o projeto deverá ser feito utilizando um arquitetura separada em camadas conforme apresentado como requisito não funcional, onde cada camada conterá apenas os algorítimos relacionados à sua responsabilidade.
 
 A camada de View (Interface) deve conter apenas as lógicas de telas, validações de campos, acionamentos de comandos, códigos para design de interface etc. A camada de Controle deve conter as lógicas de autenticação, auditoria, manutenção de usuários, logicas não relacionadas a interfaces gráficas, regras de negócio, dados (comandos sql ou para utilização de mecanismos de persistência ORM) e segurança. A camada de modelo conterá os objetos mapeados para a implementação contendo seus atributos e métodos para interação dos objetos.
+
+![N|Solid](https://uploaddeimagens.com.br/imagens/5-png--814)
 
 ### 2.3	- Descrição da Tecnologia Utilizada
 
@@ -135,6 +153,8 @@ Como JAVA é mais complicado para se desenvolver, do que outras linguagens, opta
 
 #### 2.4.4 - Tela para adicionar os responsáveis pela Unidade
 
+
+
 ## 3 - GESTÃO DE CONFIGURAÇÃO
 
 ### 3.1 - Metodologia
@@ -178,7 +198,6 @@ Os commits devem possuir suas mensagens escritas em português e seguir o padrã
 Será utilizado o GitHub como ferramenta de apoio para a gerência de configuração do projeto, como controle de armazenamento e de versão.
 
 GitHub é um sistema de controle de versão de arquivos. Através deles podemos desenvolver projetos na qual diversas pessoas podem contribuir simultaneamente no mesmo, editando e criando novos arquivos e permitindo que os mesmos possam existir sem o risco de suas alterações serem sobrescritas.
-
 
 #### Travis CI
 
