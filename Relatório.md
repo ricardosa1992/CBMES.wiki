@@ -143,19 +143,35 @@ Como JAVA é mais complicado para se desenvolver, do que outras linguagens, opta
 
 #### 2.4.1 - Tela de Login
 
-![](https://lh3.googleusercontent.com/xDvAfX7f4XkMbfpVRdG4NtMY9FF7JZ-HYYBpQTH3ZGw_k2nyoJm6nPxOJRnYVvvpAvEEAPcYQMBOyBw=w1366-h662)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/813/original/1_Login.png?1473556130)
 
-#### 2.4.2 - Tela de Cadastro de uma Unidade
+#### 2.4.2 - Tela Cadastro Unidade
 
-![](https://lh4.googleusercontent.com/yTXo20JheUYbsR8HqjFo68PUvYu3Gjnqqxg-jiUTJJyv30PrqiAh8nfqBZ8BalQpa-nCS63SsKS6q3E=w1366-h662)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/819/original/2_Cadastrar_Unidade.png?1473556461)
 
-#### 2.4.3 - Tela para adicionar os responsáveis pela Unidade
+#### 2.4.3 - Tela Adicionar Responsáveis
 
-![](https://lh6.googleusercontent.com/w4aIVih5e4EXPgbXN6GCgLDOyZsVd0a8UwvbXfVEOGU2ll3MuTK4E7bNaKk1QPIy_Fb0vDUC3bX5h-w=w1366-h662)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/820/original/3_Adicionar_Comandante_e_SubComandante.png?1473556482)
 
-#### 2.4.4 - Tela para adicionar os responsáveis pela Unidade
+#### 2.4.4 - Tela Cadastro Militar
 
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/823/original/4_Cadastro_Bombeiro.png?1473556614)
 
+#### 2.4.5 - Tela Cadastro Materiais
+
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/824/original/5_Cadastro_Materiais.png?1473556657)
+
+#### 2.4.6 - Tela Cadastro Viaturas
+
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/828/original/6_Cadastro_Viaturas.png?1473556781)
+
+#### 2.4.7 - Tela Criar SCO
+
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/829/original/7_Montar_SCO.png?1473556806)
+
+#### 2.4.8 - Tela AdicionarRecursosSCO
+
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/830/original/8_Adicionar_Recursos.png?1473556827)
 
 ## 3 - GESTÃO DE CONFIGURAÇÃO
 
