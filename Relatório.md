@@ -145,33 +145,51 @@ Como JAVA é mais complicado para se desenvolver, do que outras linguagens, opta
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/813/original/1_Login.png?1473556130)
 
+O acesso ao sistema será liberado somente para pessoas autorizadas, nessa tela o usuário poderá entrar com seu login e senha para ter acesso ao sistema.
+
 #### 2.4.2 - Tela Cadastro Unidade
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/819/original/2_Cadastrar_Unidade.png?1473556461)
+
+Nessa tela será realizado o cadastro de uma unidade, o usuário entrará com os dados da unidade e em seguida terá que adicionar um Comandante e Subcomandante, que serão os responsáveis pela Unidade, ao se clicar no botão de adicionar no Comandante ou Subcomandante a tela Adicionar Responsáveis será exibida para a seleção dos mesmos.
 
 #### 2.4.3 - Tela Adicionar Responsáveis
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/820/original/3_Adicionar_Comandante_e_SubComandante.png?1473556482)
 
+Nessa tela será possível a seleção de um Comandante e Subcomandante que serão responsáveis pela Unidade. O usuário poderá filtrar a lista pelo posto, na lista poderá selecionar a linha desejada e ao clicar em salvar a opção escolhida será salva.
+
 #### 2.4.4 - Tela Cadastro Militar
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/823/original/4_Cadastro_Bombeiro.png?1473556614)
+
+Nessa tela será realizado o cadastro dos militares de uma Unidade, o usuário entrará com os dados pessoais e endereço do militar, ao clicar em salvar o militar será cadastrado na Unidade.
 
 #### 2.4.5 - Tela Cadastro Materiais
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/824/original/5_Cadastro_Materiais.png?1473556657)
 
+Nessa tela será possível cadastrar os materiais que ficarão no almoxarifado de uma Unidade, o usuário entrará com os dados do equipamento e ao clicar em salvar ele será cadastrado no sistema.
+
 #### 2.4.6 - Tela Cadastro Viaturas
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/828/original/6_Cadastro_Viaturas.png?1473556781)
+
+Nessa tela será realizado o cadastro das viaturas de uma Unidade, o usuário entrara com os dados do veículo e ao clicar em salvar o veículo será cadastrado.
 
 #### 2.4.7 - Tela Criar SCO
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/829/original/7_Montar_SCO.png?1473556806)
 
+Nessa tela será realizada a criação de um SCO, o usuário entrará com os dados do SCO e logo em seguida deverá adicionar os recursos na tela AdicionarRecursosSCO, os recursos adicionados serão listados na tabela contendo em cada linha a Unidade e os recursos alocados da mesma, ao clicar em salvar o SCO será criado.
+
 #### 2.4.8 - Tela AdicionarRecursosSCO
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/830/original/8_Adicionar_Recursos.png?1473556827)
+
+Nessa tela o usuário fará a alocação dos recursos das Unidades para a criação do SCO, nessa lista serão exibidos os recursos disponíveis nas Unidades, ele terá a opção de filtrar por Unidade e por Tipo de Recurso (Viatura, Bombeiro, Equipamentos), para se alocar um recurso o usuário deve selecionar a linha desejada e ao clicar em adicionar o recurso será adicionado na lista de recursos alocados na criação do SCO.
+
+
 
 ## 3 - GESTÃO DE CONFIGURAÇÃO
 
