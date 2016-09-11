@@ -105,6 +105,8 @@ A camada de View (Interface) deve conter apenas as lógicas de telas, validaçõ
 
 ![N|Solid](https://uploaddeimagens.com.br/imagens/5-png--814)
 
+##### Figura 5: Arquitetura de Software
+
 ### 2.3	- Descrição da Tecnologia Utilizada
 
 Nesta seção descrevemos objetivamente as tecnologias utilizadas na primeira parte do desenvolvimento do projeto.
