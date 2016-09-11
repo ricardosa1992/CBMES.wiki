@@ -91,7 +91,12 @@ A camada de View (Interface) deve conter apenas as lógicas de telas, validaçõ
 
 #### Tecnologias
 
-
+| Ferramenta | Tipo                      |
+|------------|---------------------------|
+| Java       | Linguagem de Programação  |
+| PostgreSQL | Banco de Dados Relacional |
+| JPA        | Framework ORM             |
+| VRaptor    | Framework UI              |
 
 #### 2.3.1 - JAVA
 
@@ -100,6 +105,11 @@ Como o sistema não será nosso, mas sim da Corpo de Bombeiros Militar do Espír
 #### 2.3.2 - PostgreSQL
 
 Optamos pelo PostgreSQL pelo mesmo motivo que optamos pelo JAVA, facilitar a manutenção por parte da CBMES. Alem de se um banco bem robusto e ser opensource.
+
+#### 2.3.3 JPA
+
+JPA é uma especificação de Persistência da plataforma Java, para persistir as classes java em bancos de dados relacionais.
+Java Persistenci API. Isso facilitara a utilização do banco em Java.
 
 #### 2.3.4 - VRaptor
 
