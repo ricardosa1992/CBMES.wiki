@@ -83,15 +83,12 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 ### 2.1	- Diagramas para exemplificar a Solução
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/794/original/2.png?1473554756)
-
 ##### Figura 2: Diagrama de Classes UML
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/806/original/3.png?1473555763)
-
 ##### Figura 3: Modelo do Entidade Relacionamento
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/800/original/4.png?1473555181)
-
 ##### Figura 4: Diagrama de Implantação
 
 ### 2.2	- Definição da Arquitetura de Software
@@ -103,7 +100,6 @@ O projeto deve ser fortemente orientado a baixo acoplamento e alta coesão, prim
 A camada de View (Interface) deve conter apenas as lógicas de telas, validações de campos, acionamentos de comandos, códigos para design de interface etc. A camada de Controle deve conter as lógicas de autenticação, auditoria, manutenção de usuários, logicas não relacionadas a interfaces gráficas, regras de negócio, dados (comandos sql ou para utilização de mecanismos de persistência ORM) e segurança. A camada de modelo conterá os objetos mapeados para a implementação contendo seus atributos e métodos para interação dos objetos.
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/803/original/5.png?1473555302)
-
 ##### Figura 5: Arquitetura de Software
 
 ### 2.3	- Descrição da Tecnologia Utilizada
