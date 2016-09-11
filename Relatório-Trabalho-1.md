@@ -89,6 +89,10 @@ A camada de View (Interface) deve conter apenas as lógicas de telas, validaçõ
 
 ### 2.3	- Descrição da Tecnologia Utilizada
 
+Nesta seção descrevemos objetivamente as tecnologias utilizadas na primeira parte do desenvolvimento do projeto.
+
+O sistema em questão trata-se de um Sistema de Informação e levando em consideração suas características, optamos por escolher as seguintes tecnologias:
+
 #### Tecnologias
 
 | Ferramenta | Tipo                      |
