@@ -133,7 +133,7 @@ Optamos pelo PostgreSQL pelo mesmo motivo que optamos pelo JAVA, facilitar a man
 #### 2.3.3 JPA
 
 JPA é uma especificação de Persistência da plataforma Java, para persistir as classes java em bancos de dados relacionais.
-Java Persistenci API. Isso facilitara a utilização do banco em Java.
+Java Persistenci API. Isso facilitará a utilização do banco em Java.
 
 #### 2.3.4 - VRaptor
 
