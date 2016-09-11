@@ -23,7 +23,6 @@ Apresentamos na figura abaixo diagrama de classes orientado a objetos para espec
 Além deste gerenciamento básico é importante controlar o status em que estes recursos operacionais se encontram e com isto armazenar informações quando uma equipe é empenhada ou quando uma viatura ou equipamento encontra-se em manutenção. E com estas informações atualizadas em tempo real a Diretoria de Operações responsável por compor um SCO para um evento é capaz de realizar esta ação com tempo reduzido.
 
 ![N|Solid](https://uploaddeimagens.com.br/images/000/715/792/original/1.png?1473554631)
-
 ##### Figura 1: Diagrama com os Objetos do DomínioL
 
 ### 1.4	- Rastreabilidade dos Requisitos
