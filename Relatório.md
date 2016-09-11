@@ -22,7 +22,7 @@ Apresentamos na figura abaixo diagrama de classes orientado a objetos para espec
 
 Além deste gerenciamento básico é importante controlar o status em que estes recursos operacionais se encontram e com isto armazenar informações quando uma equipe é empenhada ou quando uma viatura ou equipamento encontra-se em manutenção. E com estas informações atualizadas em tempo real a Diretoria de Operações responsável por compor um SCO para um evento é capaz de realizar esta ação com tempo reduzido.
 
-![N|Solid](https://uploaddeimagens.com.br/imagens/1-png--3312)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/792/original/1.png?1473554631)
 
 ##### Figura 1: Diagrama com os Objetos do DomínioL
 
@@ -83,15 +83,15 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 
 ### 2.1	- Diagramas para exemplificar a Solução
 
-![N|Solid](https://uploaddeimagens.com.br/imagens/2-png--2245)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/794/original/2.png?1473554756)
 
 ##### Figura 2: Diagrama de Classes UML
 
-![N|Solid](https://uploaddeimagens.com.br/imagens/2-png--2245)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/806/original/3.png?1473555763)
 
 ##### Figura 3: Modelo do Entidade Relacionamento
 
-![N|Solid](https://uploaddeimagens.com.br/imagens/4-png--1124)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/800/original/4.png?1473555181)
 
 ##### Figura 4: Diagrama de Implantação
 
@@ -103,7 +103,7 @@ O projeto deve ser fortemente orientado a baixo acoplamento e alta coesão, prim
 
 A camada de View (Interface) deve conter apenas as lógicas de telas, validações de campos, acionamentos de comandos, códigos para design de interface etc. A camada de Controle deve conter as lógicas de autenticação, auditoria, manutenção de usuários, logicas não relacionadas a interfaces gráficas, regras de negócio, dados (comandos sql ou para utilização de mecanismos de persistência ORM) e segurança. A camada de modelo conterá os objetos mapeados para a implementação contendo seus atributos e métodos para interação dos objetos.
 
-![N|Solid](https://uploaddeimagens.com.br/imagens/5-png--814)
+![N|Solid](https://uploaddeimagens.com.br/images/000/715/803/original/5.png?1473555302)
 
 ##### Figura 5: Arquitetura de Software
 
