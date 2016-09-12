@@ -1,4 +1,4 @@
-# Sistema de Controle de Disponibilidade do CBMES
+![](http://imgur.com/41vv9Mi)# Sistema de Controle de Disponibilidade do CBMES
 
 ## 1 - GESTÃO DE REQUISITOS
 
@@ -29,7 +29,7 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 ### 1.4	- Rastreabilidade dos Requisitos
 
 #### 1.4.1 Requisitos Funcionais
-![](http://imgur.com/41vv9Mi)
+
 
 #### 1.4.2 Requisitos Não Funcionais
 
