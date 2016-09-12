@@ -1,4 +1,4 @@
-![](http://imgur.com/41vv9Mi)# Sistema de Controle de Disponibilidade do CBMES
+![N|Solid](http://imgur.com/41vv9Mi)# Sistema de Controle de Disponibilidade do CBMES
 
 ## 1 - GESTÃO DE REQUISITOS
 
