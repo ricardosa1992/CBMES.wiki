@@ -53,30 +53,43 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 
 | Identificador 	| Descrição                                          	| Depende 	|
 |---------------	|----------------------------------------------------	|---------	|
-| RNF1          	| Serviços Web hospedados em servidor                	|         	|
-| RNF2          	| Banco de dados persistente para armazenar os dados 	| RNF1    	|
-| RNF3          	| Integridade e segurança nos dados armazenados      	| RNF2    	|
+| RNF1| Serviços Web hospedados em servidor |  |
+| RNF2 | Banco de dados persistente para armazenar os dados | RNF1 |
+| RNF3 |Integridade e segurança nos dados armazenados |RNF2  |
+| RNF4 |Tempo máximo de indisponibilidade deve ser de 30 minutos |  |
+| RNF5 |Autenticação de Usuário para consumo de webservices do sistema por sistemas externos |  |
+| RNF6 |Integração com SIARHES/SAFO para obtenção das informações de Militares |  |
+| RNF7 |Integração com o DEON para obtenção de informações do estado das Viaturas e Equipes |  |
+| RNF8 |Use de Design responsivo nas interfaces Gráficas |  |
+| RNF9 |Compatibilidade com sistemas Windows e Linux |  |
+| RNF10 |Compatibilidade mínima com navegadores Mozilla Firefox e Google Chrome |  |
+| RNF11 |Divisão arquitetural do sistema em camadas para desacoplamento |  |
 
 
 #### 1.4.3 Regras de Negócio
 
 | Identificador 	| Descrição                                                                                                                                                                                               	| Depende          	|
 |---------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------	|
-| RNF1          	| As Pessoas possuem dados pessoais, como Matricula e telefones                                                                                                                                           	|                  	|
-| RNF2          	| Um Militar possui Posto\Graduação e seus cursos                                                                                                                                                         	| RNF1             	|
-| RNF3          	| As associações possuem dados como código da associação, data de fundação, sigla, nome completo, nome do presidente, e-mail e telefone.                                                                  	|                  	|
-| RNF4          	| Um Civil possui origem e função                                                                                                                                                                         	| RN1              	|
-| RNF5          	| Um Recurso Operacional possui equipes, equipamentos, viaturas, data e hora de inicio, data e hora de fim e seus empenhos.                                                                               	|                  	|
-| RNF6          	| Uma unidade possui seu nome, comandante, subcomante, recursos operacionais, equipamentos, pessoas e viaturas.                                                                                           	| RN1              	|
-| RNF7          	| Para progredir de Kyu ou Dan o atleta deve estar na graduação imediatamente anterior e ser aprovado em exame de faixa.                                                                                  	| RDN3             	|
-| RNF8          	| Uma competição é composta por um ou mais eventos                                                                                                                                                        	|                  	|
-| RNF9          	| Uma copa ou torneio não é composta de etapas                                                                                                                                                            	|                  	|
-| RNF10         	| Em caso de troca de associação o atleta solicita a FEK que realiza e mantém o histórico deste atleta                                                                                                    	| RDN1, RDN2, RDN4 	|
-| RNF11         	| Um Campeonato, Copa ou Torneio possui três tipos de modalidades Kata (Demonstração individual), Kata Equipe (Demonstração coletiva) e Kumitê (confronto entre dois atletas).                            	|                  	|
-| RNF12         	| Os atletas são divididos em categorias de acordo com o Tipo de modalidade, Idade, Graduação e Peso.                                                                                                     	| RDN9             	|
-| RNF13         	| As categorias são definidas no início de cada ano e perduram por todo o Competição.                                                                                                                     	|                  	|
-| RNF14         	| As Copas ou torneios podem possuir divisão de categorias específica.                                                                                                                                    	| RDN9             	|
-| RNF15         	| Um atleta pode realizar a inscrição em Evento de Competição em uma categoria individual de Kata, uma categoria de Kata Equipe e uma categoria de Kumitê respeitando sempre sua idade, graduação e peso. 	|                  	|
+| RN1 | As Pessoas possuem dados pessoais, como Matricula e telefones
+| RN2 |Um Militar possui Posto\Graduação e seus cursos
+| RN3 |As associações possuem dados como código da associação, data de fundação, sigla, nome completo, nome do presidente, e-mail e telefone.
+| RN4 |Um Civil possui origem e função
+| RN5 |Um Curso tem nome e o ano de seu inicio
+| RN6 |Os postos e graduações são: Aluno Soldado (Al Sd), Soldado (Sd), Cabo (Cb), Terceiro Sargento (3º Sgt), Segundo Sargento (2º Sgt), Primeiro Sargento (1º Sgt), Sub Tenente (ST), Segundo Tenente (2º Ten), Primeiro Tenente (1º Ten), Capitão (Cap), Major (Maj), Tenente Coronel (Ten Cel) e Coronel (Cel).
+| RN7 |Os Dados de uma viatura são prefixo, placa, estado, marca, modelo, ano de fabricação, tipo de Combustível, categoria, tipo de viatura, capacidade de água, capacidade de pessoas, histórico de KM, histórico de Manutenção, se esta alocada e se é viatura do CBMES.
+| RN8 |Os Tipos de combustível são: Gasolina Comum, Gasolina Aditivada, Gasolina Misturada (2T), Etanol, Diesel Comum e Diesel S10
+| RN9 |Os Tipos de viataura são: ATB, ABTS, TP, AT, ABSL, MT, TE, TNE, MA e Resgate
+| RN10 |As Categorias de Viatura são: Administrativa, Operacional e Aquática
+| RN11 |Os Status de viatura e equipamentos são: Disponível, Alocada, Empenhada e Em Manutenção.
+| RN12 |Um Recurso Operacional possui equipes, equipamentos, viaturas, data e hora de inicio, data e hora de fim e seus empenhos.
+| RN13 |Uma unidade possui seu nome, comandante, subcomante, recursos operacionais, equipamentos, pessoas e viaturas.
+| RN14 |Uma equipe é composta por um ou mais militares
+| RN15 |O registro de um empenho de recurso operacional deve possuir a descrição, a data de inicio e a data final
+| RN16 |Para alterar o estado de uma viatura para Em manutenção deve-se realizar o registro e manutenção de viatura
+| RN17 |O registro de uma manutenção de viatura deve possuir data, motivo, numero da ordem de serviço, itens da ordem de serviço e observações
+| RN18 |Para compor um SCO somente estarão disponíveis o efetivo, viaturas e equipamentos que não se encontram alocados, em manutenção ou empenhados.
+
+
 
 
 
