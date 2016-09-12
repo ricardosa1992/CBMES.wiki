@@ -29,7 +29,7 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 ### 1.4	- Rastreabilidade dos Requisitos
 
 #### 1.4.1 Requisitos Funcionais
-![](https://drive.google.com/drive/folders/0B2TqdksGTxlqdzJNZ0VWVm9UVUk)
+![](http://imgur.com/41vv9Mi)
 
 #### 1.4.2 Requisitos Não Funcionais
 
