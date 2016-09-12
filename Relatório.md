@@ -30,6 +30,24 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 
 #### 1.4.1 Requisitos Funcionais
 
+| Identificador 	| Descrição                                          	| Depende 	|
+|---------------	|----------------------------------------------------	|---------	|
+|RF1                | O sistema deve permitir cadastro de Pessoa|                | 
+|RF2                |O sistema deve permtir o cadastro de Militar (Pessoa)|                |
+|RF3                |O sistema deve permitir o cadastro de Civil (Pessoa)|                |
+|  RF4              |O sistema deve permitir cadastro de Unidade|                |
+|    RF5            |O sistema deve permitir cadastro de Recurso Operacional|                |
+|       RF6         |O sistema deve permitir cadastro de Equipes|                |
+|   RF7             |O sistema deve permitir o cadastro Equipamento|                |
+|  RF8              |O sistema deve permitir cadastro de Cursos|                |
+|    RF9            |O sistema deve permitir o cadastro de Viaturas|                |
+|     RF10           |O sistema deve permitir o cadastro de SCO|                |
+|        RF11        |O sistema deve controlar a manutenção de viaturas|                |
+|RF12                |O sistema deve controlar a manutenção de equipamentos|                |
+|   RF13             |O sistema deve controlar a kilometragem das viaturas|                |
+|      RF14          |O sistema deve controlar os cursos de uma Pessoa|                |
+|    RF15            |O sistema deve controlar o empenho de Recursos Operacionais|                |
+
 
 #### 1.4.2 Requisitos Não Funcionais
 
