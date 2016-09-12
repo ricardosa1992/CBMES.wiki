@@ -70,23 +70,23 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 
 | Identificador 	| Descrição                                                                                                                                                                                               	| Depende          	|
 |---------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------	|
-| RN1 | As Pessoas possuem dados pessoais, como Matricula e telefones
-| RN2 |Um Militar possui Posto\Graduação e seus cursos
-| RN3 |As associações possuem dados como código da associação, data de fundação, sigla, nome completo, nome do presidente, e-mail e telefone.
-| RN4 |Um Civil possui origem e função
-| RN5 |Um Curso tem nome e o ano de seu inicio
-| RN6 |Os postos e graduações são: Aluno Soldado (Al Sd), Soldado (Sd), Cabo (Cb), Terceiro Sargento (3º Sgt), Segundo Sargento (2º Sgt), Primeiro Sargento (1º Sgt), Sub Tenente (ST), Segundo Tenente (2º Ten), Primeiro Tenente (1º Ten), Capitão (Cap), Major (Maj), Tenente Coronel (Ten Cel) e Coronel (Cel).
+| RN1 | As Pessoas possuem dados pessoais, como Matricula e telefones| |
+| RN2 |Um Militar possui Posto\Graduação e seus cursos| RN1  |
+| RN3 |As associações possuem dados como código da associação, data de fundação, sigla, nome completo, nome do presidente, e-mail e telefone. |   |
+| RN4 |Um Civil possui origem e função|  RN1 |
+| RN5 |Um Curso tem nome e o ano de seu inicio|   |
+| RN6 |Os postos e graduações são: Aluno Soldado (Al Sd), Soldado (Sd), Cabo (Cb), Terceiro Sargento (3º Sgt), Segundo Sargento (2º Sgt), Primeiro Sargento (1º Sgt), Sub Tenente (ST), Segundo Tenente (2º Ten), Primeiro Tenente (1º Ten), Capitão (Cap), Major (Maj), Tenente Coronel (Ten Cel) e Coronel (Cel).|   RN2|
 | RN7 |Os Dados de uma viatura são prefixo, placa, estado, marca, modelo, ano de fabricação, tipo de Combustível, categoria, tipo de viatura, capacidade de água, capacidade de pessoas, histórico de KM, histórico de Manutenção, se esta alocada e se é viatura do CBMES.
 | RN8 |Os Tipos de combustível são: Gasolina Comum, Gasolina Aditivada, Gasolina Misturada (2T), Etanol, Diesel Comum e Diesel S10
 | RN9 |Os Tipos de viataura são: ATB, ABTS, TP, AT, ABSL, MT, TE, TNE, MA e Resgate
 | RN10 |As Categorias de Viatura são: Administrativa, Operacional e Aquática
 | RN11 |Os Status de viatura e equipamentos são: Disponível, Alocada, Empenhada e Em Manutenção.
-| RN12 |Um Recurso Operacional possui equipes, equipamentos, viaturas, data e hora de inicio, data e hora de fim e seus empenhos.
-| RN13 |Uma unidade possui seu nome, comandante, subcomante, recursos operacionais, equipamentos, pessoas e viaturas.
+| RN12 |Um Recurso Operacional possui equipes, equipamentos, viaturas, data e hora de inicio, data e hora de fim e seus empenhos.|  RN14 |
+| RN13 |Uma unidade possui seu nome, comandante, subcomante, recursos operacionais, equipamentos, pessoas e viaturas.|   RN1|
 | RN14 |Uma equipe é composta por um ou mais militares
 | RN15 |O registro de um empenho de recurso operacional deve possuir a descrição, a data de inicio e a data final
 | RN16 |Para alterar o estado de uma viatura para Em manutenção deve-se realizar o registro e manutenção de viatura
-| RN17 |O registro de uma manutenção de viatura deve possuir data, motivo, numero da ordem de serviço, itens da ordem de serviço e observações
+| RN17 |O registro de uma manutenção de viatura deve possuir data, motivo, numero da ordem de serviço, itens da ordem de serviço e observações|  RN16 |
 | RN18 |Para compor um SCO somente estarão disponíveis o efetivo, viaturas e equipamentos que não se encontram alocados, em manutenção ou empenhados.
 
 
