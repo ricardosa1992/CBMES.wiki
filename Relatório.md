@@ -37,10 +37,10 @@ Além deste gerenciamento básico é importante controlar o status em que estes 
 |RF3                |O sistema deve permitir o cadastro de Civil (Pessoa)|    RF1            |
 |  RF4              |O sistema deve permitir cadastro de Unidade|                |
 |    RF5            |O sistema deve permitir cadastro de Recurso Operacional|  RF4              |
-|       RF6         |O sistema deve permitir cadastro de Equipes|  RF1,RF4,RF5              |
-|   RF7             |O sistema deve permitir o cadastro Equipamento|  RF4,RF5              |
+|       RF6         |O sistema deve permitir cadastro de Equipes|  RF1, RF4, RF5              |
+|   RF7             |O sistema deve permitir o cadastro Equipamento|  RF4, RF5              |
 |  RF8              |O sistema deve permitir cadastro de Cursos|                |
-|    RF9            |O sistema deve permitir o cadastro de Viaturas| RF4,RF5               |
+|    RF9            |O sistema deve permitir o cadastro de Viaturas| RF4, RF5               |
 |     RF10           |O sistema deve permitir o cadastro de SCO|                |
 |        RF11        |O sistema deve controlar a manutenção de viaturas| RF9               |
 |RF12                |O sistema deve controlar a manutenção de equipamentos| RF7               |
