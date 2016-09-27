@@ -1,6 +1,6 @@
 # Sistema de Controle de Disponibilidade do CBMES
 
-## 1 - GESTÃO DE REQUISITOS
+## 1 - GERÊNCIA DE REQUISITOS
 
 ### 1.1	- Apresentação da Necessidade do Projeto
 
@@ -201,7 +201,7 @@ Nessa tela o usuário fará a alocação dos recursos das Unidades para a criaç
 
 
 
-## 3 - GESTÃO DE CONFIGURAÇÃO
+## 3 - GERÊNCIA DE CONFIGURAÇÃO
 
 ### 3.1 - Metodologia
 
