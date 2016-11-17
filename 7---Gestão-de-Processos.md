@@ -77,11 +77,11 @@ Existem três tipos de componentes de software que podem ser usados em um proces
 
 
 # Modelo Utilizado
-No desenvolvimento de nosso projeto estamos utilizando um pouco de cada modelo.
+No desenvolvimento de nosso projeto estamos utilizando o modelo incremental.
 
-No inicio do projeto planejamos e definimos tudo que deveria ser feito, como isso utilizando o Modelo em Cascata, porem ao logo do desenvolvimento fomos nos deparando com a necessidade de funcionalidades que não tínhamos previsto, sendo assim nessas partes especificas utilizamos o modelo Desenvolvimento Incremental. E por ultimo, como utilizamos alguns frameworks acabamos reutilizando códigos já prontos. 
+No inicio do projeto planejamos e definimos tudo que deveria ser feito, porem ao logo do desenvolvimento fomos nos deparando com a necessidade de funcionalidades que não tínhamos previsto, sendo assim utilizamos o modelo Desenvolvimento Incremental, onde íamos nos deparando com as necessidades de novas funcionalidades e íamos implementando-as.
 
-Dados a nossa forma de trabalho e a alguns imprevisto utilizamos os três modelos.
+Dados a nossa forma de trabalho e a alguns imprevisto utilizamos o modelo incremental.
 
 
 
