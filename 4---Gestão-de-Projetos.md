@@ -357,6 +357,8 @@ No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe
 
 > * Pedir algum modelo da documentação de Gestão de Riscos.
 
+> * Perguntar o que seria essa documentação "Aspectos Avançados".
+
 
 
 # REFERÊNCIAS
