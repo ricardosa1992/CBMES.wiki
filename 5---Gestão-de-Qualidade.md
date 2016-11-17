@@ -45,6 +45,8 @@ Em seu artigo, publicado em 2016, Joao Machini diz que o desejável é não tere
 
 ## Principais testes
 
+> ???? Falta corrigir alguns coisa nos testes, pois com algumas modificações nos caso de uso os testes antigos estão um pouco errados ????
+
 ## Ferramentas usadas nos testes e na qualidade de código
 
 #### SonarQube
