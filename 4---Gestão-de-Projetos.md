@@ -1,7 +1,30 @@
 # INTRODUÇÃO
 Citando a própria MPS "O propósito do processo Gerência de Projetos é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto. O propósito deste processo evolui à medida que a organização cresce em maturidade.".
 
-# Cronograma macro de sprints: datas dos sprints.
+Dados o que a Gerência de Configuração se propõe, existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GPR:
+
+* GPR 1. O escopo do trabalho para o projeto é definido;
+* GPR 3. O modelo e as fases do ciclo de vida do projeto são definidos;
+* GPR 5. O cronograma do projeto, incluindo a definição de marcos e pontos de controle, são estabelecidos e mantidos;
+* GPR 10. Um plano geral para a execução do projeto é estabelecido com a integração de planos específicos;
+* GPR 12. O Plano do Projeto é revisado com todos os interessados e o compromisso com ele é obtido e mantido;
+* GPR 14. Os recursos materiais e humanos bem como os dados relevantes do projeto são monitorados em relação ao planejado;
+* GPR 16. O envolvimento das partes interessadas no projeto é planejado, monitorado e mantido;
+* GPR 17. Revisões são realizadas em marcos do projeto e conforme estabelecido no planejamento;
+* GPR 19. Ações para corrigir desvios em relação ao planejado e para prevenir a repetição dos problemas identificados são estabelecidas, implementadas e acompanhadas até a sua conclusão;
+
+
+
+
+# METODOLOGIA
+No inicio do projeto não conhecíamos nada relacionado a Sprints ou coisas relacionadas. Sendo assim optamos por gerencia o andamento do projeto por meio de um arquivo no Google Drive. La colocamos as atividades que deveriam ser feitas e quem era o responsável pela mesma e no próximo Sprint listamos os resultados do Sprint anterior, também era listado as atividades em geral, que não são especifica de um membro do grupo, como por exemplo, "estudar Git/GitHub".
+
+No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe dentro do GitHub que auxilia na gerencia do projeto, na criação e finalização de sprints. Porem nas três semanas em que os sprints estavam no Projects o mesmo não foi utilizado, assim como aconteceu com o Travis, o grupo no Travis estava criado e integrado com o GitHub porem o grupo continuou utilizando o WhatsApp, o Projects teve o mesmo problema, os membros continuaram a utilizar os arquivo compartilhados no Google Driver, no fim assim como o Travis o Projects foi deixado de lado, e os sprints voltaram para o Google Driver, de onde na pratica nunca saíram de fato.
+
+
+
+
+# HISTORICO DE SPRINTS.
 
 ### Sprint 1 (19/08/2016) <br>
 *	Tarefas: <br>
@@ -192,7 +215,7 @@ Citando a própria MPS "O propósito do processo Gerência de Projetos é estabe
 
 >	Ricardo: Tempo insuficiente para ser feito devido a provas e trabalhos. <br>
 
->	Tiago: Tempo insuficiente para ser feito devido a provas e trabalhos. <br>
+>	Tiago: Passar os sprint atual para o Projects. <br>
 
 >	Thales: Tempo insuficiente para ser feito devido a provas e trabalhos. <br>
 
@@ -215,7 +238,7 @@ Citando a própria MPS "O propósito do processo Gerência de Projetos é estabe
 
 >	Ricardo: Feito. <br>
 
->	Tiago: Feito. <br>
+>	Tiago: Sprints passados para o Projects. <br>
 
 >	Thales: Feito. <br>
 
@@ -260,6 +283,8 @@ Citando a própria MPS "O propósito do processo Gerência de Projetos é estabe
 
 >	Tiago: <br>
 
+> *	Voltar os Sprints para o Google Drive. <br>
+
 > *	Corrigir os erros encontrados na documentação. <br>
 
 > *	Tentar fazer integração com o Travis e o Sonar. <br>
@@ -289,6 +314,8 @@ Citando a própria MPS "O propósito do processo Gerência de Projetos é estabe
 
 > *	Integração com o Sonar local feita. <br>
 
+> *	Transferência dos Sprints para o Google Drive feita. <br>
+
 > *	Não conseguiu fazer Integração com o Travis e o Sonar Web. <br>
 
 *	Tarefas: <br>
@@ -297,9 +324,6 @@ Citando a própria MPS "O propósito do processo Gerência de Projetos é estabe
 
 >	Tiago: Fazer documentação de Gestão de Projetos, Gestão de Qualidade e Gestão de Processos. <br>
 
-#### 2. Backlog de histórias de usuário: lista de histórias de usuário categorizadas e priorizadas.
-
-#### 3. Burn down dos sprints: acompanhamento dos sprints.
 
 
 
