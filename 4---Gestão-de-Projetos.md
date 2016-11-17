@@ -24,7 +24,7 @@ No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe
 
 
 
-# HISTORICO DE SPRINTS.
+# HISTORICO DE SPRINTS
 
 ### Sprint 1 (19/08/2016) <br>
 *	Tarefas: <br>
