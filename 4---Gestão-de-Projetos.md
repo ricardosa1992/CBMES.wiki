@@ -318,18 +318,44 @@ No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe
 
 > *	Não conseguiu fazer Integração com o Travis e o Sonar Web. <br>
 
-*	Tarefas: <br>
+* Tarefas: <br>
 
 >	Ricardo: Corrigir os erros que o Sonar apontar. <br>
 
 >	Tiago: Fazer documentação de Gestão de Projetos, Gestão de Qualidade e Gestão de Processos. <br>
 
-> Grupo
+
+
+### Sprint 13 (18/11/2016) <br>
+*	Resultado Sprint 11: <br>
+
+> Ricardo: <br>
+
+> * Erros apontados pelo Sonar não corrigidos em sua totalidade.
+
+<br>
+
+> Tiago: <br>
+
+> * Documentação de Gestão de Projetos, Gestão de Qualidade e Gestão de Processos feitas, esperar Feedback do Paulo.
+
+* Tarefas: <br>
+
+> Ricardo: 
+
+> * Corrigir os erros que o Sonar apontar. <br>
+
+> <br> Tiago:
+
+> * Fazer documentação de Banco de Dados e que esta umas três semanas em atraso. <br>
+
+> * Fazer documentação de Projeto de Sistema que estão umas cinco semanas em atraso. <br>
+
+> <br> Grupo
 
 > * Na reunião com o Prof. Paulo perguntar o que são esse Itens de Configuração na documentação de Gestão de Configuração.
 
 > * Pedir algum modelo da documentação de Gestão de Riscos.
-
 
 
 
