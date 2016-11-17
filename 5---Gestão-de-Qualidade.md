@@ -47,7 +47,7 @@ Em seu artigo, publicado em 2016, Joao Machini diz que o desejável é não tere
 
 ## Ferramentas usadas nos testes e na qualidade de código
 
-#### SonarQube Platform
+#### SonarQube
 O próprio site do SonarQube se define como sendo uma plataforma de código aberto para gerenciamento da qualidade do código fonte, dedicada a analisar e medir continuamente a qualidade técnica a partir de um portfólio de projetos.
 
 A Plataforma avalia a qualidade do código fonte de acordo com sete eixos: Arquitetura e Projeto, Comentários, Regras de Codificação, Erros Potenciais, Complexidade, Testes Unitários e Duplicações. Ela integra ainda outras ferramentas de análise estática para avaliação do código fonte e posterior extração das métricas de software.
