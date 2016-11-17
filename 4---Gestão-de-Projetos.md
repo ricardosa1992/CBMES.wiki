@@ -131,7 +131,7 @@ o	Heitor: Passar tudo já feito em PHP para Java Desktop. <br>
 
 
 ### Sprint 10 (28/10/2016) <br>
-*	Resultado Sprint 10: <br>
+*	Resultado Sprint 9: <br>
 o	Ricardo: Feito. <br>
 o	Tiago: Feito. <br>
 o	Thales: Feito. <br>
@@ -166,8 +166,8 @@ o	Heitor: Internado no hospital. Não consegue nem digitar. <br>
 
 
 
-### Sprint 11 (11/11/2016) <br>
-*	Resultado Sprint 10: <br>
+### Sprint 12 (11/11/2016) <br>
+*	Resultado Sprint 11: <br>
 
 > Ricardo: <br>
 
