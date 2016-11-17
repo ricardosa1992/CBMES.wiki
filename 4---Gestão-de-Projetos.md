@@ -1,3 +1,6 @@
+# INTRODUÇÃO
+Citando a própria MPS "O propósito do processo Gerência de Projetos é estabelecer e manter planos que definem as atividades, recursos e responsabilidades do projeto, bem como prover informações sobre o andamento do projeto que permitam a realização de correções quando houver desvios significativos no desempenho do projeto. O propósito deste processo evolui à medida que a organização cresce em maturidade.".
+
 #### 1. Cronograma macro de sprints: datas dos sprints.
 
 #### 2. Backlog de histórias de usuário: lista de histórias de usuário categorizadas e priorizadas.
