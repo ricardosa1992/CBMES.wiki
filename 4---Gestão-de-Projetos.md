@@ -324,6 +324,12 @@ No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe
 
 >	Tiago: Fazer documentação de Gestão de Projetos, Gestão de Qualidade e Gestão de Processos. <br>
 
+> Grupo
+
+> * Na reunião com o Prof. Paulo perguntar o que são esse Itens de Configuração na documentação de Gestão de Configuração.
+
+> * Pedir algum modelo da documentação de Gestão de Riscos.
+
 
 
 
