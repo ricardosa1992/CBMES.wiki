@@ -327,7 +327,7 @@ No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe
 
 
 ### Sprint 13 (18/11/2016) <br>
-*	Resultado Sprint 11: <br>
+*	Resultado Sprint 12: <br>
 
 > Ricardo: <br>
 
