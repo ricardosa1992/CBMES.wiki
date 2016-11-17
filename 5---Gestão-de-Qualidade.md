@@ -67,6 +67,10 @@ Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá execu
 * Notificar o usuário (via e-mail, por exemplo, mas no nosso caso será via Slack)
 
 
+#### CUMCUBER
+Segundo o site dos desenvolvedores do Cucumber ele é uma ferramenta/software que os programadores usam para realizar testes em outros softwares. Ele executa testes automatizados escritos em um estilo de desenvolvimento orientado por comportamento, ou em inglês behavior-driven development - BDD. Em seu arquivo ".feature" o teste possui um sintaxe que mesmo alguém que não possua conhecimento técnico conseguirá entender o que o teste propõe.
+
+
 
 
 # REFERÊNCIA
