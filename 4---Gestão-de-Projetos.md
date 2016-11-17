@@ -11,3 +11,5 @@ Citando a própria MPS "O propósito do processo Gerência de Projetos é estabe
 
 # REFERÊNCIAS
 #### KNIBERG. Scrum e XP direto das Trincheiras. Disponível em <https://www.infoq.com/br/minibooks/scrum-xp-from-the-trenches>. Acesso em: 25 out 2016.
+
+#### SOFTEX. MPS.BR - Melhoria de Processo do Software Brasileiro: Guia Geral MPS de Software. Disponível em: http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf. Acesso em: 17 nov 2016.
