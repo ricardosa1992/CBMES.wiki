@@ -582,8 +582,42 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 
 ## 9.5 Backup do Banco de Dados <br>
-
 * ?????? Criar .sh para fazer Backup e restauração automáticas capturando os tempos. ??????
+
+* Especificações do Computador:
+
+> Processador: <br>
+
+> * Série: AMD C-Series 50 (AMD C50 ou C-50) <br>
+
+> * Codinome: Ontario <br>
+
+> * Frequência: 1 Ghz <br>
+
+> * Núcleos: 2 <br>
+
+> * Cache L1: 128 KB <br>
+
+> * Cache L2: 1 MB <br>
+
+> * Consumo de energia: 9 Watt <br>
+
+> * Tecnologia de construção: 40 nm (nanômetros) <br>
+
+> * Soquete: FT1 BGA 413-Ball <br>
+
+> * Recurso: AMD V (tecnologia de virtualização da AMD) <br>
+
+> * Barramento: 64 Bit <br>
+
+> * Ano de lançamento: 2010 <br>
+
+> <br> Memoria RAM: 
+
+> * 2GB - 1333Mhz
+
+> * 4GB - 1600Mhz
+
 
 > Detalhamento do backup. <br>
 > a) Tempo <br>
