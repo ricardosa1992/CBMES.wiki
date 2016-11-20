@@ -439,9 +439,9 @@ CREATE TABLE historicoPostoMilitar (
 ## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
 Link para os codigos SQL: https://github.com/ricardosa1992/CBMES/tree/tiagoassun/bd_sdro
 
-> a) Executar o arquivo denominado "0 - CreateBD" para criar as tabelas. <br>
-> b) Executar os arquivos na ordem de 1 até a 12. <br>
-> c) ATENÇÃO!!! Se for utilizar as funções de inserção de um milhão e meio de registros, favor não executar o arquivo 8 - "insert_viatura". <br>
+> a) Se você estiver no Linux executar o arquivo denominado "exec_cria_tabelas_insere_dadosN.sh" para criar as tabelas e inserções. Se você estiver no Windows executar o arquivo denominado "exec_cria_tabelas_insere_dados.bat" para criar as tabelas e inserções. <br>
+> b) O script por padrão está adicionando os um milhão e meio de registros. <br>
+> c) ATENÇÃO!!! Se for utilizar as funções de inserção de um milhão e meio de registros, favor não executar o arquivo "8_insert_viatura". Para isso abra o "aquivo.sh" ou o "arquivo.bat" e comente onde o script escuta o "8_insert_viatura". <br>
 
 
 
