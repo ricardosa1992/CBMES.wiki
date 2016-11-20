@@ -45,6 +45,25 @@ Para uma boa identificação de riscos, pode-se fazer uso de tabelas ou planilha
 
 ![](https://s11.postimg.org/43ou10skz/Captura_de_tela_de_2016_11_20_21_38_39.png)
 
+# Planejamento de resposta
+
+O planejamento de resposta de risco é uma carta que o responsável pelo projeto tem na manga, se bem utilizada os problemas podem ser minimizados, o planejamento nada mais é do que se precaver para o caso de o risco se tornar realidade. Um item importante do planejamento de resposta é a exatidão, não é possível prever tudo o que pode acontecer durante o andamento do projeto, principalmente os riscos externos relacionados a causas naturais, mas a resposta exata de o que fazer em determinados casos ou tipos de casos pode evitar muita dor de cabeça.
+
+Alguns tópicos abaixo podem ser usados para o planejamento de resposta:
+
+* Identificar riscos, causas, descrição, categoria e como pode afetar o andamento do projeto;
+
+* Mapear o responsável por cada risco;
+
+* Documentar o resultado dos processos de análise quantitativa e qualitativa de riscos;
+
+* Para acordos de resposta são inclusos transferir, evitar, aceitar ou migrar, o acordo é feito para cada plano de resposta;
+
+* Qual ação específica deve ser tomada para implantar o planejamento de resposta;
+
+* Qual o orçamento e tempo para as respostas;
+
+* E, Planos de contingência e retrocedimento.
 
 
 # REFERÊNCIAS
