@@ -41,9 +41,9 @@ A etapa de identificação dos riscos se encontra no planejamento do projeto, po
 
 Para uma boa identificação de riscos, pode-se fazer uso de tabelas ou planilhas para listá-los, podemos classificá-los como riscos externos (Tabela 1) e internos (Tabela 2), é claro que cada organização é diferente e vai identificar riscos particulares ao seu projeto, contudo é bom ter uma boa base para iniciar o processo de identificação.
 
-https://s18.postimg.org/xt1p2f7d5/Captura_de_tela_de_2016_11_20_21_36_39.png
+![](https://s18.postimg.org/xt1p2f7d5/Captura_de_tela_de_2016_11_20_21_36_39.png)
 
-https://s11.postimg.org/43ou10skz/Captura_de_tela_de_2016_11_20_21_38_39.png
+![](https://s11.postimg.org/43ou10skz/Captura_de_tela_de_2016_11_20_21_38_39.png)
 
 
 
