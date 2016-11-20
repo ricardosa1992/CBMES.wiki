@@ -437,7 +437,7 @@ CREATE TABLE historicoPostoMilitar (
 >    c) Um de nosso membros trabalha no CBMES, por isso todas e informações obtidas foram por meio do mesmo. Foram feitas um total de 3 reuniões, e alongo delas nos foi passado as informações necessárias. <br>
 
 ## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
-Link para os codigos SQL: https://goo.gl/o9INos
+Link para os codigos SQL: https://github.com/ricardosa1992/CBMES/tree/tiagoassun/bd_sdro
 
 > a) Executar o arquivo denominado "0 - CreateBD" para criar as tabelas. <br>
 > b) Executar os arquivos na ordem de 1 até a 12. <br>
