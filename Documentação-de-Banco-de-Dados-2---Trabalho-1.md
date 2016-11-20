@@ -158,8 +158,6 @@ Link para os codigos SQL: https://github.com/ricardosa1992/CBMES/tree/tiagoassun
 # 8 - INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
 ## 8.1 - DETALHAMENTO DAS INFORMAÇÕES
-> Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
->    Referenciar todas as fontes referentes a : <br>
 >    a) Todos os dados foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo. Processo de obtenção coloca reuniões com stakeholder. Parte dos dados foram coletadas de uma planilha do Excel ja existente. <br>
 >    b) Todos os códigos reutilizados, foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo - CBMES. Que no caso foram algumas tabelas que já constam no Banco de Dados do CBMES, e parte de um sistema já existente. <br>
 >    c) Um de nosso membros trabalha no CBMES, por isso todas e informações obtidas foram por meio do mesmo. Foram feitas um total de 3 reuniões, e alongo delas nos foi passado as informações necessárias. <br>
@@ -310,7 +308,6 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 
 ## 9.5 Backup do Banco de Dados <br>
-* ?????? Criar .sh para fazer Backup e restauração automáticas capturando os tempos. ??????
 
 * Especificações do Computador:
 
