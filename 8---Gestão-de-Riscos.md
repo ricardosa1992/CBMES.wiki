@@ -19,7 +19,7 @@ Em relação aos atributos RAP são eles:
 
 #Descrição
 
-O Gerenciamento de Riscos de Software consiste em avaliar e controlar os riscos queafetam o projeto, processo ou produto de software. A melhor maneira de descobrir os riscos   é   definir,   inicialmente,   os   objetivos   e   metas   do   projeto.
+O Gerenciamento de Riscos de Software consiste em avaliar e controlar os riscos que afetam o projeto, processo ou produto de software. A melhor maneira de descobrir os riscos   é   definir,   inicialmente,   os   objetivos   e   metas   do   projeto.
 
 Esse processo tem como objetivo básico observar o que pode dar errado e auxiliar nas tomadas decisões. A seguir é apresentada a visão geral do gerenciamento de riscos com os seguintes itens:
 
@@ -35,7 +35,15 @@ Esse processo tem como objetivo básico observar o que pode dar errado e auxilia
 
 * Monitoramento e controle de riscos: processo de implementação de planos de respostas aos riscos, acompanhamento dos riscos identificados, monitoramento dos riscos residuais, identificação de novos riscos, e avaliação da eficácia do processo de risco durante todo o projeto. 
 
-# Possíveis Ríscos
+# Identificação dos Riscos
+
+A etapa de identificação dos riscos se encontra no planejamento do projeto, porém também é uma atividade a ser executada durante todo o desenvolvimento, só que em menor grau de detalhe.
+
+Para uma boa identificação de riscos, pode-se fazer uso de tabelas ou planilhas para listá-los, podemos classificá-los como riscos externos (Tabela 1) e internos (Tabela 2), é claro que cada organização é diferente e vai identificar riscos particulares ao seu projeto, contudo é bom ter uma boa base para iniciar o processo de identificação.
+
+https://s18.postimg.org/xt1p2f7d5/Captura_de_tela_de_2016_11_20_21_36_39.png
+
+https://s11.postimg.org/43ou10skz/Captura_de_tela_de_2016_11_20_21_38_39.png
 
 
 
