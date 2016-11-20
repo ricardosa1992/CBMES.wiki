@@ -1,7 +1,7 @@
 #Introdução a Gerência de Riscos
 
 Citando a própria MPS, "O propósito do processo Gerência de Riscos é identificar, analisar, tratar, monitorar 
-e reduzir continuamente os riscos em nível organizacional e de projeto. ".
+e reduzir continuamente os riscos em nível organizacional e de projeto".
 
 Dados o que a Gerência de Riscos se propõe, existem resultados esperados. Dado o que se espera, nosso projeto utilizou dos seguintes GRI:
 
@@ -15,7 +15,7 @@ Em relação aos atributos RAP são eles:
 
 * RAP 8.   A comunicação entre as partes interessadas no processo é planejada e executada de forma a garantir o seu envolvimento; 
 
-* RAP 6.   (A   partir   do   nível   E)   Os   papéis   requeridos, responsabilidades   e autoridade   para execução   do   processo   definido   são   a tribuídos   e comunicados; 
+* RAP 6.   (A   partir   do   nível   E)   Os   papéis   requeridos, responsabilidades   e autoridade   para execução   do   processo   definido   são   atribuídos   e comunicados; 
 
 
 # REFERÊNCIAS
