@@ -19,25 +19,25 @@ Em relação aos atributos RAP são eles:
 
 #Descrição
 
-Gerenciamento de riscos é o processo de planejar, organizar, dirigir e controlar os recursos humanos e materiais de uma organização, no sentido de minimizar ou aproveitar os riscos e incertezas sobre essa organização.
+O Gerenciamento de Riscos de Software consiste em avaliar e controlar os riscos queafetam o projeto, processo ou produto de software. A melhor maneira de descobrir os riscos   é   definir,   inicialmente,   os   objetivos   e   metas   do   projeto.
 
-Incertezas representam riscos e oportunidades, com potencial para destruir ou agregar valor. O gerenciamento de riscos corporativos possibilita aos administradores tratar com eficácia as incertezas, bem como os riscos e as oportunidades a elas associadas, a fim de melhorar a capacidade de gerar valor.
+Esse processo tem como objetivo básico observar o que pode dar errado e auxiliar nas tomadas decisões. A seguir é apresentada a visão geral do gerenciamento de riscos com os seguintes itens:
 
-O valor é maximizado quando a organização estabelece estratégias e objetivos para alcançar o equilíbrio ideal entre as metas de crescimento e de retorno de investimentos e os riscos a elas associados, e para explorar os seus recursos com eficácia e eficiência na busca dos objetivos da organização.
+* Planejamento do gerenciamento de risco: o processo de definição de como conduzir as atividades do gerenciamento de risco;
 
-##Principais finalidades do gerenciamento de riscos
+* Identificação dos riscos: processo de determinação de quais riscos podem afetar o projeto e documentação de suas características;
 
-Alinhar o apetite a risco com a estratégia adotada – os administradores avaliam o apetite a risco da organização ao analisar as estratégias, definindo os objetivos a elas relacionados e desenvolvendo mecanismos para gerenciar esses riscos.
+* Análise qualitativa dos riscos: processo de priorização dos riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto;
 
-Fortalecer as decisões em resposta aos riscos – o gerenciamento de riscos corporativos possibilita o rigor na identificação e na seleção de alternativas de respostas aos riscos – Como evitar, reduzir, compartilhar e aceitar os riscos.
+* Análise quantitativa dos riscos: o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto;
 
-Reduzir as surpresas e prejuízos operacionais – as organizações adquirem melhor capacidade para identificar eventos em potencial e estabelecer respostas a estes, reduzindo surpresas e custos ou prejuízos associados.
+* Planejamento de respostas aos riscos: processo de desenvolvimento de opções e ações para aumentar oportunidades e reduzir ameaças aos objetivos do projeto;
 
-Identificar e administrar riscos múltiplos e entre empreendimentos – toda organização enfrenta uma gama de riscos que podem afetar diferentes áreas da organização. O gerenciamento de riscos corporativos possibilita uma resposta eficaz a impactos inter-relacionados e, também, respostas integradas aos diversos riscos.
+* Monitoramento e controle de riscos: processo de implementação de planos de respostas aos riscos, acompanhamento dos riscos identificados, monitoramento dos riscos residuais, identificação de novos riscos, e avaliação da eficácia do processo de risco durante todo o projeto. 
 
-Aproveitar oportunidades – pelo fato de considerar todos os eventos em potencial, a organização posiciona-se para identificar e aproveitar as oportunidades de forma proativa.
+# Possíveis Ríscos
 
-Otimizar o capital – a obtenção de informações adequadas a respeito de riscos possibilita à administração conduzir uma avaliação eficaz das necessidades de capital como um todo e aprimorar a alocação desse capital.
+
 
 # REFERÊNCIAS
 
