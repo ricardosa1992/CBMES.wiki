@@ -57,7 +57,7 @@ A Plataforma avalia a qualidade do código fonte de acordo com sete eixos: Arqui
 ## Estado Atual da Branche Develoment
 ![](https://s21.postimg.org/v5kaczoif/Captura_de_tela_de_2016_11_20_18_48_32.png)
 
-#Observação
+>Observação
 Estamos usando a interface Swing para fazer as telas do sistema, como essa tecnologia já está ultrapassada o Sonar apresentou essa quantidade alta de Code Smells nos códigos gerados automáticos pelo Netbeans. Como esses códigos estão bloqueados para modificações e o tempo é curto para mudar para outra tecnologia, não será possível eliminar esses code Smells.    
 
 #### TRAVIS CI
