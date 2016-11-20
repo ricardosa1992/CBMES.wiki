@@ -612,20 +612,54 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > * Ano de lançamento: 2010 <br>
 
-> <br> Memoria RAM: 
+> <br> Memoria RAM: <br>
 
-> * 2GB - 1333Mhz
+> * 2GB - 1333Mhz <br>
 
-> * 4GB - 1600Mhz
+> * 4GB - 1600Mhz <br>
 
+<br>
 
-> Detalhamento do backup. <br>
+* Detalhamento do backup. <br>
+
 > a) Tempo <br>
+
+> * Tempo de inicio: 9:39:48
+
+> * Tempo de Fim: 9:40:17
+
+> * Tempo Total: 0:00:29
+
 > b) Tamanho <br>
+
+> * 142.586.880 bytes
+
+> * 142,6 MB
+
 > c) Teste de restauração (backup) <br>
-> d) Tempo para restauração <br>
+
+> * Foi criado um "arquivo.sh". Executando esse arquivo o backup e a restauração são feitos sem problemas.
+
+> d) Tempo para restauração <br>	
+
+> * Tempo de inicio: 9:40:17
+
+> * Tempo de Fim: 9:42:08
+
+> * Tempo Total: 0:01:51
+
 > e) Teste de restauração (script sql) <br>
+
+> * Foi criado um "arquivo.sh". Executando esse arquivo as ctrates e os inserts são feitos sem problemas.
+
 > f) Tempo para restauração (script sql) <br>
+
+> * Tempo de inicio: 8:16:09
+
+> * Tempo de Fim: 12:15:20
+
+> * Tempo Total: 3:59:11
+
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
 > a) Lista de índices, tipos de índices com explicação de porque foram implementados <br>
