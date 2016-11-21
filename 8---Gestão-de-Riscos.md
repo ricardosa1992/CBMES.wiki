@@ -65,6 +65,13 @@ Alguns tópicos abaixo podem ser usados para o planejamento de resposta:
 
 * E, Planos de contingência e retrocedimento.
 
+# Monitoração e controle
+
+Os riscos não são estáticos, durante a fase de desenvolvimento de um projeto de software, pode haver mudança nos níveis de risco, um problema que no planejamento era aparentemente pequeno pode se tornar um impeditivo para alguma tarefa importante, por esse motivo existe a monitoração e controle.
+
+Um programa de computador assim como um automóvel, precisa de manutenção, assim também é o gerenciamento de riscos, a cada marco do projeto faz-se necessário reavaliar a criticidade dos problemas presentes e futuros. Durante todo o projeto, o monitoramento e controle está presente (Figura 2).
+
+![](https://s14.postimg.org/zfisa4uup/Captura_de_tela_de_2016_11_20_21_58_16.png)
 
 # REFERÊNCIAS
 
