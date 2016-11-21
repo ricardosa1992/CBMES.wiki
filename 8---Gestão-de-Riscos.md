@@ -73,15 +73,13 @@ Um programa de computador assim como um automóvel, precisa de manutenção, ass
 
 ![](https://s14.postimg.org/zfisa4uup/Captura_de_tela_de_2016_11_20_21_58_16.png)
 
-# Controle de Mudança de Escopo
+# Riscos Ocorridos em nosso Projeto
 
-Em muitos projetos acontecem mudanças de escopo, seja qual for o motivo, existem diversos métodos para tentar minimizar o impacto e diminuir os riscos dessas mudanças no projeto. Exemplos das principais mudanças são:
+O principal risco que tivemos desde o início do projeto foi o fato de somente um integrante do grupo entender realmente os requisitos do sistema, sabendo disso corremos o risco com atrasos de especificações. Como não tínhamos conhecimento suficiente sobre os requisitos do sistema acabamos subestimando o tamanho do mesmo. Outro risco que corremos logo no início foi escolher a plataforma Web para desenvolver o sistema, sendo que todos os integrantes do grupo não tinham experiência com esse tipo de tecnologia, ou seja, assumimos o risco de ter que trocar de tecnologia.
 
-* Evento externo, que pode ser a mudança em uma lei.
+# Plano de Contigência
 
-* Erro no detalhamento do escopo do projeto.
-
-* Implementação de um plano de contingência.
+A primeira ação tomada para evitar atrasos no processo de desenvolvimento foi a troca de plataforma logo no início, todos os integrantes do grupo tiveram dificuldades com as tecnologias Web, decidimos então mudar para a plataforma Desktop, utilizando tecnologias que todos dominavam. O escopo do sistema estava muito grande, então foi necessário reduzí-lo para que tivéssemos condições de entregar o sistema no prazo. Um integrante do grupo se acidentou e ficamos dependentes do mesmo para tirar dúvidas, a saída encontrada para não parar o projeto foi listar as dúvidas em tópicos para que ele pudesse sanálas mesmo em distância.
 
 
 
