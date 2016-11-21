@@ -63,7 +63,7 @@ Alguns tópicos abaixo podem ser usados para o planejamento de resposta:
 
 * Qual o orçamento e tempo para as respostas;
 
-* E, Planos de contingência e retrocedimento.
+* Planos de contingência e retrocedimento.
 
 # Monitoração e controle
 
@@ -72,6 +72,19 @@ Os riscos não são estáticos, durante a fase de desenvolvimento de um projeto 
 Um programa de computador assim como um automóvel, precisa de manutenção, assim também é o gerenciamento de riscos, a cada marco do projeto faz-se necessário reavaliar a criticidade dos problemas presentes e futuros. Durante todo o projeto, o monitoramento e controle está presente (Figura 2).
 
 ![](https://s14.postimg.org/zfisa4uup/Captura_de_tela_de_2016_11_20_21_58_16.png)
+
+# Controle de Mudança de Escopo
+
+Em muitos projetos acontecem mudanças de escopo, seja qual for o motivo, existem diversos métodos para tentar minimizar o impacto e diminuir os riscos dessas mudanças no projeto. Exemplos das principais mudanças são:
+
+* Evento externo, que pode ser a mudança em uma lei.
+
+* Erro no detalhamento do escopo do projeto.
+
+* Implementação de um plano de contingência.
+
+
+
 
 # REFERÊNCIAS
 
