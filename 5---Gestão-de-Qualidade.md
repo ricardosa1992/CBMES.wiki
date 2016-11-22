@@ -54,12 +54,6 @@ O próprio site do SonarQube se define como sendo uma plataforma de código aber
 
 A Plataforma avalia a qualidade do código fonte de acordo com sete eixos: Arquitetura e Projeto, Comentários, Regras de Codificação, Erros Potenciais, Complexidade, Testes Unitários e Duplicações. Ela integra ainda outras ferramentas de análise estática para avaliação do código fonte e posterior extração das métricas de software.
 
-#### Estado Atual da Branche Development
-![](https://s21.postimg.org/v5kaczoif/Captura_de_tela_de_2016_11_20_18_48_32.png)
-
-####Observação
->Estamos usando a interface Swing para fazer as telas do sistema, como essa tecnologia já está ultrapassada o Sonar apresentou essa quantidade alta de Code Smells nos códigos gerados automáticos pelo Netbeans. Como esses códigos estão bloqueados para modificações e o tempo é curto para mudar para outra tecnologia, não será possível eliminar esses code Smells.    
-
 #### TRAVIS CI
 O GitHub será atrelado ao Travis. O Travis CI é um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub. Ele é gratuito para repositórios públicos e pago para repositórios privados.
 
@@ -77,8 +71,17 @@ Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá execu
 #### CUMCUBER
 Segundo o site dos desenvolvedores do Cucumber ele é uma ferramenta/software que os programadores usam para realizar testes em outros softwares. Ele executa testes automatizados escritos em um estilo de desenvolvimento orientado por comportamento, ou em inglês behavior-driven development - BDD. Em seu arquivo ".feature" o teste possui um sintaxe que mesmo alguém que não possua conhecimento técnico conseguirá entender o que o teste propõe.
 
+# Métricas de qualidade do projeto
 
+A tabela abaixo mostra a definição das métricas de qualidade para o nosso projeto. 
 
+![](https://s15.postimg.org/ls7w8968b/Captura_de_tela_de_2016_11_21_22_57_19.png)
+
+#### Estado Atual da Branche Development
+![](https://s21.postimg.org/v5kaczoif/Captura_de_tela_de_2016_11_20_18_48_32.png)
+
+####Observação
+>Estamos usando a interface Swing para fazer as telas do sistema, como essa tecnologia já está ultrapassada o Sonar apresentou essa quantidade alta de Code Smells nos códigos gerados automáticos pelo Netbeans. Como esses códigos estão bloqueados para modificações e o tempo é curto para mudar para outra tecnologia, não será possível eliminar esses code Smells.    
 
 # REFERÊNCIA
 
