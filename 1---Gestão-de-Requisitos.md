@@ -49,10 +49,19 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 
 
 ### Requisitos Funcionais
-| Identificador |                 Descrição                 | Depende |
-|:-------------:|:-----------------------------------------:|:-------:|
-| RF1           | O sistema deve,permitir o cadastro de SCO |         |
-| RF2           | O sistema deve,permitir o cadastro de SCO | RF1     |
+| Identificador | Descrição                                                                      | Depende |
+|---------------|--------------------------------------------------------------------------------|---------|
+| RF1           | O sistema deve permitir o cadastro de Unidades.                                |         |
+| RF2           | O sistema deve permitir o cadastro de Viaturas.                                |         |
+| RF3           | O sistema deve permitir o cadastro de Equipe.                                  |         |
+| RF4           | O sistema deve permitir o cadastro de Equipamento.                             |         |
+| RF5           | O sistema deve permitir o cadastro de SCO.                                     |         |
+| RF6           | Armazenar os dados.                                                            |         |
+| RF7           | Integridade e segurança nos dados armazenados.                                 | RF6     |
+| RF8           | Sistema deve guardar um histórico das ocorrências.                             | RF6     |
+| RF9           | Sistema deve pegar alguns dos dados de outros sistemas já existentes no CBMES. |         |
+| RF10          | O sistema dever ter respostas rápidas.                                         |         |
+| RF11          | O sistema dever ser intuitivo para a fácil utilização.                         |         |
 
 ### Requisitos Não Funcionais
 | Identificador | Descrição                                                                                             | Depende |
