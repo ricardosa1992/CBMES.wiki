@@ -55,20 +55,18 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RF2           | O sistema deve,permitir o cadastro de SCO | RF1     |
 
 ### Requisitos Não Funcionais
-| Identificador | Descrição                                                                            | Depende |
-|---------------|--------------------------------------------------------------------------------------|---------|
-| RNF1          | Serviços Web,hospedados em servidor                                                  |         |
-| RNF2          | Banco de dados,persistente para armazenar os dados                                   | RNF1    |
-| RNF3          | Integridade e,segurança nos dados armazenados                                        | RNF2    |
-| RNF4          | Tempo máximo de,indisponibilidade deve ser de 30 minutos                             |         |
-| RNF5          | Autenticação de,Usuário para consumo de webservices do sistema por sistemas externos |         |
-| RNF6          | Integração com,SIARHES/SAFO para obtenção das informações de Militares               |         |
-| RNF7          | Integração com,o DEON para obtenção de informações do estado das Viaturas e Equipes  |         |
-| RNF8          | Use de Design,responsivo nas interfaces Gráficas                                     |         |
-| RNF9          | Compatibilidade,com sistemas Windows e Linux                                         |         |
-| RNF10         | Compatibilidade,mínima com navegadores Mozilla Firefox e Google Chrome               |         |
-| RNF11         | Divisão,arquitetural do sistema em camadas para desacoplamento                       |         |
-| RNF12         | Sistema deve,guardar um histórico das ocorrências                                    |         |
+| Identificador | Descrição                                                                                             | Depende |
+|---------------|-------------------------------------------------------------------------------------------------------|---------|
+| RNF1          | Banco de dados persistente para armazenar os dados.                                                   | RF6     |
+| RNF2          | O sistema tem que ter controle de acesso.                                                             | RF7     |
+| RNF3          | O cadastro de um SCO e alocação de recursos para o mesmo deve ser inferior a 5 minutos.               | RF10    |
+| RNF4          | Nas pesquisas, as buscas feitas no banco não devem exceder mais do que 5 segundos.                    | RF10    |
+| RNF5          | Uso de design intuitivo nas interfaces gráficas aplicando padrões de UI.                              | RF11    |
+| RNF6          | Compatibilidade com sistemas operacionais Windows 7 (ou superior) e Linux Ubuntu 14.04 (ou superior). |         |
+| RNF7          | Divisão arquitetural do sistema em camadas para desacoplamento.                                       |         |
+| RNF8          | Redundância dos dados em um servidor fora do CBMES.                                                   | RF7     |
+| RNF9          | Integração com o sistema SIARHES/SAFO para obtenção das informações de Militares.                     | RF9     |
+| RNF10         | Integração com o sistema DEON para obtenção de informações do estado das Viaturas e Equipes.          | RF9     |
 
 ### Regras de Negócios
 | Identificador | Descrição                                                                                                                              | Depende |
