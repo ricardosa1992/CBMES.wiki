@@ -25,46 +25,57 @@ O sistema tem por propósito disponibilizar em tempo real a situação dos recur
 # 4 - RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
 #### Tela Login
 O acesso ao sistema será liberado somente para pessoas autorizadas, nesta tela o usuário poderá entrar com seu login e senha para ter acesso ao sistema.
+
 ![](https://s9.postimg.org/elu3bt9hb/1_Tela_Login.png)
 
 #### Tela Principal
 Tela que é mostrada logo após fazer um login, a partir dela é possível acessar todas a outras funções acessado a barra de menus na parte superior da tela.
+
 ![](https://s9.postimg.org/r1qt5k2tb/2_Tela_Inicial.png)
 
 #### Tela Lista de Unidades
 Tela onde é listada todas as Unidade, ao clicar em uma das unidades você é redirecionado para a tela de Cadastrar/Alterar/Excluir Unidades.
+
 ![](https://s9.postimg.org/6vnb6o75r/3_Tela_Lista_de_Unidades.png)
 
 #### Tela Cadastrar/Alterar/Excluir Unidade
 Nessa tela será realizado o cadastro de uma unidade, o usuário entrará com os dados da unidade e em seguida terá que adicionar um Comandante e Subcomandante, que serão os responsáveis pela Unidade. Nesta tela também é feita a alteração dos dados da Unidades.
+
 ![](https://s9.postimg.org/nkor2l3r3/4_Tela_Cadastrar_Unidades.png)
 
 #### Tela Cadastro Viatura
 Nessa tela será realizado o cadastro das viaturas de uma Unidade, o usuário entrará com os dados do veículo e ao clicar em salvar o veículo será cadastrado.
+
 ![](https://s9.postimg.org/e1f294g8v/5_Tela_Cadastro_Viatura.png)
 
 #### Tela Editar Viaturas
 Nesta tela será possível visualizar uma listagem de Viaturas, e ao clicar em uma das Viaturas os dados aparecerão abaixo, e assim sendo possível editar esses dados e salvá-los.
+
 ![](https://s9.postimg.org/k3mozm4ov/6_Tela_Editar_Viaturas.png)
 
 #### Tela Cadastro Equipamento
 Nessa tela será possível cadastrar os materiais de uma Unidade, o usuário entrará com os dados do equipamento e ao clicar em salvar ele será cadastrado no sistema.
+
 ![](https://s9.postimg.org/e3yxvyjwf/7_Tela_Cadastro_Equipamento.png)
 
 #### Tela Editar Equipamento
 Tela onde será feita a edição de equipamentos. Na barra “Pesquisar” será digitado o nome do equipamento, na listagem abaixo ele será selecionado e assim podendo editá-lo ou excluí-lo.
+
 ![](https://s9.postimg.org/xac4z50e7/8_Tela_Editar_Equipamento.png)
 
 #### Tela Cadastro SCO
 Nessa tela será realizada a criação de um SCO, o usuário entrará com os dados do SCO e logo em seguida deverá adicionar os recursos na área “Adicionar recursos”.
+
 ![](https://s9.postimg.org/4m3s9nnlr/9_Tela_Cadastro_SCO.png)
 
 #### Tela Cadastro Equipe
 Nessa tela será realizado o cadastro das Equipes, o usuário entrará com os dados e ao clicar em salvar a Equipa será cadastrada.
+
 ![](https://s9.postimg.org/5pnwlm88v/10_Tela_Cadastro_Equipe.png)
 
 #### Tela Editar Equipe
 Tela onde será feita a edição de Equipe. Na barra “Pesquisar” será digitado o nome da Equipe, na listagem abaixo ele será selecionado e assim podendo editá-lo ou excluí-lo.
+
 ![](https://s9.postimg.org/uk7efot33/11_Tela_Editar_Equipe.png)
 
 #### Tela Alocação de Recursos (Equipamento e Viatura)
@@ -407,7 +418,18 @@ Com isso esperávamos um ganho absurdo, porem não foi o que se viu. Em vários 
 | Postgres | 647 ms      | 350 ms      | 413 ms      | 339 ms      |
 
 ## 9.7 - ANÁLISE DOS DADOS COM ORANGE
-> a) aplicação de algoritmos e interpretação dos resultados <br>
+
+### Orange - Linear Projection
+Na imagem a baixo existem 3 eixos, um de capacidade de pessoas em um viatura, outro é o ano e outra de ID de equipe, que caso esse ID exista na tabela significa que a viatura em questão está alocada, e também temos a cor, que mostra a capacidade de água das viaturas. E sim, tem valor nulo nesta tabela, mas isso ai é culpa do CBMES, não podemos fazer muita coisa relacionada a isso.
+Bom com esses 3 eixos podemos perceber que os carros que possuem uma capacidade de água estão em sua maioria alocados.
+
+![](https://s22.postimg.org/irqvhu029/BD2.jpg)
+
+
+### Orange - Scatter Plot
+É um plano cartesiano normal, porem a cor nos pontos nesse planos nostras informações a mais. Nesse gráfico nossa intenção era de verificar se as viaturas do CBMES ou as cedidas por terceiros tinha mais capacidade de pessoas e o ano dos carros. Porem como o CBMES não nos mandou sua base de dados real foi necessário utilizar um random pra gerar os dados, o que não ficou muito bom pois os dados ficaram bem distribuídos demais.
+
+![](https://s17.postimg.org/n9rie2ulb/BD2_1.jpg)
 
 
 
