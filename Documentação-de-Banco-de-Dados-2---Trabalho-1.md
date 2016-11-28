@@ -314,14 +314,25 @@ SELECT * FROM usuario LIMIT 10;
 ![](https://s22.postimg.org/ujofeg6v5/image.jpg)
 
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
-
-> ?????? Tirar os prints e colocar junto com os códigos correspondentes. Elaborar comandos mais complexos. ??????
+```sql
+CREATE VIEW dados_essenciais_das_viaturas AS SELECT isalocado, iscbmes, marca, modelo, capagua, cappessoas
+FROM viatura
+INNER JOIN sco
+ON viatura.idsco = sco.idsco
+LIMIT 10;
+```
+![](https://s13.postimg.org/dxdklxp4n/image.jpg)
 
 ```sql
-CREATE VIEW dados_essenciais_das_viaturas AS SELECT isalocado, iscbmes, marca, modelo, capagua, cappessoas FROM viatura  LIMIT 10;
 CREATE VIEW dados_essenciais_das_unidades AS SELECT nome, idcomandante, idsubcomandante FROM unidade LIMIT 10;
+```
+![]()
+
+```sql
 CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, idunidade, idviatura FROM equipamento LIMIT 10;
 ```
+![]()
+
 
 ## 9.4 - LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS
 
