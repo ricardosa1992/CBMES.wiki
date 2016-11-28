@@ -432,6 +432,11 @@ Bom com esses 3 eixos podemos perceber que os carros que possuem uma capacidade 
 ![](https://s17.postimg.org/n9rie2ulb/BD2_1.jpg)
 
 
+### Orange - Parallel Coordinates
+Nesse gráfico é possível ver a intersecção entre algumas coisas. No nosso caso queríamos ver a intersecção entre ano, capacidade de pessoas e capacidade de água. Nesse gráfico a baixo é possível perceber que viaturas com capacidades de água em 0 e tem intersecção com todos os anos e todas a opções de capacidade de pessoas, já o contrario acontece na capacidade de água em 1000.
+
+![](https://s18.postimg.org/l0rvkqq09/BD2_2.jpg)
+
 
 
 # 10 - ATUALIZAÇÃO DA DOCUMENTAÇÃO/ SLIDES E ENTREGA FINAL
