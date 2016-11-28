@@ -242,7 +242,7 @@ select insert_equipamento();
 
 ## 9.2 SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS
 
-> ?????? Tirar os prints e colocar junto com os códigos correspondentes ??????
+#### Obs: algumas das tabelas não possuem mais de 10 registros.
 
 ```sql
 SELECT * FROM categoria LIMIT 10;
@@ -308,6 +308,10 @@ SELECT * FROM viatura LIMIT 10;
 ```
 ![](https://s13.postimg.org/dhq1f7rnb/image.jpg)
 
+```sql
+SELECT * FROM usuario LIMIT 10;
+```
+![](https://s22.postimg.org/ujofeg6v5/image.jpg)
 
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
 
