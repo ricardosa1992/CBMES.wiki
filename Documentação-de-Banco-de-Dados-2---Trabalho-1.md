@@ -387,9 +387,24 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
-> a) Lista de índices, tipos de índices com explicação de porque foram implementados <br>
-> b) Performance esperada VS Resultados obtidos <br>
-> c) Tabela de resultados comparando velocidades antes e depois da aplicação dos índices. <br>
+* Teste 1: Consulta das 5 mil viaturas alocadas em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
+
+> idUnidade, isAlocado (equipamento_isAlocadoUnidade_index): Equipamentos são alocados em viaturas, o evento SCO tem que buscar os equipamentos livres ou alocados em todas as unidades do Espirito Santo, para essa busca é necessário baixo tempo de resposta. 
+
+* Teste 2: Consulta das 5 mil equipamentos alocados em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
+
+> idUnidade, isAlocado (viatura_isAlocadoUnidade_index) : O evento SCO tem que buscar as viaturas livres ou alocados em todas as unidades do Espirito Santo, para essa busca é necessário baixo tempo de resposta.
+
+Com a aplicação dos índices os acessos aos dados são reduzidos. A forma como o índice é montado permite busca em uma parte dos dados. O mais normal é a utilização de árvore binária mantendo os dados ordenados, assim uma busca binária pode ocorrer com complexidade O(logN), com isso você consegue achar uma informação disponível em índice em escala maior com o aumento de dados. 
+
+Exemplo: Se tiver 50 linhas você consegue chegar onde quer em até 7 passos, sem o índice demoraria 50. Com mais de um bilhão de linhas, você alcança o que deseja usando índice em pouco mais de 30 passos. A diferença é absurda.
+
+Com isso esperávamos um ganho absurdo, porem não foi o que se viu. Em vários dos nosso testes verificamos que a aplicação dos índices nas tabelas não fizeram a menor diferença, já em outros teste faziam diferença. Meio que as vezes funcionava e as vezes não. Meso com a ajuda do professor não conseguimos identificar o motivo. Vale lembra que a base de dados foi a mesma nos teste com índices e sem índices, pois criamos um backup do BD sem índices e restauramos em um outro BD e ai aplicamos os índices. Os testes que serão mostrados abaixo foram os testes que verificamos um certa melhora nos resultados das pesquisas.
+
+|          | Sem índices | Sem índices | Com índices | Com índices |
+|----------|-------------|-------------|-------------|-------------|
+| Banco    | Teste 1     | Teste 2     | Teste 1     | Teste 2     |
+| Postgres | 647 ms      | 350 ms      | 413 ms      | 339 ms      |
 
 ## 9.7 - ANÁLISE DOS DADOS COM ORANGE
 > a) aplicação de algoritmos e interpretação dos resultados <br>
