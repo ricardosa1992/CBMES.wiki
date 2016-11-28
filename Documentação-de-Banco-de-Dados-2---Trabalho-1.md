@@ -440,13 +440,17 @@ Nesse gráfico é possível ver a intersecção entre algumas coisas. No nosso c
 
 
 # 10 - ATUALIZAÇÃO DA DOCUMENTAÇÃO/ SLIDES E ENTREGA FINAL
-
+Link para os slides: https://docs.google.com/presentation/d/1yO1zWAVczWDSvDWvI-nCPCZpbIuFPCs_20NBqmrpLjk/edit?usp=sharing
 
 
 
 # 11 - DIFICULDADES ENCONTRADAS PELO GRUPO
+Em relação ao banco de dados, as dificuldades encontradas foram todas possíveis. De inicio o projeto seria um sistema de realocação de recursos, ou seja, todos os dados dos recursos, militar, viaturas e equipamentos já existiriam na basa de dados do CBMES, e o que nos faríamos seria desenvolver um sistema que informaria que recurso Y se encontra alocado em SCO X. Porem aparentemente, mesmo não fazendo sentido, o CBMES não tem uma base de dados das viatura nem equipamentos, sendo assim necessário cadastrar viatura e equipamento, entre algumas outras coisas sem sentido. Alem disso tivemos que seguir um certo modelo de banco que eles já usam, o que acarretou em um banco bem ruim, exemplo disso é a tabela "SAFO_funcionario", cuja a imagem da mesmo se encontra logo abaixo.
+
+![](https://s15.postimg.org/e8vkzwdij/BD2_3.jpg)
+
+Enfim, foi um saco trabalhar nesse projeto, e espero nunca mais em minha vida pegar um projeto com órgão publico, e aconselho a outras pessoas a fazerem o mesmo.
 
 
 
-
-# 12 - FORMATACAO NO GIT: https://help.github.com/articles/basic-writing-and-formatting-syntax/
+# 12 - FORMATAÇÃO NO GIT: https://help.github.com/articles/basic-writing-and-formatting-syntax/
