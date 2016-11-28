@@ -313,6 +313,7 @@ SELECT * FROM usuario LIMIT 10;
 ```
 ![](https://s22.postimg.org/ujofeg6v5/image.jpg)
 
+
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
 ```sql
 CREATE VIEW dados_essenciais_das_viaturas AS SELECT isalocado, iscbmes, marca, modelo, capagua, cappessoas
@@ -320,18 +321,30 @@ FROM viatura
 INNER JOIN sco
 ON viatura.idsco = sco.idsco
 LIMIT 10;
+SELECT * FROM dados_essenciais_das_viaturas;
 ```
 ![](https://s13.postimg.org/dxdklxp4n/image.jpg)
 
 ```sql
-CREATE VIEW dados_essenciais_das_unidades AS SELECT nome, idcomandante, idsubcomandante FROM unidade LIMIT 10;
+CREATE VIEW dados_essenciais_das_unidades AS SELECT unidade.nome, idcomandante, idsubcomandante
+FROM unidade
+INNER JOIN sco
+ON unidade.idsubcomandante = sco.idfuncionariocomando
+LIMIT 10;
+SELECT * FROM dados_essenciais_das_unidades;
 ```
-![]()
+![](https://s15.postimg.org/8s9ab8at7/image.jpg)
 
 ```sql
-CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, idunidade, idviatura FROM equipamento LIMIT 10;
+CREATE VIEW dados_essenciais_das_equipamentos AS SELECT equipamento.nome, marca, isalocado
+FROM equipamento 
+INNER JOIN unidade
+ON equipamento.idunidade = unidade.idunidade
+LIMIT 10;
+SELECT * FROM dados_essenciais_das_equipamentos;
 ```
-![]()
+![](https://s18.postimg.org/w99qjove1/image.jpg)
+
 
 
 ## 9.4 - LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS
@@ -357,6 +370,7 @@ CREATE TRIGGER log_posto_militar
 	EXECUTE PROCEDURE militar_log_posto();
 ```
 
+
 ## 9.4.2 - Justificativa da Assertion
 > Para garantir que um equipamento esteja alocado ou não em uma viatura foi necessário criar essa Assertion, um equipamento alocado deve ter uma viatura associada quando estiver com o campo isAlocado igual a True, e um equipamento livre não tem nenhuma viatura associada quando estiver com o campo isAlocado igual a False. <br>
 
@@ -379,6 +393,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 	FOR EACH ROW 
 	EXECUTE PROCEDURE checkEquipamentoIsAlocado();
 ```
+
 
 
 ## 9.5 Backup do Banco de Dados <br>
@@ -479,6 +494,8 @@ Com isso esperávamos um ganho absurdo, porem não foi o que se viu. Em vários 
 |----------|-------------|-------------|-------------|-------------|
 | Banco    | Teste 1     | Teste 2     | Teste 1     | Teste 2     |
 | Postgres | 647 ms      | 350 ms      | 413 ms      | 339 ms      |
+
+
 
 ## 9.7 - ANÁLISE DOS DADOS COM ORANGE
 
