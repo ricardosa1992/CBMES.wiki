@@ -420,14 +420,14 @@ Com isso esperávamos um ganho absurdo, porem não foi o que se viu. Em vários 
 ## 9.7 - ANÁLISE DOS DADOS COM ORANGE
 
 ### Orange - Linear Projection
-Na imagem a baixo existem 3 eixos, um de capacidade de pessoas em um viatura, outro é o ano e outra de ID de equipe, que caso esse ID exista na tabela significa que a viatura em questão está alocada, e também temos a cor, que mostra a capacidade de água das viaturas. E sim, tem valor nulo nesta tabela, mas isso ai é culpa do CBMES, não podemos fazer muita coisa relacionada a isso.
+Na imagem abaixo existem 3 eixos, um de capacidade de pessoas em um viatura, outro é o ano e outra de ID de equipe, que caso esse ID exista na tabela significa que a viatura em questão está alocada, e também temos a cor, que mostra a capacidade de água das viaturas. E sim, tem valor nulo nesta tabela, mas isso aí é culpa do CBMES, não podemos fazer muita coisa relacionada a isso.
 Bom com esses 3 eixos podemos perceber que os carros que possuem uma capacidade de água estão em sua maioria alocados.
 
 ![](https://s22.postimg.org/irqvhu029/BD2.jpg)
 
 
 ### Orange - Scatter Plot
-É um plano cartesiano normal, porem a cor nos pontos nesse planos nostras informações a mais. Nesse gráfico nossa intenção era de verificar se as viaturas do CBMES ou as cedidas por terceiros tinha mais capacidade de pessoas e o ano dos carros. Porem como o CBMES não nos mandou sua base de dados real foi necessário utilizar um random pra gerar os dados, o que não ficou muito bom pois os dados ficaram bem distribuídos demais.
+É um plano cartesiano normal, porém a cor nos pontos nesse planos nostras informações a mais. Nesse gráfico nossa intenção era de verificar se as viaturas do CBMES ou as cedidas por terceiros tinha mais capacidade de pessoas e o ano dos carros. Porém como o CBMES não nos mandou sua base de dados real foi necessário utilizar um random para gerar os dados, o que não ficou muito bom pois os dados ficaram bem distribuídos demais.
 
 ![](https://s17.postimg.org/n9rie2ulb/BD2_1.jpg)
 
