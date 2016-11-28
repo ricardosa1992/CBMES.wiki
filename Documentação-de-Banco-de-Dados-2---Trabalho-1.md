@@ -249,8 +249,9 @@ SELECT * FROM categoria LIMIT 10;
 ```
 ![](https://s17.postimg.org/rfu7ql3bz/image.jpg)
 
+```sql
 SELECT * FROM equipamento LIMIT 10;
-
+```
 ![](https://s15.postimg.org/hsjuv9nyj/image.jpg)
 
 ```sql
