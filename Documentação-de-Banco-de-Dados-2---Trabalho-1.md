@@ -246,20 +246,68 @@ select insert_equipamento();
 
 ```sql
 SELECT * FROM categoria LIMIT 10;
-SELECT * FROM empenho LIMIT 10;
+```
+![](https://s17.postimg.org/rfu7ql3bz/image.jpg)
+
 SELECT * FROM equipamento LIMIT 10;
+
+![](https://s15.postimg.org/hsjuv9nyj/image.jpg)
+
+```sql
 SELECT * FROM equipe LIMIT 10;
+```
+![](https://s22.postimg.org/btre79wxd/image.jpg)
+
+```sql
 SELECT * FROM militar LIMIT 10;
+```
+![](https://s16.postimg.org/bdwgk6u5h/image.jpg)
+
+```sql
 SELECT * FROM safo_funcionario LIMIT 10;
+```
+![](https://s11.postimg.org/jnltzqzur/image.jpg)
+
+```sql
 SELECT * FROM safo_lotacao LIMIT 10;
+```
+![](https://s13.postimg.org/s01c6jg0n/image.jpg)
+
+```sql
 SELECT * FROM safo_posto_graducao LIMIT 10;
+```
+![](https://s12.postimg.org/562ouhalp/image.jpg)
+
+```sql
 SELECT * FROM sco LIMIT 10;
+```
+![](https://s12.postimg.org/7ohyc58ot/image.jpg)
+
+```sql
 SELECT * FROM status LIMIT 10;
+```
+![](https://s17.postimg.org/or0dko6e7/image.jpg)
+
+```sql
 SELECT * FROM tipocombustivel LIMIT 10;
+```
+![](https://s11.postimg.org/yg0adfivn/image.jpg)
+
+```sql
 SELECT * FROM tipoviatura LIMIT 10;
+```
+![](https://s18.postimg.org/4oc1o3d6x/image.jpg)
+
+```sql
 SELECT * FROM unidade LIMIT 10;
+```
+![](https://s11.postimg.org/bwtyrdhur/image.jpg)
+
+```sql
 SELECT * FROM viatura LIMIT 10;
 ```
+![](https://s13.postimg.org/dhq1f7rnb/image.jpg)
+
 
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
 
