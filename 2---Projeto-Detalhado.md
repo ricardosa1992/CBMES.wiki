@@ -90,16 +90,20 @@ Tela onde será feita a edição de equipamentos. Na barra “Pesquisar” será
 ![](https://s9.postimg.org/xac4z50e7/8_Tela_Editar_Equipamento.png)
 
 #### Tela Cadastro SCO
-Nessa tela será realizada a criação de um SCO, o usuário entrará com os dados do SCO e logo em seguida deverá adicionar os recursos na área “Adicionar recursos”.
-![](https://s9.postimg.org/4m3s9nnlr/9_Tela_Cadastro_SCO.png)
+Nessa tela será realizada a criação de um SCO, o usuário entrará com os dados do SCO e logo em seguida deverá adicionar os empenhos do SCO.
+![](https://s18.postimg.org/au5wsddmh/SCO.png)
+
+#### Tela Cadastro Empenho do SCO
+Nessa tela será realizada a criação de um empenho para o SCO, o usuário entrará com os dados do empenho e logo em seguida deverá adicionar a equipe responsável por aquele empenho.
+![](https://s22.postimg.org/f7bc7nuhd/Empenho.png)
+
+#### Tela Cadastro Equipe do SCO
+Nessa tela será realizada a locação de uma equipe responsável pelo empenho do SCO, o usuário selecionará a equipe e logo em seguida deverá adicionar os recursos na área “Adicionar recursos”.
+![](https://s12.postimg.org/wy0germgt/Equipe.png)
 
 #### Tela Cadastro Equipe
-Nessa tela será realizado o cadastro das Equipes, o usuário entrará com os dados e ao clicar em salvar a Equipa será cadastrada.
-![](https://s9.postimg.org/5pnwlm88v/10_Tela_Cadastro_Equipe.png)
-
-#### Tela Editar Equipe
-Tela onde será feita a edição de Equipe. Na barra “Pesquisar” será digitado o nome da Equipe, na listagem abaixo ele será selecionado e assim podendo editá-lo ou excluí-lo.
-![](https://s9.postimg.org/uk7efot33/11_Tela_Editar_Equipe.png)
+Nessa tela será realizado o cadastro e alterações das Equipes, o usuário entrará com os dados e ao clicar em salvar a Equipa será cadastrada.
+![](https://s3.postimg.org/j24mt8277/tela_Equipe.png)
 
 #### Tela Alocação de Recursos (Equipamento e Viatura)
 Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e os equipamentos disponíveis para determinada viatura.
