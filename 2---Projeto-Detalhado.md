@@ -135,20 +135,32 @@ O fluxo MVC vária de acordo com a implementação, no entanto geralmente ele se
 
 Apesar do fluxo ser bem parecido com o do padrão Observer, as implementações do padrão MVC oferecem uma série de recursos a mais, tornando o MVC mais geral.
 
+Classes utilizadoras:
+
+Justificativa de uso:
 
 ### DAO - Data Access Object
 Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a fonte de dados para obter e armazenar dados. O DAO implementa o mecanismo de acesso necessário para trabalhar com a fonte de dados. A fonte de dados pode ser um armazenamento persistente, um serviço externo, um repositório, ou um serviço de negócios. O componente de negócios que depende do DAO usa a interface mais simples exposta pelo DAO. O DAO oculta completamente os detalhes de implementação da fontes de dados. Isso permite que o DAO se adapte a diferentes esquemas de armazenamento sem afetar seus clientes ou componentes de negócios. Essencialmente, a DAO atua como um adaptador entre o componente e a fonte de dados.
 
+Classes utilizadoras: AbstractDAO, CategoriaDAO, EmpenhoDAO, EquipamentoDAO, EquipeDAO, MilitarDAO, SafoFuncionarioDAO, SafoPostoGraduacaoDAO, ScoDAO, StatusDAO, TipocombustivelDAO, TipoviaturaDAO, UnidadesDAO, UsuarioDAO, ViaturaDAO.
+
+Justificativa de uso: O padrão DAO foi utilizado nessas classes para implementar métodos para persistência e manipulação de dados. Esses métodos podem ser os CRUDs básicos e também métodos que buscam listas do banco com diversos tipos d filtros. Todos as classesDAO extendem a AbstractDAO e utilizam métodos compartilhados.
 
 ### Singleton
 Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha somente uma instância e fornece um ponto global de acesso para a mesma". Com o uso do padrão garantimos que só teremos uma instância de um determinada classe.
 
+Classes utilizadoras: Sessao, TelaAlocacao.
+
+Justificativa de uso:
 
 ### Adapter
 “Converter a interface de uma classe em outra interface, esperada pelo cliente. O Adapter permite que interfaces incompatíveis trabalhem em conjunto – o que, de outra forma, seria impossível.” [1]
 
 Resumindo, dado um conjunto de classes com mesma responsabilidade, mas interfaces diferentes, é usado o Adapter para unificar o acesso a qualquer uma delas.
 
+Classes utilizadoras:
+
+Justificativa de uso:
 
 
 # REFERÊNCIAS
