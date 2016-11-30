@@ -93,11 +93,11 @@ Tela onde será feita a edição de equipamentos. Na barra “Pesquisar” será
 Nessa tela será realizada a criação de um SCO, o usuário entrará com os dados do SCO e logo em seguida deverá adicionar os empenhos do SCO.
 ![](https://s18.postimg.org/au5wsddmh/SCO.png)
 
-#### Tela Cadastro Empenho do SCO
+#### Tela Cadastro SCO (Empenho)
 Nessa tela será realizada a criação de um empenho para o SCO, o usuário entrará com os dados do empenho e logo em seguida deverá adicionar a equipe responsável por aquele empenho.
 ![](https://s22.postimg.org/f7bc7nuhd/Empenho.png)
 
-#### Tela Cadastro Equipe do SCO
+#### Tela Cadastro SCO (Equipe)
 Nessa tela será realizada a locação de uma equipe responsável pelo empenho do SCO, o usuário selecionará a equipe e logo em seguida deverá adicionar os recursos na área “Adicionar recursos”.
 ![](https://s12.postimg.org/wy0germgt/Equipe.png)
 
@@ -108,6 +108,14 @@ Nessa tela será realizado o cadastro e alterações das Equipes, o usuário ent
 #### Tela Alocação de Recursos (Equipamento e Viatura)
 Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e os equipamentos disponíveis para determinada viatura.
 ![](https://s9.postimg.org/hhbrwf2v3/12_Tela_Aloca_o_de_Recursos.png)
+
+#### Tela Alocação de Recursos (Militares)
+Tela onde é feita a alocação das militares, partindo da lista de militares, podendo alocar ou liberar um Militar.
+![](https://s12.postimg.org/alotmq7jh/alocar_Militares.png)
+
+#### Tela Alocação de Recursos (Liberar Viaturas)
+Tela onde é feita a desalocação das viaturas, partindo da lista de viaturas, e os equipamentos disponíveis para determinada viatura.
+![](https://s12.postimg.org/syyqzrrn1/libera_Viaturas.png)
 
 
 # DESCRIÇÃO DOS PADRÕES DE PROJETO UTILIZADOS
