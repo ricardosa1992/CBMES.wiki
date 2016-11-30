@@ -151,7 +151,7 @@ Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha som
 
 Classes utilizadoras: Sessao, TelaAlocacao.
 
-Justificativa de uso: O sistema possui um controle de acesso as funcionalidades, a classe Sessao guarda informações sobre o usuário logado para que se libere as funcionalidades diponíveis para ele. O padrão singleton vai garantir que só exista uma instância dessa classe, assim não haverá possibilidade de criação de novas Sessões para o mesmo usuário. A TelaAlocacao interage com a TelaAlocacaoEquipamento durante o processo de alocação de um equipamento em uma viatura, para que a TelaAlocacaoEquipamento retorne os dados solicitados pela TelaAlocacao foi necessário o uso do padrão Singleton, assim a TelaAlocacaoEquipamento terá uma instância da TelaAlocacao como atributo. 
+Justificativa de uso: O sistema possui um controle de acesso as funcionalidades, a classe Sessao guarda informações sobre o usuário logado para que se libere as funcionalidades diponíveis para ele, o padrão singleton vai garantir que só exista uma instância dessa classe, assim não haverá possibilidade de criação de novas Sessões para o mesmo usuário. A TelaAlocacao interage com a TelaAlocacaoEquipamento durante o processo de alocação de um equipamento em uma viatura, para que a TelaAlocacaoEquipamento retorne os dados solicitados pela TelaAlocacao foi necessário o uso do padrão Singleton, assim a TelaAlocacaoEquipamento terá uma instância da TelaAlocacao como atributo. 
 
 
 ### Adapter
