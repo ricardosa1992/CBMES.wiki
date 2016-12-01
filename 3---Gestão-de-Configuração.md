@@ -62,7 +62,7 @@ Assim, as pessoas que vão trabalhar nessa funcionalidade, poderão trabalhar in
 Essa dinâmica pode ser utilizada junto com a dinâmica de Pull Request para que haja maior controle do repositório.
 
 #### GITFLOW
-O Gitflow define um modelo voltado para as releases do projeto. Ele se baseia no trabalho de Vincent Driessen originalmente postado no seu blog, porém com algumas modificações por parte da Atlassian.
+O Gitflow define um modelo voltado para os releases do projeto. Ele se baseia no trabalho de Vincent Driessen originalmente postado no seu blog, porém com algumas modificações por parte da Atlassian.
 
 Enquanto ele é um pouco mais complicado que a dinâmica de Branches de Funcionalidade, ele é bom para gerenciar grandes projetos.
 
@@ -105,7 +105,7 @@ Se a funcionalidade sugerida pelo pull request não puder ser integrada ao proje
 #### FINALIZAÇÃO DE SPRINT
 Optamos por utilizar Branch de funcionalidade em conjunto com o Pull Request. Existirá o branch principal (master) que detém a estória oficial do projeto. Quando uma nova funcionalidade for iniciada, uma nova branch deve ser criada na ponta de master.
 
-Porem com o decorrer do desenvolvimento acabamos utilizando Branch por desenvolvedor nos caso onde todo um domínio esta a cargo de um desenvolvedor, como por exemplo todas as funcionalidade que compõem a criação de um SCO.
+Porem com o decorrer do desenvolvimento acabamos utilizando Branch por desenvolvedor nos casos onde todo um domínio está a cargo de um desenvolvedor, como por exemplo as funcionalidades que compõem a criação de um SCO.
 
 Assim, os membros do projeto que irão trabalhar nessa funcionalidade poderão trabalhar independentemente dos outros, e sem se preocupar em atrapalhar o funcionamento do projeto principal.
 
