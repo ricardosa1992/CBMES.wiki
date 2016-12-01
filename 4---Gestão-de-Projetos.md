@@ -3,7 +3,7 @@ Citando a própria MPS "O propósito do processo Gerência de Projetos é estabe
 
 Dados o que a Gerência de Configuração se propõe, existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GPR:
 
-* GPR 1. O escopo do trabalho para o projeto é definido;
+* GPR 1. O escopo do trabalho para o projeto é definidos;
 * GPR 3. O modelo e as fases do ciclo de vida do projeto são definidos;
 * GPR 5. O cronograma do projeto, incluindo a definição de marcos e pontos de controle, são estabelecidos e mantidos;
 * GPR 10. Um plano geral para a execução do projeto é estabelecido com a integração de planos específicos;
@@ -17,9 +17,9 @@ Dados o que a Gerência de Configuração se propõe, existem resultados que se 
 
 
 # METODOLOGIA
-No inicio do projeto não conhecíamos nada relacionado a Sprints ou coisas relacionadas. Sendo assim optamos por gerencia o andamento do projeto por meio de um arquivo no Google Drive. La colocamos as atividades que deveriam ser feitas e quem era o responsável pela mesma e no próximo Sprint listamos os resultados do Sprint anterior, também era listado as atividades em geral, que não são especifica de um membro do grupo, como por exemplo, "estudar Git/GitHub".
+No início do projeto não conhecíamos nada relacionado a Sprints ou coisas relacionadas. Sendo assim optamos por gerencia o andamento do projeto por meio de um arquivo no Google Drive. La colocamos as atividades que deveriam ser feitas e quem era o responsável pela mesma e no próximo Sprint listamos os resultados do Sprint anterior, também era listado as atividades em geral, que não são especifica de um membro do grupo, como por exemplo, "estudar Git/GitHub".
 
-No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe dentro do GitHub que auxilia na gerencia do projeto, na criação e finalização de sprints. Porem nas três semanas em que os sprints estavam no Projects o mesmo não foi utilizado, assim como aconteceu com o Travis, o grupo no Travis estava criado e integrado com o GitHub porem o grupo continuou utilizando o WhatsApp, o Projects teve o mesmo problema, os membros continuaram a utilizar os arquivo compartilhados no Google Driver, no fim assim como o Travis o Projects foi deixado de lado, e os sprints voltaram para o Google Driver, de onde na pratica nunca saíram de fato. Porem atualmente estamos tentando novamente utilizar o Projects do GitHub, então segue abaixo um histórico, e o restante se encontra no nosso Projects (https://github.com/ricardosa1992/CBMES/projects).
+No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe dentro do GitHub que auxilia na gerencia do projeto, na criação e finalização de sprints. Porem nas três semanas em que os sprints estavam no Projects o mesmo não foi utilizado, assim como aconteceu com o Travis, o grupo no Travis estava criado e integrado com o GitHub porem o grupo continuou utilizando o WhatsApp, o Projects teve o mesmo problema, os membros continuaram a utilizar os arquivos compartilhados no Google Driver, no fim assim como o Travis o Projects foi deixado de lado, e os sprints voltaram para o Google Driver, de onde na pratica nunca saíram de fato. Porem atualmente estamos tentando novamente utilizar o Projects do GitHub, então segue abaixo um histórico, e o restante se encontra no nosso Projects (https://github.com/ricardosa1992/CBMES/projects).
 
 
 
