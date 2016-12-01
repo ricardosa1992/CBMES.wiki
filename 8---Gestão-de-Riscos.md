@@ -84,6 +84,7 @@ De início achávamos que a comunicação com o CBMES e o fornecimento dos dados
 
 Já que não participamos da reunião com o CBMES acabamos criando um cenário onde só somente um integrante do grupo entendeu realmente os requisitos do sistema, sabendo disso corremos o risco com atrasos de especificações e até a paralisação do projeto caso aconteça algo com esse membro em questão. No fim das contas esses membros se acidentando.
 
+![](https://s16.postimg.org/jz759ow45/tabela_de_riscos.png)
 
 # Riscos Ocorridos - O que deveríamos ter feito para evitar os risco ocorridos?
 Deveríamos ter arrumando alguma forma de nos reunirmos com o CBMES, e não somente um membro do grupo, pois assim o conhecimento total do projeto estaria distribuído entre os membros do grupo, sendo assim diminuído o risco existente em relação a saída de um membro – por algum motivo – do grupo.
