@@ -45,7 +45,140 @@ Em seu artigo, publicado em 2016, Joao Machini diz que o desejável é não tere
 
 ## Principais testes
 
-> ???? Falta corrigir alguns coisa nos testes, pois com algumas modificações nos caso de uso os testes antigos estão um pouco errados ????
+```java
+Scenario: Test Alocar EquipamentoDAO
+        Given eu tenho o objeto para alocar equipamento
+        When eu quero realocar equipamento
+        Then eu quero validar alocar aquipamento com o resultado boolean true
+    
+    Scenario: Test Alocar ViaturaDAO
+        Given eu tenho o objeto para alocar viatura
+        When eu quero realocar viatura
+        Then eu quero validar alocar viatura com o resultado boolean true
+
+    Scenario: Test Desalocar EquipamentoDAO
+        Given eu tenho o objeto para desalocar equipamento
+        When eu quero desalocar equipamento
+        Then eu quero validar desalocar aquipamento com o resultado boolean true
+    
+    Scenario: Test Desalocar ViaturaDAO
+        Given eu tenho o objeto para desalocar viatura
+        When eu quero desalocar viatura
+        Then eu quero validar desalocar viatura com o resultado boolean true
+```
+
+#### Alocar Equipamento
+```java
+public class AlocarEquipamentoDAOTeste extends AbstractDAO<Equipamento>{
+    private boolean resultado;
+    EquipamentoDAO equipamentoDAO;
+    Equipamento obj;
+
+    public AlocarEquipamentoDAOTeste() throws Exception {
+        equipamentoDAO =  new EquipamentoDAO();
+    }
+    
+    @Given("^eu tenho o objeto para alocar equipamento (\\d+)$")
+    public void euTenhoOObjeto() throws Throwable {
+        obj = new Equipamento();
+    }
+    
+    @When("^eu quero realocar equipamento$")
+    public void euQueroRealocar() throws Throwable {
+        this.resultado = equipamentoDAO.updateIsAlocado(obj);
+    }
+    
+    @Then("^eu quero validar alocar aquipamento com o resultado boolean (\\d+)$")
+    public void euQueroComoResultadoOBoolean(boolean resultadoEXperado) throws Throwable {
+        assertThat(resultado, is(resultadoEXperado));
+    }
+}
+```
+
+#### Alocar Viatura
+```java
+public class AlocarViaturaDAOTeste extends AbstractDAO<Viatura> {
+    private boolean resultado;
+    ViaturaDAO viaturaDAO;
+    Viatura obj;
+
+    public AlocarViaturaDAOTeste() throws Exception {
+        viaturaDAO =  new ViaturaDAO();
+    }
+    
+    @Given("^eu tenho o objeto para alocar viatura (\\d+)$")
+    public void euTenhoOObjeto() throws Throwable {
+        obj = new Viatura();
+    }
+    
+    @When("^eu quero realocar viatura$")
+    public void euQueroRealocar() throws Throwable {
+        this.resultado = viaturaDAO.updateIsAlocado(obj);
+    }
+    
+    @Then("^eu quero validar alocar viatura com o resultado boolean (\\d+)$")
+    public void euQueroComoResultadoOBoolean(boolean resultadoEXperado) throws Throwable {
+        assertThat(resultado, is(resultadoEXperado));
+    }
+}
+```
+
+#### Liberar Equipamento
+```java
+public class LiberarEquipamentoDAOTeste {
+    private boolean resultado;
+    EquipamentoDAO equipamentoDAO;
+    Equipamento obj;
+
+    public LiberarEquipamentoDAOTeste() throws Exception {
+        equipamentoDAO =  new EquipamentoDAO();
+    }
+    
+    @Given("^eu tenho o objeto para desalocar equipamento (\\d+)$")
+    public void euTenhoOObjeto() throws Throwable {
+        obj = new Equipamento();
+    }
+    
+    @When("^eu quero desalocar equipamento$")
+    public void euQueroRealocar() throws Throwable {
+        this.resultado = equipamentoDAO.updateIsAlocado(obj);
+    }
+    
+    @Then("^eu quero validar desalocar aquipamento com o resultado boolean (\\d+)$")
+    public void euQueroComoResultadoOBoolean(boolean resultadoEXperado) throws Throwable {
+        assertThat(resultado, is(resultadoEXperado));
+    }
+}
+```
+
+#### Liberar Viatura
+```java
+public class LiberarViaturaDAOTeste {
+    private boolean resultado;
+    ViaturaDAO viaturaDAO;
+    Viatura obj;
+
+    public LiberarViaturaDAOTeste() throws Exception {
+        viaturaDAO =  new ViaturaDAO();
+    }
+    
+    @Given("^eu tenho o objeto para desalocar viatura (\\d+)$")
+    public void euTenhoOObjeto() throws Throwable {
+        obj = new Viatura();
+    }
+    
+    @When("^eu quero desalocar viatura$")
+    public void euQueroRealocar() throws Throwable {
+        this.resultado = viaturaDAO.updateIsAlocado(obj);
+    }
+    
+    @Then("^eu quero validar desalocar viatura com o resultado boolean (\\d+)$")
+    public void euQueroComoResultadoOBoolean(boolean resultadoEXperado) throws Throwable {
+        assertThat(resultado, is(resultadoEXperado));
+    }
+}
+```
+
 
 ## Ferramentas usadas nos testes e na qualidade de código
 
