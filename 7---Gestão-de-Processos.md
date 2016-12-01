@@ -75,9 +75,13 @@ Existem três tipos de componentes de software que podem ser usados em um proces
 # Modelo Utilizado
 No desenvolvimento de nosso projeto estamos utilizando o modelo incremental.
 
-No início do projeto planejamos e definimos tudo que deveria ser feito, porem ao logo do desenvolvimento fomos nos deparando com a necessidade de funcionalidades que não tínhamos previsto, sendo assim utilizamos o modelo Desenvolvimento Incremental, onde íamos nos deparando com as necessidades de novas funcionalidades e íamos implementando-as.
+No início do projeto planejamos e definimos tudo que deveria ser feito, definimos como seria todo o projeto, porem nada documentado, fizemos isso no “boca a boca”. 
 
-Dados a nossa forma de trabalho e a alguns imprevistos utilizamos o modelo incremental.
+Após isso definimos o mini mundo, a motivação, o escopo do projeto para entendermos o que iriamos implementar ou não, fizemos previamente o diagrama de classe e uns de casos de uso bem básicos, modelamos o banco - que na época era em MySQL pois ainda estávamos com a ideia de um projeto Web - chegamos a fazer as telas, as classes e os DAO em PHP. Até ai estávamos utilizando o Modelo em Cascata.
+
+Com o tempo percebemos que a escolha de um projeto Web foi um grande erro, pois subestimamos a dificuldade do desenvolvimento Web e superestimamos a curva de aprendizado dos membros do grupo em relação ao desenvolvimento Web. No fim acabou que ainda tentamos utilizar um freamework brasileiro de Java para Web chamado VRaptor 4, porem o desenvolvimento Web com Java se mostrou mais complicado ainda, com isso trocamos para Java Desktop, passamos o banco para Postgres e passamos as classes, telas e DAO’s para Java.
+
+Após isso também começamos a perceber que o projeto era um pouco mais complexo do que imaginávamos, neste momento percebemos que já estávamos bastante atrasados em relação ao cronograma que tínhamos definido no início do projeto, então achamos que seria melhor utilizar o Modelo Incremental, pois entendemos que dessa forma pelo menos teríamos algo para mostra nas entregas previstas em casa disciplina, além de que ao logo do desenvolvimento fomos nos deparando com a necessidade de funcionalidades que não tínhamos previsto e não tínhamos mais tempo para voltar a etapa de planejar todo o projeto novamente.
 
 
 
