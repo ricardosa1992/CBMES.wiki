@@ -210,11 +210,21 @@ A tabela abaixo mostra a definição das métricas de qualidade para o nosso pro
 
 ![](https://s15.postimg.org/ls7w8968b/Captura_de_tela_de_2016_11_21_22_57_19.png)
 
-#### Estado Atual da Branche Development
-![](https://s21.postimg.org/v5kaczoif/Captura_de_tela_de_2016_11_20_18_48_32.png)
+### Primeira análise com o Sonar
+
+![](https://s12.postimg.org/raoqa4e7x/primeira_analise_sonar.png)
+
+### Última anásine com o Sonar
+
+![](https://s11.postimg.org/4tf93a483/ultima_an_lise.png)
 
 ####Observação
->Estamos usando a interface Swing para fazer as telas do sistema, como essa tecnologia já está ultrapassada o Sonar apresentou essa quantidade alta de Code Smells nos códigos gerados automáticos pelo Netbeans. Como esses códigos estão bloqueados para modificações e o tempo é curto para mudar para outra tecnologia, não será possível eliminar esses code Smells.    
+>Estamos usando a interface Swing para fazer as telas do sistema, como essa tecnologia já está ultrapassada o Sonar apresentou essa quantidade alta de Code Smells nos códigos gerados automáticos pelo Netbeans. Como esses códigos estão bloqueados para modificações e o tempo é curto para mudar para outra tecnologia, não será possível eliminar esses code Smells. 
+
+###Gráficos de evolução da qualidade do projeto durante o desenvolvimento
+
+![](https://s12.postimg.org/sdnyy35rx/graficos_do_sonar.png)
+   
 
 # REFERÊNCIA
 
