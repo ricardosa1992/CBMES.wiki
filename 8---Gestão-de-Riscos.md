@@ -1,13 +1,12 @@
 #Introdução a Gerência de Riscos
 
-Citando a própria MPS, "O propósito do processo Gerência de Riscos é identificar, analisar, tratar, monitorar 
-e reduzir continuamente os riscos em nível organizacional e de projeto".
+Citando a própria MPS, "O propósito do processo Gerência de Riscos é identificar, analisar, tratar, monitorar e reduzir continuamente os riscos em nível organizacional e de projeto".
 
 Dados o que a Gerência de Riscos se propõe, existem resultados esperados. Dado o que se espera, nosso projeto utilizou dos seguintes GRI:
 
-* GRI 2. As   origens   e   as   categorias   de   riscos   são   determinadas   e   os parâmetros  usados  para analisar  riscos,  categorizá-los  e  controlar  o esforço da gerência de riscos são definidos; 
+* GRI 2. As origens e as categorias de riscos são determinadas e os parâmetros usados para analisar riscos, categorizá-los e controlar o esforço da gerência de riscos são definidos; 
 
-* GRI 3. As  estratégias  apropriadas  para  a  gerência  de  riscos  são  definidas  e implementadas; 
+* GRI 3. As estratégias apropriadas para a gerência de riscos são definidas e implementadas; 
 
 * GRI 6. Planos para a mitigação de riscos são desenvolvidos; 
 
@@ -19,7 +18,7 @@ Em relação aos atributos RAP são eles:
 
 #Descrição
 
-O Gerenciamento de Riscos de Software consiste em avaliar e controlar os riscos que afetam o projeto, processo ou produto de software. A melhor maneira de descobrir os riscos   é   definir,   inicialmente,   os   objetivos   e   metas   do   projeto.
+O Gerenciamento de Riscos de Software consiste em avaliar e controlar os riscos que afetam o projeto, processo ou produto de software. A melhor maneira de descobrir os riscos   é   definir, inicialmente, os   objetivos   e   metas   do   projeto.
 
 Esse processo tem como objetivo básico observar o que pode dar errado e auxiliar nas tomadas decisões. A seguir é apresentada a visão geral do gerenciamento de riscos com os seguintes itens:
 
@@ -63,7 +62,7 @@ Alguns tópicos abaixo podem ser usados para o planejamento de resposta:
 
 * Qual o orçamento e tempo para as respostas;
 
-* Planos de contingência e retrocedimento.
+* Planos de contingência e retrocesso.
 
 # Monitoração e controle
 
@@ -77,9 +76,9 @@ Um programa de computador assim como um automóvel, precisa de manutenção, ass
 
 O principal risco que tivemos desde o início do projeto foi o fato de somente um integrante do grupo entender realmente os requisitos do sistema, sabendo disso corremos o risco com atrasos de especificações. Como não tínhamos conhecimento suficiente sobre os requisitos do sistema acabamos subestimando o tamanho do mesmo. Outro risco que corremos logo no início foi escolher a plataforma Web para desenvolver o sistema, sendo que todos os integrantes do grupo não tinham experiência com esse tipo de tecnologia, ou seja, assumimos o risco de ter que trocar de tecnologia.
 
-# Plano de Contigência
+# Plano de Contingência
 
-A primeira ação tomada para evitar atrasos no processo de desenvolvimento foi a troca de plataforma logo no início, todos os integrantes do grupo tiveram dificuldades com as tecnologias Web, decidimos então mudar para a plataforma Desktop, utilizando tecnologias que todos dominavam. O escopo do sistema estava muito grande, então foi necessário reduzí-lo para que tivéssemos condições de entregar o sistema no prazo. Um integrante do grupo se acidentou e ficamos dependentes do mesmo para tirar dúvidas, a saída encontrada para não parar o projeto foi listar as dúvidas em tópicos para que ele pudesse sanálas mesmo em distância.
+A primeira ação tomada para evitar atrasos no processo de desenvolvimento foi a troca de plataforma logo no início, todos os integrantes do grupo tiveram dificuldades com as tecnologias Web, decidimos então mudar para a plataforma Desktop, utilizando tecnologias que todos dominavam. O escopo do sistema estava muito grande, então foi necessário reduzi-lo para que tivéssemos condições de entregar o sistema no prazo. Um integrante do grupo se acidentou e ficamos dependentes do mesmo para tirar dúvidas, a saída encontrada para não parar o projeto foi listar as dúvidas em tópicos para que ele pudesse saná-las mesmo em distância.
 
 
 
