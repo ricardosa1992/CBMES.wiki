@@ -241,75 +241,89 @@ $$ LANGUAGE 'plpgsql';
 select insert_equipamento();
 ```
 
-## 9.2 SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS
 
+## 9.2 SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS
 #### Obs: algumas das tabelas não possuem mais de 10 registros.
 
+#### Tabela Categoria
 ```sql
 SELECT * FROM categoria LIMIT 10;
 ```
 ![](https://s17.postimg.org/rfu7ql3bz/image.jpg)
 
+#### Tabela Equipamento
 ```sql
 SELECT * FROM equipamento LIMIT 10;
 ```
 ![](https://s15.postimg.org/hsjuv9nyj/image.jpg)
 
+#### Tabela Equipe
 ```sql
 SELECT * FROM equipe LIMIT 10;
 ```
 ![](https://s22.postimg.org/btre79wxd/image.jpg)
 
+#### Tabela Militar
 ```sql
 SELECT * FROM militar LIMIT 10;
 ```
 ![](https://s16.postimg.org/bdwgk6u5h/image.jpg)
 
+#### Tabela Safo_Funcionario
 ```sql
 SELECT * FROM safo_funcionario LIMIT 10;
 ```
 ![](https://s11.postimg.org/jnltzqzur/image.jpg)
 
+#### Tabela Safo_lotacao
 ```sql
 SELECT * FROM safo_lotacao LIMIT 10;
 ```
 ![](https://s13.postimg.org/s01c6jg0n/image.jpg)
 
+#### Tabela Safo Posto Graduação
 ```sql
 SELECT * FROM safo_posto_graducao LIMIT 10;
 ```
 ![](https://s12.postimg.org/562ouhalp/image.jpg)
 
+#### Tabela SCO
 ```sql
 SELECT * FROM sco LIMIT 10;
 ```
 ![](https://s12.postimg.org/7ohyc58ot/image.jpg)
 
+#### Tabela Status
 ```sql
 SELECT * FROM status LIMIT 10;
 ```
 ![](https://s17.postimg.org/or0dko6e7/image.jpg)
 
+#### Tabela Tipo Combustível
 ```sql
 SELECT * FROM tipocombustivel LIMIT 10;
 ```
 ![](https://s11.postimg.org/yg0adfivn/image.jpg)
 
+#### Tabela Tipo Viatura
 ```sql
 SELECT * FROM tipoviatura LIMIT 10;
 ```
 ![](https://s18.postimg.org/4oc1o3d6x/image.jpg)
 
+#### Tabela Unidade
 ```sql
 SELECT * FROM unidade LIMIT 10;
 ```
 ![](https://s11.postimg.org/bwtyrdhur/image.jpg)
 
+#### Tabela Viatura
 ```sql
 SELECT * FROM viatura LIMIT 10;
 ```
 ![](https://s13.postimg.org/dhq1f7rnb/image.jpg)
 
+#### Tabela Usuário
 ```sql
 SELECT * FROM usuario LIMIT 10;
 ```
@@ -317,6 +331,7 @@ SELECT * FROM usuario LIMIT 10;
 
 
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
+### Dados Essenciais das Viaturas
 ```sql
 CREATE VIEW dados_essenciais_das_viaturas AS SELECT isalocado, iscbmes, marca, modelo, capagua, cappessoas
 FROM viatura
@@ -327,6 +342,7 @@ SELECT * FROM dados_essenciais_das_viaturas;
 ```
 ![](https://s13.postimg.org/dxdklxp4n/image.jpg)
 
+### Dados Essenciais das Unidades
 ```sql
 CREATE VIEW dados_essenciais_das_unidades AS SELECT unidade.nome, idcomandante, idsubcomandante
 FROM unidade
@@ -337,6 +353,7 @@ SELECT * FROM dados_essenciais_das_unidades;
 ```
 ![](https://s15.postimg.org/8s9ab8at7/image.jpg)
 
+### Dados Essenciais dos Equipamentos
 ```sql
 CREATE VIEW dados_essenciais_das_equipamentos AS SELECT equipamento.nome, marca, isalocado
 FROM equipamento 
