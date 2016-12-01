@@ -49,7 +49,7 @@ JDBC é um conjunto de classes e interfaces (API) escritas em Java que fazem o e
 Hibernate é um framework de mapeamento objeto/relacional que implementa as funcionalidades da JPA. Usaremos esse framework para simplificar o desenvolvimento.
 
 #### Driver
-O driver API-Nativo traduz as chamadas JDBC para as chamadas da API cliente do banco de dados usado. Como a Ponte JDBC-ODBC. Será usado por nós para para conectar e interagir com a base de dados (sdro) desenvolvida por nós.
+O driver API-Nativo traduz as chamadas JDBC para as chamadas da API cliente do banco de dados usado. Como a Ponte JDBC-ODBC. Será usado por nós para conectar e interagir com a base de dados (sdro) desenvolvida por nós.
 
 #### Java Swing
 O Swing é um framework que disponibiliza um conjunto de elementos gráficos para ser utilizado na plataforma Java.
@@ -62,7 +62,7 @@ O acesso ao sistema será liberado somente para pessoas autorizadas, nesta tela 
 ![](https://s9.postimg.org/elu3bt9hb/1_Tela_Login.png)
 
 #### Tela Principal
-Tela que é mostrada logo após fazer um login, a partir dela é possível acessar todas a outras funções acessado a barra de menus na parte superior da tela.
+Tela que é mostrada logo após fazer um login, a partir dela é possível acessar todas as outras funções acessado a barra de menus na parte superior da tela.
 ![](https://s9.postimg.org/r1qt5k2tb/2_Tela_Inicial.png)
 
 #### Tela Lista de Unidades
@@ -110,7 +110,7 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 ![](https://s9.postimg.org/hhbrwf2v3/12_Tela_Aloca_o_de_Recursos.png)
 
 #### Tela Alocação de Recursos (Militares)
-Tela onde é feita a alocação das militares, partindo da lista de militares, podendo alocar ou liberar um Militar.
+Tela onde é feita a alocação dos militares, partindo da lista de militares, podendo alocar ou liberar um Militar.
 ![](https://s12.postimg.org/alotmq7jh/alocar_Militares.png)
 
 #### Tela Alocação de Recursos (Liberar Viaturas)
@@ -139,7 +139,7 @@ Justificativa de uso: Ao utilizar o padrão, alterações ficam contidas nas sua
 
 
 ### DAO - Data Access Object
-Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a fonte de dados para obter e armazenar dados. O DAO implementa o mecanismo de acesso necessário para trabalhar com a fonte de dados. A fonte de dados pode ser um armazenamento persistente, um serviço externo, um repositório, ou um serviço de negócios. O componente de negócios que depende do DAO usa a interface mais simples exposta pelo DAO. O DAO oculta completamente os detalhes de implementação da fontes de dados. Isso permite que o DAO se adapte a diferentes esquemas de armazenamento sem afetar seus clientes ou componentes de negócios. Essencialmente, a DAO atua como um adaptador entre o componente e a fonte de dados.
+Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a fonte de dados para obter e armazenar dados. O DAO implementa o mecanismo de acesso necessário para trabalhar com a fonte de dados. A fonte de dados pode ser um armazenamento persistente, um serviço externo, um repositório, ou um serviço de negócios. O componente de negócios que depende do DAO usa a interface mais simples exposta pelo DAO. O DAO oculta completamente os detalhes de implementação das fontes de dados. Isso permite que o DAO se adapte a diferentes esquemas de armazenamento sem afetar seus clientes ou componentes de negócios. Essencialmente, a DAO atua como um adaptador entre o componente e a fonte de dados.
 
 Classes utilizadoras: AbstractDAO, CategoriaDAO, EmpenhoDAO, EquipamentoDAO, EquipeDAO, MilitarDAO, SafoFuncionarioDAO, SafoPostoGraduacaoDAO, ScoDAO, StatusDAO, TipocombustivelDAO, TipoviaturaDAO, UnidadesDAO, UsuarioDAO, ViaturaDAO.
 
@@ -151,7 +151,7 @@ Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha som
 
 Classes utilizadoras: Sessao, TelaAlocacao.
 
-Justificativa de uso: O sistema possui um controle de acesso as funcionalidades, a classe Sessao guarda informações sobre o usuário logado para que se libere as funcionalidades diponíveis para ele, o padrão singleton vai garantir que só exista uma instância dessa classe, assim não haverá possibilidade de criação de novas Sessões para o mesmo usuário. A TelaAlocacao interage com a TelaAlocacaoEquipamento durante o processo de alocação de um equipamento em uma viatura, para que a TelaAlocacaoEquipamento retorne os dados solicitados pela TelaAlocacao foi necessário o uso do padrão Singleton, assim a TelaAlocacaoEquipamento terá uma instância da TelaAlocacao como atributo. 
+Justificativa de uso: O sistema possui um controle de acesso as funcionalidades, a classe Sessao guarda informações sobre o usuário logado para que se libere as funcionalidades disponíveis para ele, o padrão Singleton vai garantir que só exista uma instância dessa classe, assim não haverá possibilidade de criação de novas Sessões para o mesmo usuário. A TelaAlocacao interage com a TelaAlocacaoEquipamento durante o processo de alocação de um equipamento em uma viatura, para que a TelaAlocacaoEquipamento retorne os dados solicitados pela TelaAlocacao foi necessário o uso do padrão Singleton, assim a TelaAlocacaoEquipamento terá uma instância da TelaAlocacao como atributo. 
 
 
 ### Adapter
