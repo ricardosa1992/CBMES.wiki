@@ -147,7 +147,7 @@ Justificativa de uso: O padrão DAO foi utilizado nessas classes para implementa
 
 
 ### Singleton
-Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha somente uma instância e fornece um ponto global de acesso para a mesma". Com o uso do padrão garantimos que só teremos uma instância de um determinada classe.
+Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha somente uma instância e fornece um ponto global de acesso para a mesma". Com o uso do padrão garantimos que só teremos uma instância de uma determinada classe.
 
 Classes utilizadoras: Sessao, TelaAlocacao.
 
