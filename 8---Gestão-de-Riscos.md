@@ -72,14 +72,29 @@ Um programa de computador assim como um automóvel, precisa de manutenção, ass
 
 ![](https://s14.postimg.org/zfisa4uup/Captura_de_tela_de_2016_11_20_21_58_16.png)
 
-# Riscos Ocorridos em nosso Projeto
+# Riscos Ocorridos - O que aconteceu?
+No desenvolvimento de nosso projeto estamos utilizando o modelo incremental.
+No início do projeto planejamos e definimos tudo que deveria ser feito, definimos como seria todo o projeto, porem nada documentado, fizemos isso no “boca a boca”.
 
-O principal risco que tivemos desde o início do projeto foi o fato de somente um integrante do grupo entender realmente os requisitos do sistema, sabendo disso corremos o risco com atrasos de especificações. Como não tínhamos conhecimento suficiente sobre os requisitos do sistema acabamos subestimando o tamanho do mesmo. Outro risco que corremos logo no início foi escolher a plataforma Web para desenvolver o sistema, sendo que todos os integrantes do grupo não tinham experiência com esse tipo de tecnologia, ou seja, assumimos o risco de ter que trocar de tecnologia.
+Após isso definimos o mini mundo, a motivação, o escopo do projeto para entendermos o que iriamos implementar ou não, fizemos previamente o diagrama de classe e uns de casos de uso bem básicos, modelamos o banco - que na época era em MySQL pois ainda estávamos com a ideia de um projeto Web - chegamos a fazer as telas, as classes e os DAO em PHP. Até ai estávamos utilizando o Modelo em Cascata.
 
-# Plano de Contingência
+Com o tempo percebemos que a escolha de um projeto Web foi um grande erro, pois subestimamos a dificuldade do desenvolvimento Web e superestimamos a curva de aprendizado dos membros do grupo em relação ao desenvolvimento Web. Acabou que ainda tentamos utilizar um freamework brasileiro de Java para Web chamado VRaptor 4, porem o desenvolvimento Web com Java se mostrou mais complicado ainda, com isso trocamos para Java Desktop, passamos o banco para Postgres e passamos as classes, telas e DAO’s para Java.
 
+De início achávamos que a comunicação com o CBMES e o fornecimento dos dados seriam coisas tranquilas, no entanto não foi o que aconteceu. Tivemos problemas em de comunicação até entre os membros do grupo - talvez grande parte do motivo seja o fato que os 4 integrantes estejam trabalhando e faltava tempo para reuniões semanais – o que acarretou que alguns membros entenderam algumas de um jeito e outros de outro jeito.
+
+Já que não participamos da reunião com o CBMES acabamos criando um cenário onde só somente um integrante do grupo entendeu realmente os requisitos do sistema, sabendo disso corremos o risco com atrasos de especificações e até a paralisação do projeto caso aconteça algo com esse membro em questão. No fim das contas esses membros se acidentando.
+
+
+# Riscos Ocorridos - O que deveríamos ter feito para evitar os risco ocorridos?
+Deveríamos ter arrumando alguma forma de nos reunirmos com o CBMES, e não somente um membro do grupo, pois assim o conhecimento total do projeto estaria distribuído entre os membros do grupo, sendo assim diminuído o risco existente em relação a saída de um membro – por algum motivo – do grupo.
+
+Não deveríamos, de maneira alguma, ter subestimado a dificuldade do desenvolvimento Web, sendo que todos os integrantes do grupo não tinham experiência com esse tipo de tecnologia, ou seja, assumimos o risco de ter que trocar de tecnologia, o que acabou acontecendo duas vezes. Dado o fato de que os quatros integrantes estão atualmente trabalhando, faltava tempo para reuniões semanais, ou para manter as disciplinas do semestre em dia e aprender a desenvolver com uma nova tecnologia, por isso deveríamos ter permanecidos desde o início em uma tecnologia que de certa forma temos conhecimento mais abrangente.
+
+Outra coisa que deveríamos ter feito são as reuniões semanais, mesmo que os quatro membros do grupos estivessem sem tempos deveríamos ter feito reunião semanais mesmo que por Skype ou Hangouts. Isso iria deixar mais claro se todos os membros do grupo estão entendendo o projeto de forma igual, e se estão em sintonia com os outros membros.
+
+
+# Plano de Contingência - O que fizemos?
 A primeira ação tomada para evitar atrasos no processo de desenvolvimento foi a troca de plataforma logo no início, todos os integrantes do grupo tiveram dificuldades com as tecnologias Web, decidimos então mudar para a plataforma Desktop, utilizando tecnologias que todos dominavam. O escopo do sistema estava muito grande, então foi necessário reduzi-lo para que tivéssemos condições de entregar o sistema no prazo. Um integrante do grupo se acidentou e ficamos dependentes do mesmo para tirar dúvidas, a saída encontrada para não parar o projeto foi listar as dúvidas em tópicos para que ele pudesse saná-las mesmo em distância.
-
 
 
 
