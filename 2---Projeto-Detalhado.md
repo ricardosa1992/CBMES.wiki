@@ -135,7 +135,7 @@ Apesar do fluxo ser bem parecido com o do padrão Observer, as implementações 
 
 Classes utilizadoras: O projeto em si.
 
-Justificativa de uso: Ao utilizar o padrão, alterações ficam contidas nas suas camadas, ou afetam o mínimo possível outras camadas. Com isso a manutenção se torna mais pratica, mais fácil.
+Justificativa de uso: Ao utilizar o padrão, alterações ficam contidas nas suas camadas, ou afetam o mínimo possível outras camadas. Com isso a manutenção se torna mais pratica e mais fácil, aumentando os níveis de manutenibilidade do sistema.
 
 
 ### DAO - Data Access Object
@@ -143,7 +143,7 @@ Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a
 
 Classes utilizadoras: AbstractDAO, CategoriaDAO, EmpenhoDAO, EquipamentoDAO, EquipeDAO, MilitarDAO, SafoFuncionarioDAO, SafoPostoGraduacaoDAO, ScoDAO, StatusDAO, TipocombustivelDAO, TipoviaturaDAO, UnidadesDAO, UsuarioDAO, ViaturaDAO.
 
-Justificativa de uso: O padrão DAO foi utilizado nessas classes para implementar métodos para persistência e manipulação de dados. Esses métodos podem ser os CRUDs básicos e também métodos que buscam listas do banco com diversos tipos d filtros. Todos as classesDAO extendem a AbstractDAO e utilizam métodos compartilhados.
+Justificativa de uso: O padrão DAO foi utilizado nessas classes para implementar métodos para persistência e manipulação de dados. Esses métodos podem ser os CRUDs básicos e também métodos que buscam listas do banco com diversos tipos de filtros. Todas as classesDAO estendem a AbstractDAO e utilizam métodos compartilhados. Assim podemos abstrair melhor as funções relacionadas a interação com o banco de dados na hora de implementar as classes ligadas a camada de lógica de negócio do trabalho.
 
 
 ### Singleton
