@@ -1,9 +1,7 @@
 # METODOLOGIA
 
 ## INTRODUÇÃO
-Como é dito na documentação da MPS.BR "O propósito do processo Gerência de Requisitos é gerenciar os requisitos do
-produto e dos componentes do produto do projeto e identificar inconsistências entre
-os requisitos, os planos do projeto e os produtos de trabalho do projeto.".
+Como é dito na documentação da MPS.BR "O propósito do processo Gerência de Requisitos é gerenciar os requisitos do produto e dos componentes do produto do projeto e identificar inconsistências entre os requisitos, os planos do projeto e os produtos de trabalho do projeto.".
 
 Dados o que a Gerência de Requisitos se propõe, existem resultados esperados. Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
 * GRE 1: Todos os dados foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo - CBMES. O processo de obtenção foi por meio de reuniões com o stakeholder. Parte dos dados foram coletadas de uma planilha do Excel já existente e de um sistema já em execução no CBMES.
@@ -15,11 +13,11 @@ Dados o que a Gerência de Requisitos se propõe, existem resultados esperados. 
 Em relação aos atributos RAP, são eles: 
 * RAP 5 - As informações e os recursos necessários para a execução do processo são identificados e disponibilizados;
 
-> Foi marcada um reunião com alguns membros do CBMES para que os mesmo nos passassem as informações necessárias.
+> Foi marcada uma reunião com alguns membros do CBMES para que os mesmo nos passassem as informações necessárias.
 
 * RAP 11 - Os requisitos dos produtos de trabalho do processo são identificados;
 
-> Apos a obtenção das informações, a laboração dos requisitos foi feita.
+> Após a obtenção das informações, a laboração dos requisitos foi feita.
 
 
 
@@ -109,22 +107,22 @@ Apresentamos na figura abaixo diagramas de classes e tabelas de caso uso para es
 ### Casos de Uso Cadastrais
 |      Caso de Uso      | Ações,Possíveis |                                                                        Observações                                                                       | Requisitos |        Classes       |
 |:---------------------:|:---------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------:|:--------------------:|
-| Cadastrar,Militar     |     I, A, E     |                                                                                                                                                          |            | Militar, Unidade     |
-| Cadastrar,Equipamento |     I, A, E     |                                                                                                                                                          |            | Equipamento, Unidade |
-| Cadastrar,Viatura     |     I, A, E     |                                                                                                                                                          |            | Viatura, Unidade     |
-| Cadastrar,Unidade     |     I, A, E     | [E] Não pode se excluir uma,unidade se está estiver alocada a um SCO                                                                                     |            | Unidade              |
-| Cadastrar,Equipe      |     I, A, E     | [I] O cadastro de Equipes é,feito a já mediante alocação de da mesma a um SCO, [E] Não pode se excluir uma,equipe se está possuir recursos alocado a ela |            | Equipe, Unidade, SCO |
-| Cadastrar,SCO         |     I, A, E     | [I] O cadastro do SCO é,feito a já mediante alocação de recursos ao mesmo, [E] Não pode se excluir uma,unidade se está possuir recursos alocado a ela    |            | SCO, Unidade, Equipe |
+| Cadastrar Militar     |     I, A, E     |                                                                                                                                                          |            | Militar, Unidade     |
+| Cadastrar Equipamento |     I, A, E     |                                                                                                                                                          |            | Equipamento, Unidade |
+| Cadastrar Viatura     |     I, A, E     |                                                                                                                                                          |            | Viatura, Unidade     |
+| Cadastrar Unidade     |     I, A, E     | [E] Não pode se excluir uma unidade se está estiver alocada a um SCO                                                                                     |            | Unidade              |
+| Cadastrar Equipe      |     I, A, E     | [I] O cadastro de Equipes é feito a já mediante alocação de da mesma a um SCO <br> [E] Não pode se excluir uma,equipe se está possuir recursos alocado a ela |            | Equipe, Unidade, SCO |
+| Cadastrar SCO         |     I, A, E     | [I] O cadastro do SCO é feito a já mediante alocação de recursos ao mesmo  <br> [E] Não pode se excluir uma,unidade se está possuir recursos alocado a ela    |            | SCO, Unidade, Equipe |
 
 
 ### Fluxos de Eventos Normais
 | Nome do Fluxo,de Eventos Normal |            Precondição           |                                                                                        Descrição                                                                                        |
 |:-------------------------------:|:--------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Login                           |                                  | 1. É digitado o login <br> 2. É digitado a senha  <br> 3. Sistema verifica se o login e a senha são validos <br> 4. É dado o acesso ao sistema                                                      |
-| Realocar Militar                | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar militares que deseje realocar ao SCO <br> 3. Sistema verifica se esse militar já está alocado a outro SCO <br> 4. Sistema,confirma realocação        |
-| Realocar Equipamento            | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar equipamentos que deseje realocar ao SCO <br> 3. Sistema verifica se esse equipamento já está alocado a outro SCO <br> 4. Sistema confirma realocação |
-| Realocar Viatura                | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar viaturas que deseje realocar ao SCO <br> 3. Sistema verifica se essa viatura já está alocada a outro SCO <br> 4.Sistema confirma realocação         |
-| Desalocar Militar               |                                  | 1. Selecionar militares que deseje desalocar do SCO <br> 2. Sistema,confirma realocação                                                                                                      |
+| Realocar Militar                | Já existir uma Unidade e um SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar militares que deseje realocar ao SCO <br> 3. Sistema verifica se esse militar já está alocado a outro SCO <br> 4. Sistema,confirma realocação        |
+| Realocar Equipamento            | Já existir uma Unidade e um SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar equipamentos que deseje realocar ao SCO <br> 3. Sistema verifica se esse equipamento já está alocado a outro SCO <br> 4. Sistema confirma realocação |
+| Realocar Viatura                | Já existir uma Unidade e um SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar viaturas que deseje realocar ao SCO <br> 3. Sistema verifica se essa viatura já está alocada a outro SCO <br> 4.Sistema confirma realocação         |
+| Desalocar Militar               |                                  | 1. Selecionar militares que deseje desalocar do SCO <br> 2. Sistema confirma realocação                                                                                                      |
 | Desalocar Equipamento           |                                  | 1. Selecionar equipamento que deseje desalocar do SCO <br> 2. Sistema confirma realocação                                                                                                    |
 | Desalocar Viatura               |                                  | 1. Selecionar viaturas que deseje desalocar do SCO <br> 2. Sistema confirma realocação                                                                                                       |
 
@@ -132,7 +130,7 @@ Apresentamos na figura abaixo diagramas de classes e tabelas de caso uso para es
 ### Fluxos de Eventos Variantes
 | Nome do,Fluxo de Eventos Normal Relacionado | Variante                                                             | Descrição                                                        |
 |---------------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------|
-| Login                                       | 3. Sistema verifica o login e a senha <br> mas não valida                | 3.a. Sistema informa o,problema <br> 3.b. – Login Cancelado        |
-| Realocar Militar                            | 3. Sistema verifica que,esse militar já está alocado a outro SCO     | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
-| Realocar Equipamento                        | 3. Sistema verifica que,esse equipamento já está alocado a outro SCO | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
-| Realocar Viatura                            | 3. Sistema verifica que,essa viatura já está alocada a outro SCO     | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
+| Login                                       | 3. Sistema verifica o login e a senha mas não valida                 | 3.a. Sistema informa o problema <br> 3.b. – Login Cancelado        |
+| Realocar Militar                            | 3. Sistema verifica que esse militar já está alocado a outro SCO     | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
+| Realocar Equipamento                        | 3. Sistema verifica que esse equipamento já está alocado a outro SCO | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
+| Realocar Viatura                            | 3. Sistema verifica que essa viatura já está alocada a outro SCO     | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
