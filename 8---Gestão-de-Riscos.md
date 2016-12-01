@@ -84,6 +84,10 @@ De início achávamos que a comunicação com o CBMES e o fornecimento dos dados
 
 Já que não participamos da reunião com o CBMES acabamos criando um cenário onde só somente um integrante do grupo entendeu realmente os requisitos do sistema, sabendo disso corremos o risco com atrasos de especificações e até a paralisação do projeto caso aconteça algo com esse membro em questão. No fim das contas esses membros se acidentando.
 
+##Tabela de Riscos
+
+A tabela à seguir apresenta os riscos para o projeto, feita numa adaptação da abordagem apresentada por Sommerville para melhor atender as necessidades do nosso projeto. Os valores de probabilidade e impacto vão de 1 à 10, sendo 1 muito baixo e 10 muito alto.
+
 ![](https://s17.postimg.org/carkyna4f/tabela_de_riscos.png)
 
 # Riscos Ocorridos - O que deveríamos ter feito para evitar os risco ocorridos?
@@ -96,6 +100,10 @@ Outra coisa que deveríamos ter feito são as reuniões semanais, mesmo que os q
 
 # Plano de Contingência - O que fizemos?
 A primeira ação tomada para evitar atrasos no processo de desenvolvimento foi a troca de plataforma logo no início, todos os integrantes do grupo tiveram dificuldades com as tecnologias Web, decidimos então mudar para a plataforma Desktop, utilizando tecnologias que todos dominavam. O escopo do sistema estava muito grande, então foi necessário reduzi-lo para que tivéssemos condições de entregar o sistema no prazo. Um integrante do grupo se acidentou e ficamos dependentes do mesmo para tirar dúvidas, a saída encontrada para não parar o projeto foi listar as dúvidas em tópicos para que ele pudesse saná-las mesmo em distância.
+
+##Tabela com as propostas para solução e mitigação de riscos
+
+![](https://s18.postimg.org/6h4kkyqhl/plano_de_contigencia.png)
 
 
 
