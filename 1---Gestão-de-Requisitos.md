@@ -55,7 +55,7 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RF4           | O sistema deve permitir o cadastro de Equipamentos.                             |         |
 | RF5           | O sistema deve permitir o cadastro de SCO.                                     |         |
 | RF6           | O sistema deve controlar a alocação de recursos de uma unidade.                 |         |
-| RF6           | Sistema deve guardar um histórico das ocorrências.                             |         |
+| RF7           | Sistema deve guardar um histórico das ocorrências.                             |         |
 | RF8           | Sistema deve importar alguns dados de outros sistemas já existentes no CBMES.  |         |
 
 ### Requisitos Não Funcionais
