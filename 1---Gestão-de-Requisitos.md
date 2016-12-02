@@ -51,9 +51,10 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 |---------------|--------------------------------------------------------------------------------|---------|
 | RF1           | O sistema deve permitir o cadastro de Unidades.                                |         |
 | RF2           | O sistema deve permitir o cadastro de Viaturas.                                |         |
-| RF3           | O sistema deve permitir o cadastro de Equipe.                                  |         |
-| RF4           | O sistema deve permitir o cadastro de Equipamento.                             |         |
+| RF3           | O sistema deve permitir o cadastro de Equipes.                                  |         |
+| RF4           | O sistema deve permitir o cadastro de Equipamentos.                             |         |
 | RF5           | O sistema deve permitir o cadastro de SCO.                                     |         |
+| RF6           | O sistema deve controlar a alocação de recursos de uma unidade.                 |         |
 | RF6           | Sistema deve guardar um histórico das ocorrências.                             |         |
 | RF8           | Sistema deve importar alguns dados de outros sistemas já existentes no CBMES.  |         |
 
