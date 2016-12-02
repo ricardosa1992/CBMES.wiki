@@ -54,12 +54,8 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RF3           | O sistema deve permitir o cadastro de Equipe.                                  |         |
 | RF4           | O sistema deve permitir o cadastro de Equipamento.                             |         |
 | RF5           | O sistema deve permitir o cadastro de SCO.                                     |         |
-| RF6           | Armazenar os dados.                                                            |         |
-| RF7           | Integridade e segurança nos dados armazenados.                                 | RF6     |
-| RF8           | Sistema deve guardar um histórico das ocorrências.                             | RF6     |
-| RF9           | Sistema deve pegar alguns dos dados de outros sistemas já existentes no CBMES. |         |
-| RF10          | O sistema dever ter respostas rápidas.                                         |         |
-| RF11          | O sistema dever ser intuitivo para a fácil utilização.                         |         |
+| RF6           | Sistema deve guardar um histórico das ocorrências.                             |         |
+| RF8           | Sistema deve importar alguns dados de outros sistemas já existentes no CBMES.  |         |
 
 ### Requisitos Não Funcionais
 | Identificador | Descrição                                                                                             | Depende |
@@ -74,6 +70,7 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RNF8          | Redundância dos dados em um servidor fora do CBMES.                                                   | RF7     |
 | RNF9          | Integração com o sistema SIARHES/SAFO para obtenção das informações de Militares.                     | RF9     |
 | RNF10         | Integração com o sistema DEON para obtenção de informações do estado das Viaturas e Equipes.          | RF9     |
+| RF11          | O sistema dever ser intuitivo para a fácil utilização.         |         |
 
 ### Regras de Negócios
 | Identificador | Descrição                                                                                                                              | Depende |
