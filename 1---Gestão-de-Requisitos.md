@@ -70,7 +70,6 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RNF8          | Redundância dos dados em um servidor fora do CBMES.                                                   | RF7     |
 | RNF9          | Integração com o sistema SIARHES/SAFO para obtenção das informações de Militares.                     | RF9     |
 | RNF10         | Integração com o sistema DEON para obtenção de informações do estado das Viaturas e Equipes.          | RF9     |
-| RF11          | O sistema dever ser intuitivo para a fácil utilização.         |         |
 
 ### Regras de Negócios
 | Identificador | Descrição                                                                                                                              | Depende |
