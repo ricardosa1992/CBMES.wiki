@@ -92,7 +92,7 @@ Tela onde é feita a desalocação das viaturas, partindo da lista de viaturas, 
 ![](https://s11.postimg.org/qnoqpcje9/image.jpg)
 
 ## 5.2 - NOTAÇÃO UML
-![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
+![](https://s11.postimg.org/wkhvcipn7/Diagrama_de_Classe.jpg)
 
 ## 5.3 - DECISÕES DE PROJETO
 
