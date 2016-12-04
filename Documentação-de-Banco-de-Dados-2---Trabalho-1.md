@@ -249,85 +249,85 @@ select insert_equipamento();
 ```sql
 SELECT * FROM categoria LIMIT 10;
 ```
-![](https://s17.postimg.org/rfu7ql3bz/image.jpg)
+![](https://s17.postimg.org/t5crh3brj/image.jpg)
 
 #### Tabela Equipamento
 ```sql
 SELECT * FROM equipamento LIMIT 10;
 ```
-![](https://s15.postimg.org/hsjuv9nyj/image.jpg)
+![](https://s14.postimg.org/nw2mf44rl/image.jpg)
 
 #### Tabela Equipe
 ```sql
 SELECT * FROM equipe LIMIT 10;
 ```
-![](https://s22.postimg.org/btre79wxd/image.jpg)
+![](https://s12.postimg.org/yoxyecsct/image.jpg)
 
 #### Tabela Militar
 ```sql
 SELECT * FROM militar LIMIT 10;
 ```
-![](https://s16.postimg.org/bdwgk6u5h/image.jpg)
+![](https://s14.postimg.org/3s2qtoeu9/image.jpg)
 
 #### Tabela Safo_Funcionario
 ```sql
 SELECT * FROM safo_funcionario LIMIT 10;
 ```
-![](https://s11.postimg.org/jnltzqzur/image.jpg)
+![](https://s11.postimg.org/pp4vxz06b/image.jpg)
 
 #### Tabela Safo_lotacao
 ```sql
 SELECT * FROM safo_lotacao LIMIT 10;
 ```
-![](https://s13.postimg.org/s01c6jg0n/image.jpg)
+![](https://s18.postimg.org/iixnjlfx5/image.jpg)
 
 #### Tabela Safo Posto Graduação
 ```sql
 SELECT * FROM safo_posto_graducao LIMIT 10;
 ```
-![](https://s12.postimg.org/562ouhalp/image.jpg)
+![](https://s13.postimg.org/9o42qfplj/image.jpg)
 
 #### Tabela SCO
 ```sql
 SELECT * FROM sco LIMIT 10;
 ```
-![](https://s12.postimg.org/7ohyc58ot/image.jpg)
+![](https://s18.postimg.org/vgn1huni1/image.jpg)
 
 #### Tabela Status
 ```sql
 SELECT * FROM status LIMIT 10;
 ```
-![](https://s17.postimg.org/or0dko6e7/image.jpg)
+![](https://s13.postimg.org/opzb47q9j/image.jpg)
 
 #### Tabela Tipo Combustível
 ```sql
 SELECT * FROM tipocombustivel LIMIT 10;
 ```
-![](https://s11.postimg.org/yg0adfivn/image.jpg)
+![](https://s11.postimg.org/m33zjy18z/image.jpg)
 
 #### Tabela Tipo Viatura
 ```sql
 SELECT * FROM tipoviatura LIMIT 10;
 ```
-![](https://s18.postimg.org/4oc1o3d6x/image.jpg)
+![](https://s4.postimg.org/o65jl2ovx/image.jpg)
 
 #### Tabela Unidade
 ```sql
 SELECT * FROM unidade LIMIT 10;
 ```
-![](https://s11.postimg.org/bwtyrdhur/image.jpg)
+![](https://s12.postimg.org/r3ggkj8wt/image.jpg)
 
 #### Tabela Viatura
 ```sql
 SELECT * FROM viatura LIMIT 10;
 ```
-![](https://s13.postimg.org/dhq1f7rnb/image.jpg)
+![](https://s3.postimg.org/44wwqnlv7/image.jpg)
 
 #### Tabela Usuário
 ```sql
 SELECT * FROM usuario LIMIT 10;
 ```
-![](https://s22.postimg.org/ujofeg6v5/image.jpg)
+![](https://s3.postimg.org/6qgdsy4b7/image.jpg)
 
 
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
