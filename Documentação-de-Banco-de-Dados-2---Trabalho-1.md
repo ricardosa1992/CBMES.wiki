@@ -167,6 +167,7 @@ Link para os codigos SQL: https://github.com/ricardosa1992/CBMES/tree/tiagoassun
 
 
 
+
 # 8 - INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
 ## 8.1 - DETALHAMENTO DAS INFORMAÇÕES
@@ -365,7 +366,6 @@ SELECT * FROM dados_essenciais_das_equipamentos;
 ![](https://s18.postimg.org/w99qjove1/image.jpg)
 
 
-
 ## 9.4 - LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS
 
 ## 9.4.1 - Justificativa da Trigger
@@ -495,6 +495,13 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
+```sql
+CREATE INDEX viatura_isalocado_unidade ON viatura (isalocado, idunidade);
+```
+```sql
+CREATE INDEX equipamento_isalocado_unidade ON equipamento (isalocado, idunidade);
+```
+
 * Teste 1: Consulta das 5 mil viaturas alocadas em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
 
 > idUnidade, isAlocado (equipamento_isAlocadoUnidade_index): Equipamentos são alocados em viaturas, o evento SCO tem que buscar os equipamentos livres ou alocados em todas as unidades do Espirito Santo, para essa busca é necessário baixo tempo de resposta. 
