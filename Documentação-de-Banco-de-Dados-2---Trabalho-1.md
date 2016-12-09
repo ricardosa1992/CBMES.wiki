@@ -452,55 +452,56 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > a) Tempo <br>
 
-> * Tempo: 0:00:25
+> * Tempo: 0:00:25 <br>
 
 > b) Tamanho <br>
 
-> * 77,7 MB
+> * 77,7 MB <br>
 
 > c) Teste de restauração (backup) <br>
 
-> * O backup foi realizado direto no PgAdmin 3
+> * O backup foi realizado direto no PgAdmin 3 <br>
 
 > d) Tempo para restauração <br>	
 
-> * Tempo: 0:00:37
+> * Tempo: 0:00:37 <br>
 
 > e) Teste de restauração (script sql) <br>
 
-> * O restoure foi realizado direto no PgAdmin 3
+> * O restoure foi realizado direto no PgAdmin 3 <br>
 
 > f) Tempo para restauração (script sql) <br>
 
 > * Tempo: 0:13:34 <br>
-
+<br>
 
 
 * Detalhamento do backup MySQL: <br>
 
 > a) Tempo <br>
 
-> * Tempo: 0:00:16
+> * Tempo: 0:00:16 <br>
 
 > b) Tamanho <br>
 
-> * 180,0 MB
+> * 180,0 MB <br>
 
 > c) Teste de restauração (backup) <br>
 
-> * O backup foi realizado direto no Workbench 6.3
+> * O backup foi realizado direto no Workbench 6.3 <br>
 
 > d) Tempo para restauração <br>	
 
-> * Tempo: 0:02:40
+> * Tempo: 0:02:40 <br>
 
 > e) Teste de restauração (script sql) <br>
 
-> * O restoure foi realizado direto no Workbench 6.3
+> * O restoure foi realizado direto no Workbench 6.3 <br>
 
 > f) Tempo para restauração (script sql) <br>
 
 > * Tempo: 0:04:34 <br>
+<br>
 
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
