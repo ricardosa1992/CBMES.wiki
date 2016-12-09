@@ -418,6 +418,9 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 ## 9.5 Backup do Banco de Dados <br>
 
 * Especificações do Computador:
+> SO: <br>
+
+> * Windows 10 Pro x64 <br>
 
 > Processador: <br>
 
