@@ -417,7 +417,8 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 ## 9.5 Backup do Banco de Dados <br>
 
-* Especificações do Computador:
+* Especificações do Computador: <br>
+
 > SO: <br>
 
 > * Windows 10 Pro x64 <br>
@@ -473,6 +474,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 > f) Tempo para restauração (script sql) <br>
 
 > * Tempo: 0:13:34 <br>
+
 <br>
 
 
@@ -501,6 +503,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 > f) Tempo para restauração (script sql) <br>
 
 > * Tempo: 0:04:34 <br>
+
 <br>
 
 
