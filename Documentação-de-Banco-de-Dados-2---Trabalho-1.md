@@ -537,6 +537,57 @@ JOIN unidade AS UN ON V.idunidade = UN.idunidade
 WHERE  V.isalocado = TRUE AND UN.idunidade > 5 AND UN.idunidade < 8 OR UN.idunidade > 10 AND UN.idunidade < 12
 ```
 
+Postgres - Sem Index - Test 1
+| Testes | Tempo     |
+|--------|-----------|
+| 1      | 5004 ms   |
+| 2      | 5018 ms   |
+| 3      | 5232 ms   |
+| 4      | 4987 ms   |
+| 5      | 5005 ms   |
+| 6      | 5027 ms   |
+| 7      | 5036 ms   |
+| 8      | 5005 ms   |
+| 9      | 5015 ms   |
+| 10     | 5038 ms   |
+| Total  | 50367 ms  |
+| Média  | 5036,7 ms |
+
+
+Postgres - Com Index 1 - Test 1
+| Testes | Tempo     |
+|--------|-----------|
+| 1      | 5019 ms   |
+| 2      | 5017 ms   |
+| 3      | 5020 ms   |
+| 4      | 5019 ms   |
+| 5      | 5000 ms   |
+| 6      | 5027 ms   |
+| 7      | 5055 ms   |
+| 8      | 4997 ms   |
+| 9      | 5218 ms   |
+| 10     | 5050 ms   |
+| Total  | 50422 ms  |
+| Média  | 5042,2 ms |
+
+
+Postgres - Com Index 2 - Test 1
+| Testes | Tempo     |
+|--------|-----------|
+| 1      | 5237 ms   |
+| 2      | 5249 ms   |
+| 3      | 5461 ms   |
+| 4      | 5226 ms   |
+| 5      | 5242 ms   |
+| 6      | 5258 ms   |
+| 7      | 5242 ms   |
+| 8      | 5240 ms   |
+| 9      | 5230 ms   |
+| 10     | 5262 ms   |
+| Total  | 52647 ms  |
+| Média  | 5264,7 ms |
+
+
 * Teste 2: Consulta das 5 mil equipamentos alocados em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
 
 > idUnidade, isAlocado (viatura_isAlocadoUnidade_index) : O evento SCO tem que buscar as viaturas livres ou alocados em todas as unidades do Espirito Santo, para essa busca é necessário baixo tempo de resposta.
