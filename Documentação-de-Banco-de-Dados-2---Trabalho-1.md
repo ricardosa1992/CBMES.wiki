@@ -543,13 +543,11 @@ Postgres - Sem Index <br>
 |--------|-----------|
 | Média  | 5036,7 ms |
 
-
 Postgres - Com Index 1 <br>
 
 | Testes | Tempo     |
 |--------|-----------|
 | Média  | 5042,2 ms |
-
 
 Postgres - Com Index 2 <br>
 
@@ -599,10 +597,6 @@ Exemplo: Se tiver 50 linhas você consegue chegar onde quer em até 7 passos, se
 
 Com isso esperávamos um ganho absurdo, porem não foi o que se viu. Em vários dos nosso testes verificamos que a aplicação dos índices nas tabelas não fizeram a menor diferença, já em outros teste faziam diferença. Meio que as vezes funcionava e as vezes não. Meso com a ajuda do professor não conseguimos identificar o motivo. Vale lembra que a base de dados foi a mesma nos teste com índices e sem índices, pois criamos um backup do BD sem índices e restauramos em um outro BD e ai aplicamos os índices. Os testes que serão mostrados abaixo foram os testes que verificamos um certa melhora nos resultados das pesquisas.
 
-|          | Sem índices | Sem índices | Com índices | Com índices |
-|----------|-------------|-------------|-------------|-------------|
-| Banco    | Teste 1     | Teste 2     | Teste 1     | Teste 2     |
-| Postgres | 647 ms      | 350 ms      | 413 ms      | 339 ms      |
 
 
 
