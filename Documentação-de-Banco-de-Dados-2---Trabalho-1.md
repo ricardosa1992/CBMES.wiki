@@ -453,45 +453,32 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 <br>
 
+
 * Detalhamento do backup. <br>
 
 > a) Tempo <br>
 
-> * Tempo de inicio: 9:39:48
-
-> * Tempo de Fim: 9:40:17
-
-> * Tempo Total: 0:00:29
+> * Tempo: 0:00:16
 
 > b) Tamanho <br>
 
-> * 142.586.880 bytes
-
-> * 142,6 MB
+> * 180,0 MB
 
 > c) Teste de restauração (backup) <br>
 
-> * Foi criado um "arquivo.sh". Executando esse arquivo o backup e a restauração são feitos sem problemas.
+> * O backup foi realizado direto no Workbench 6.3
 
 > d) Tempo para restauração <br>	
 
-> * Tempo de inicio: 9:40:17
-
-> * Tempo de Fim: 9:42:08
-
-> * Tempo Total: 0:01:51
+> * Tempo: 0:02:40
 
 > e) Teste de restauração (script sql) <br>
 
-> * Foi criado um "arquivo.sh". Executando esse arquivo as ctrates e os inserts são feitos sem problemas.
+> * O restoure foi realizado direto no Workbench 6.3
 
 > f) Tempo para restauração (script sql) <br>
 
-> * Tempo de inicio: 8:16:09
-
-> * Tempo de Fim: 12:15:20
-
-> * Tempo Total: 3:59:11
+> * Tempo: 0:04:34
 
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
