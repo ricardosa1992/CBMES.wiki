@@ -472,7 +472,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > f) Tempo para restauração (script sql) <br>
 
-> * Tempo: 0:13:34
+> * Tempo: 0:13:34 <br>
 
 
 
@@ -500,7 +500,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > f) Tempo para restauração (script sql) <br>
 
-> * Tempo: 0:04:34
+> * Tempo: 0:04:34 <br>
 
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
