@@ -421,33 +421,23 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > Processador: <br>
 
-> * Série: AMD C-Series 50 (AMD C50 ou C-50) <br>
+> * Série: i3-2120 <br>
 
-> * Codinome: Ontario <br>
-
-> * Frequência: 1 Ghz <br>
+> * Frequência: 3.30 Ghz <br>
 
 > * Núcleos: 2 <br>
 
-> * Cache L1: 128 KB <br>
+> * Threads: 4 <br>
 
-> * Cache L2: 1 MB <br>
+> * Cache L1: 2 x 32 KB instruction caches / 2 x 32 KB data caches <br>
 
-> * Consumo de energia: 9 Watt <br>
+> * Cache L2: 2 x 256 KB <br>
 
-> * Tecnologia de construção: 40 nm (nanômetros) <br>
-
-> * Soquete: FT1 BGA 413-Ball <br>
-
-> * Recurso: AMD V (tecnologia de virtualização da AMD) <br>
-
-> * Barramento: 64 Bit <br>
-
-> * Ano de lançamento: 2010 <br>
+> * Cache L3: 3 MB <br>
 
 > <br> Memoria RAM: <br>
 
-> * 2GB - 1333Mhz <br>
+> * 8GB - 1600Mhz <br>
 
 > * 4GB - 1600Mhz <br>
 
