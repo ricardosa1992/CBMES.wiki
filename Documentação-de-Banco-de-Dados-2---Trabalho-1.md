@@ -454,6 +454,35 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 <br>
 
 
+
+* Detalhamento do backup Postgres: <br>
+
+> a) Tempo <br>
+
+> * Tempo: 
+
+> b) Tamanho <br>
+
+> * 
+
+> c) Teste de restauração (backup) <br>
+
+> * O backup foi realizado direto no PgAdmin 3
+
+> d) Tempo para restauração <br>	
+
+> * Tempo: 
+
+> e) Teste de restauração (script sql) <br>
+
+> * O restoure foi realizado direto no PgAdmin 3
+
+> f) Tempo para restauração (script sql) <br>
+
+> * Tempo: 0:13:34
+
+
+
 * Detalhamento do backup MySQL: <br>
 
 > a) Tempo <br>
