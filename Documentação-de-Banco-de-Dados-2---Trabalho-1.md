@@ -508,11 +508,29 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
+Indexes 1:
 ```sql
 CREATE INDEX viatura_isalocado_unidade ON viatura (isalocado, idunidade);
 ```
 ```sql
 CREATE INDEX equipamento_isalocado_unidade ON equipamento (isalocado, idunidade);
+```
+
+Indexes 2:
+```sql
+CREATE INDEX viatura_isalocado_unidade ON viatura (idviatura, idunidade);
+```
+```sql
+CREATE INDEX equipamento_isalocado_unidade ON equipamento (idequipamento, idunidade);
+```
+
+Selects testados para teste de tempo na busca
+```sql
+SELECT V.modelo, EQ.nome, UN.nome 
+FROM viatura AS V 
+JOIN equipamento AS EQ ON V.idviatura = EQ.idviatura
+JOIN unidade AS UN ON V.idunidade = UN.idunidade
+WHERE  V.isalocado = TRUE AND UN.idunidade > 5 AND UN.idunidade < 8 OR UN.idunidade > 10 AND UN.idunidade < 12
 ```
 
 * Teste 1: Consulta das 5 mil viaturas alocadas em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
