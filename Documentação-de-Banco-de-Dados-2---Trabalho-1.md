@@ -537,7 +537,8 @@ JOIN unidade AS UN ON V.idunidade = UN.idunidade
 WHERE  V.isalocado = TRUE AND UN.idunidade > 5 AND UN.idunidade < 8 OR UN.idunidade > 10 AND UN.idunidade < 12
 ```
 
-Postgres - Sem Index - Test 1
+Postgres - Sem Index - Test 1 <br>
+
 | Testes | Tempo     |
 |--------|-----------|
 | 1      | 5004 ms   |
@@ -554,7 +555,8 @@ Postgres - Sem Index - Test 1
 | Média  | 5036,7 ms |
 
 
-Postgres - Com Index 1 - Test 1
+Postgres - Com Index 1 - Test 1 <br>
+
 | Testes | Tempo     |
 |--------|-----------|
 | 1      | 5019 ms   |
@@ -571,7 +573,8 @@ Postgres - Com Index 1 - Test 1
 | Média  | 5042,2 ms |
 
 
-Postgres - Com Index 2 - Test 1
+Postgres - Com Index 2 - Test 1 <br>
+
 | Testes | Tempo     |
 |--------|-----------|
 | 1      | 5237 ms   |
@@ -586,6 +589,7 @@ Postgres - Com Index 2 - Test 1
 | 10     | 5262 ms   |
 | Total  | 52647 ms  |
 | Média  | 5264,7 ms |
+
 
 
 * Teste 2: Consulta das 5 mil equipamentos alocados em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
