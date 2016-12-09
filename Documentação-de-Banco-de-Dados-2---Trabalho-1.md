@@ -454,7 +454,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 <br>
 
 
-* Detalhamento do backup. <br>
+* Detalhamento do backup MySQL: <br>
 
 > a) Tempo <br>
 
