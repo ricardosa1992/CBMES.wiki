@@ -524,6 +524,10 @@ CREATE INDEX viatura_isalocado_unidade ON viatura (idviatura, idunidade);
 CREATE INDEX equipamento_isalocado_unidade ON equipamento (idequipamento, idunidade);
 ```
 
+* Teste 1: Consulta das 5 mil viaturas alocadas em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
+
+> idUnidade, isAlocado (equipamento_isAlocadoUnidade_index): Equipamentos são alocados em viaturas, o evento SCO tem que buscar os equipamentos livres ou alocados em todas as unidades do Espirito Santo, para essa busca é necessário baixo tempo de resposta. 
+
 Selects testados para teste de tempo na busca
 ```sql
 SELECT V.modelo, EQ.nome, UN.nome 
@@ -532,10 +536,6 @@ JOIN equipamento AS EQ ON V.idviatura = EQ.idviatura
 JOIN unidade AS UN ON V.idunidade = UN.idunidade
 WHERE  V.isalocado = TRUE AND UN.idunidade > 5 AND UN.idunidade < 8 OR UN.idunidade > 10 AND UN.idunidade < 12
 ```
-
-* Teste 1: Consulta das 5 mil viaturas alocadas em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
-
-> idUnidade, isAlocado (equipamento_isAlocadoUnidade_index): Equipamentos são alocados em viaturas, o evento SCO tem que buscar os equipamentos livres ou alocados em todas as unidades do Espirito Santo, para essa busca é necessário baixo tempo de resposta. 
 
 * Teste 2: Consulta das 5 mil equipamentos alocados em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
 
