@@ -508,15 +508,8 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 
 ## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
-Indexes 1:
-```sql
-CREATE INDEX viatura_isalocado_unidade ON viatura (isalocado, idunidade);
-```
-```sql
-CREATE INDEX equipamento_isalocado_unidade ON equipamento (isalocado, idunidade);
-```
 
-Indexes 2:
+Indexes:
 ```sql
 CREATE INDEX viatura_isalocado_unidade ON viatura (idviatura, idunidade);
 ```
@@ -543,18 +536,11 @@ Postgres - Sem Index <br>
 |--------|-----------|
 | Média  | 5036,7 ms |
 
-Postgres - Com Index 1 <br>
+Postgres - Com Index <br>
 
 | Testes | Tempo     |
 |--------|-----------|
 | Média  | 5042,2 ms |
-
-Postgres - Com Index 2 <br>
-
-| Testes | Tempo     |
-|--------|-----------|
-| Média  | 5264,7 ms |
-
 
 
 * Teste 2: Consulta das 5 mil equipamentos alocados em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
