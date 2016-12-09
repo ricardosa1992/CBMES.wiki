@@ -459,11 +459,11 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > a) Tempo <br>
 
-> * Tempo: 
+> * Tempo: 0:00:25
 
 > b) Tamanho <br>
 
-> * 
+> * 77,7 MB
 
 > c) Teste de restauração (backup) <br>
 
@@ -471,7 +471,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > d) Tempo para restauração <br>	
 
-> * Tempo: 
+> * Tempo: 0:00:37
 
 > e) Teste de restauração (script sql) <br>
 
