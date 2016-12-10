@@ -562,15 +562,7 @@ Postgres - Sem Index <br>
 |--------|-----------|
 | Média  | 4672,1 ms |
 
-
-Postgres - Com Index 1 <br>
-
-| Testes | Tempo     |
-|--------|-----------|
-| Média  | 4652,8 ms |
-
-
-Postgres - Com Index 2 <br>
+Postgres - Com Index <br>
 
 | Testes | Tempo     |
 |--------|-----------|
