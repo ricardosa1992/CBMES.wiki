@@ -461,7 +461,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > c) Teste de restauração (backup) <br>
 
-> * O backup foi realizado direto no PgAdmin 3 <br>
+> * O backup foi realizado direto no PgAdmin 3 - Postgres 9.3 <br>
 
 > d) Tempo para restauração <br>	
 
@@ -469,7 +469,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > e) Teste de restauração (script sql) <br>
 
-> * O restoure foi realizado direto no PgAdmin 3 <br>
+> * O restoure foi realizado direto no PgAdmin 3 - Postgres 9.3 <br>
 
 > f) Tempo para restauração (script sql) <br>
 
@@ -490,7 +490,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > c) Teste de restauração (backup) <br>
 
-> * O backup foi realizado direto no Workbench 6.3 <br>
+> * O backup foi realizado direto no Workbench 6.3 - MySQL 5.7 <br>
 
 > d) Tempo para restauração <br>	
 
@@ -498,7 +498,7 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 > e) Teste de restauração (script sql) <br>
 
-> * O restoure foi realizado direto no Workbench 6.3 <br>
+> * O restoure foi realizado direto no Workbench 6.3 - MySQL 5.7 <br>
 
 > f) Tempo para restauração (script sql) <br>
 
@@ -594,14 +594,19 @@ MySQL - Com Index <br>
 |--------|-----------|
 | Média  | 7679,0 ms |
 
+<br>
 
-Com a aplicação dos índices os acessos aos dados são reduzidos. A forma como o índice é montado permite busca em uma parte dos dados. O mais normal é a utilização de árvore binária mantendo os dados ordenados, assim uma busca binária pode ocorrer com complexidade O(logN), com isso você consegue achar uma informação disponível em índice em escala maior com o aumento de dados. 
+Com a aplicação dos índices os acessos aos dados deveriam ser reduzidos. A forma como o índice é montado permite busca em uma parte dos dados. O mais normal é a utilização de árvore binária mantendo os dados ordenados, assim uma busca binária pode ocorrer com complexidade O(logN), com isso você consegue achar uma informação disponível em índice em escala maior com o aumento de dados. 
 
 Exemplo: Se tiver 50 linhas você consegue chegar onde quer em até 7 passos, sem o índice demoraria 50. Com mais de um bilhão de linhas, você alcança o que deseja usando índice em pouco mais de 30 passos. A diferença é absurda.
 
-Com isso esperávamos um ganho absurdo, porem não foi o que se viu. Em vários dos nosso testes verificamos que a aplicação dos índices nas tabelas não fizeram a menor diferença, já em outros teste faziam diferença. Meio que as vezes funcionava e as vezes não. Meso com a ajuda do professor não conseguimos identificar o motivo. Vale lembra que a base de dados foi a mesma nos teste com índices e sem índices, pois criamos um backup do BD sem índices e restauramos em um outro BD e ai aplicamos os índices. Os testes que serão mostrados abaixo foram os testes que verificamos um certa melhora nos resultados das pesquisas.
+Com isso esperávamos um ganho absurdo, porem não foi o que se viu. Em vários dos nosso testes verificamos que a aplicação dos índices nas tabelas não fizeram a menor diferença. Meio que as vezes funcionava e as vezes não. Mesmo com a ajuda do professor não conseguimos identificar o motivo. O professor nos deu um dica de que como estávamos utilizando um valor booleano nos index isso poderia ser um motivo pare o não ganho na performasse, porem mesmo realizando esse troca os resultados permaneceram os mesmos, com ganhoa de nos máximo 15ms, então optamos por permanecer somente com o index ser os valores booleanos. Vale lembra que a base de dados foi a mesma nos teste com índices e sem índices, pois criamos um backup do BD sem índices e restauramos em um outro BD e ai aplicamos os índices.
 
+No MySQL acorreu algo muito estranho, o desempenho no primeiro teste foi horrível, mesmo aplicando o OPTIMIZE TABLE e o ANALYZE TABLE não houve ganho na performasse. No segundo teste o desempnho foi mais parecido com o do Postgres, porem mesmo com os index não ocorreu um ganho no desempenho.
 
+No Postgres resetamos a tabela de estatísticas, demos VACUMM e ANALYZE nas tabelas, porem mesmo assim o ganho não mudou em nada.
+
+Todos os teste acima foram feitos com o "PgAdmin 3 - Postgres 9.3" e "Workbench 6.3 - MySQL 5.7".
 
 
 ## 9.7 - ANÁLISE DOS DADOS COM ORANGE
