@@ -543,6 +543,19 @@ Postgres - Com Index <br>
 | Média  | 5042,2 ms |
 
 
+MySQL- Sem Index <br>
+
+| Testes | Tempo       |
+|--------|-------------|
+| Média  | 150177,8 ms |
+
+MySQL- Com Index <br>
+
+| Testes | Tempo       |
+|--------|-------------|
+| Média  | 138165,8 ms |
+
+
 * Teste 2: Consulta das 5 mil equipamentos alocados em uma unidade qualquer: para testar se houve melhora no tempo de resposta da busca.
 
 > idUnidade, isAlocado (viatura_isAlocadoUnidade_index) : O evento SCO tem que buscar as viaturas livres ou alocados em todas as unidades do Espirito Santo, para essa busca é necessário baixo tempo de resposta.
