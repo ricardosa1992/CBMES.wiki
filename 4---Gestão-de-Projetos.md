@@ -22,6 +22,32 @@ No início do projeto não conhecíamos nada relacionado a Sprints ou coisas rel
 No decorrer, do semestre ficamos sabendo dos Projects, uma ferramente que existe dentro do GitHub que auxilia na gerencia do projeto, na criação e finalização de sprints. Porem nas três semanas em que os sprints estavam no Projects o mesmo não foi utilizado, assim como aconteceu com o Travis, o grupo no Travis estava criado e integrado com o GitHub porem o grupo continuou utilizando o WhatsApp, o Projects teve o mesmo problema, os membros continuaram a utilizar os arquivos compartilhados no Google Driver, no fim assim como o Travis o Projects foi deixado de lado, e os sprints voltaram para o Google Driver, de onde na pratica nunca saíram de fato. Porem atualmente estamos tentando novamente utilizar o Projects do GitHub, então segue abaixo um histórico, e o restante se encontra no nosso Projects (https://github.com/ricardosa1992/CBMES/projects).
 
 
+### Product Backlog
+
+| Tarefa                                                             	| Dificuldade [1 - 5] 	| Tempo [dias] 	|
+|--------------------------------------------------------------------	|---------------------	|--------------	|
+| Modelar o Banco de,Dados em MySQL                                  	| 3                   	| 3            	|
+| Criar Telas com o VRaptor                                          	| 5                   	| 9            	|
+| Criar Controllers com o VRaptor                                    	| 5                   	| 12           	|
+| Criar Telas de alocação/desalocação de viaturas com o PHP          	| 2                   	| 4            	|
+| Criar Telas de alocação/desalocação de equipamento com o PHP       	| 2                   	| 4            	|
+| Criar Telas de alocação/desalocação de militar com o PHP           	| 2                   	| 4            	|
+| Criar Controllers,de alocação/desalocação de viaturas com o PHP    	| 3                   	| 5            	|
+| Criar Controllers,de alocação/desalocação de equipamento com o PHP 	| 3                   	| 5            	|
+| Criar Controllers,de alocação/desalocação de militar com o PHP     	| 3                   	| 5            	|
+| Criar DAO's,generico com o PHP                                     	| 2                   	| 2            	|
+| Criar DAO's de,alocação/desalocação de viaturas com o PHP          	| 4                   	| 6            	|
+| Criar DAO's de,alocação/desalocação de equipamento com o PHP       	| 4                   	| 6            	|
+| Criar DAO's de,alocação/desalocação de militar com o PHP           	| 4                   	| 6            	|
+| Passar Telas de PHP,para Java                                      	| 5                   	| 7            	|
+| Passar Controllers,de PHP para Java                                	| 5                   	| 7            	|
+| Passar DAO's de PHP,para Java                                      	| 5                   	| 7            	|
+| Passar o Banco de,Dados para Postgres                              	| 1                   	| 1            	|
+| Fazer Tela de login                                                	| 2                   	| 3            	|
+| Fazer restrições de,acesso dependendo do login                     	| 5                   	| 5            	|
+| Fazer restrições de,alocação                                       	| 5                   	| 4            	|
+| Fazer restrições de,desalocação                                    	| 5                   	| 4            	|
+
 
 
 # HISTORICO
