@@ -582,6 +582,19 @@ Postgres - Com Index <br>
 | Média  | 4858,3 ms |
 
 
+MySQL - Sem Index <br>
+
+| Testes | Tempo     |
+|--------|-----------|
+| Média  | 7734,4 ms |
+
+MySQL - Com Index <br>
+
+| Testes | Tempo     |
+|--------|-----------|
+| Média  | 7679,0 ms |
+
+
 Com a aplicação dos índices os acessos aos dados são reduzidos. A forma como o índice é montado permite busca em uma parte dos dados. O mais normal é a utilização de árvore binária mantendo os dados ordenados, assim uma busca binária pode ocorrer com complexidade O(logN), com isso você consegue achar uma informação disponível em índice em escala maior com o aumento de dados. 
 
 Exemplo: Se tiver 50 linhas você consegue chegar onde quer em até 7 passos, sem o índice demoraria 50. Com mais de um bilhão de linhas, você alcança o que deseja usando índice em pouco mais de 30 passos. A diferença é absurda.
